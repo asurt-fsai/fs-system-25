@@ -19,10 +19,6 @@
 
   
 
-   <build_depend>interfaces</build_depend>
-  <exec_depend>interfaces</exec_depend>
-  <build_export_depend>interfaces</build_export_depend>
-
   <test_depend>python3-pytest</test_depend>
 
   <export>

@@ -6,8 +6,12 @@ from typing import Dict, Any
 import numpy as np
 import numpy.typing as npt
 from asurt_msgs.msg import LandmarkArray, Landmark
-
-
+import logging
+logging.basicConfig(
+    level=logging.DEBUG,
+    format="%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+)
+logger = logging.getLogger(__name__)
 class Smoreo:
     """
     This class contains the main functionality of smoreo
@@ -22,7 +26,7 @@ class Smoreo:
         self.updateParams(params)
         self.allLandMarks = LandmarkArray()
         self.allLandMarks.header.frame_id = frameId
-
+        logger.debug(f"Initialized with frameId: {frameId} and params: {params}")
     def updateParams(self, params: Dict[str, Any]) -> None:
         """
         Update params of the system from the ros parameters server
@@ -35,6 +39,7 @@ class Smoreo:
         -----------
         None
         """
+        logger.info("Updating params")
         try:
             for key, value in params.items():
                 if key in [
@@ -57,6 +62,7 @@ class Smoreo:
             ]:
                 assert key in params
         except Exception as exp:
+            logger.error("Parameter validation failed", exc_info=True)
             errMsg = "smoreo: ensure all the required parameters are provided \n \
                        - cut_off_y \n\
                        - camera_height_from_ground \n\
@@ -84,13 +90,16 @@ class Smoreo:
         cutOf (bool):
             Whether to consider this bounding box or not
         """
+        logger.debug(f"Filtering box with bboxCy: {bboxCy}")
         try:
             assert isinstance(bboxCy, float)
         except Exception as exp:
+            logger.error("bboxCy must be a float", exc_info=True)
             raise TypeError("smoreo: bboxCy must be a float") from exp
 
         if bboxCy > self.params["cut_off_y"]:
             return False
+        logger.debug(f"Box filter result: {cutOff}")
         return True
 
     def addToLandmarkArray(
@@ -112,9 +121,12 @@ class Smoreo:
         --------
         None
         """
+        logger.debug(f"Adding pose: {pose}, box: {box} to LandmarkArray")
         if not isinstance(pose, np.ndarray) or not isinstance(box, np.ndarray):
+            logger.error("Pose and bounding box must be numpy arrays")
             raise TypeError("smoreo: pose and bounding box must be numpy arrays")
         if not pose.shape == (1, 3) or not box.shape == (12,):
+            logger.error(f"Invalid shape for pose or box. Pose shape: {pose.shape}, Box shape: {box.shape}")
             raise ValueError(
                 "smoreo: pose must be a 1x3 array and bounding box must be a 7x1 array"
             )
@@ -127,6 +139,7 @@ class Smoreo:
         cone.probability = box[6]
 
         self.allLandMarks.landmarks.append(cone)
+        logger.info(f"Landmark added: {cone}")
 
     def predictLandmarks(self,node, bboxes: npt.NDArray[np.float64]) -> LandmarkArray:
         """
@@ -144,6 +157,8 @@ class Smoreo:
         array: LandmarkArray
             3d position per bounding box
         """
+        logger.info("Predicting landmarks")
+        logger.debug(f"Bounding boxes input: {bboxes}")
         poses = []
         self.allLandMarks.landmarks = []
         cameraHeight = self.params["camera_height_from_ground"]
@@ -161,6 +176,7 @@ class Smoreo:
                     # This means it's better to use the top of the cone
                     tParam = (cameraHeight - self.params["cone_height"]) / (yTop + 1e-6)
                 if tParam < 0:
+                    logger.warning("Negative tParam, skipping box")
                     continue
                 pose = np.asarray([x * tParam, yTop * tParam, self.params["f"] * tParam]).reshape(
                     1, 3
@@ -169,6 +185,7 @@ class Smoreo:
                 pose = pose.reshape(1, 3)
                 self.addToLandmarkArray(pose, box,node)
                 poses.append(pose.reshape(1, 3))
+        logger.info("Landmarks prediction completed")
         return self.allLandMarks
 
     def predictWithBase(self, bboxes: npt.NDArray[np.float64]) -> LandmarkArray:
@@ -186,6 +203,8 @@ class Smoreo:
         array: LandmarkArray
             3d position per bounding box
         """
+        logger.info("Predicting landmarks using base projection")
+        logger.debug(f"Bounding boxes input: {bboxes}")
         poses = []
         self.allLandMarks.landmarks = []
         cameraHeight = self.params["camera_height_from_ground"]
@@ -203,7 +222,7 @@ class Smoreo:
                 pose = pose.reshape(1, 3)
                 self.addToLandmarkArray(pose, box)
                 poses.append(pose.reshape(1, 3))
-
+        logger.info("Base projection landmarks prediction completed")
         return self.allLandMarks
 
     def predictWithTop(self, bboxes: npt.NDArray[np.float64]) -> LandmarkArray:
@@ -221,6 +240,8 @@ class Smoreo:
         array: LandmarkArray
             3d position per bounding box
         """
+        logger.info("Predicting landmarks using top projection")
+        logger.debug(f"Bounding boxes input: {bboxes}") 
         poses = []
         self.allLandMarks.landmarks = []
         cameraHeight = self.params["camera_height_from_ground"]
@@ -238,4 +259,5 @@ class Smoreo:
                 pose = pose.reshape(1, 3)
                 self.addToLandmarkArray(pose, box)
                 poses.append(pose.reshape(1, 3))
+        logger.info("Top projection landmarks prediction completed")
         return self.allLandMarks

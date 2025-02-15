@@ -10,6 +10,7 @@
 	
 	<node name="smoreo" pkg="smoreo" exec="smoreo" output="screen">
 		<!-- Tuner -->
+<!--<node name="yolov8" pkg="yolov8" exec="yolov8_node" output="screen">-->	
 
 	
 	<!-- <node name="tuner" pkg="smoreo" exec="tuner" args="$(var setup_name)" output="screen"> -->
