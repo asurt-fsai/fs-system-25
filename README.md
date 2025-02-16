@@ -1,6 +1,6 @@
 # fs-system
 
-This is the system for FS AI UK'24 by the ASU Racing Team.
+This is the system for FS AI UK'25 by the ASU Racing Team.
 
 
 ## Installation
