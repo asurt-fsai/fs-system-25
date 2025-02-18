@@ -96,10 +96,12 @@ class Smoreo:
         except Exception as exp:
             logger.error("bboxCy must be a float", exc_info=True)
             raise TypeError("smoreo: bboxCy must be a float") from exp
-
-        if bboxCy > self.params["cut_off_y"]:
+        
+        cut_off = self.params["cut_off_y"]
+        logger.debug(f"Box filter check: bboxCy={bboxCy} < cut_off={cut_off} => {bboxCy < cut_off}")
+        
+        if bboxCy > cut_off:
             return False
-        logger.debug(f"Box filter result: {cutOff}")
         return True
 
     def addToLandmarkArray(

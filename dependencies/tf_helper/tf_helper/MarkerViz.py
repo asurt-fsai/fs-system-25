@@ -104,10 +104,10 @@ class MarkerViz:
         msg.pose.position.x = landmark.position.x
         msg.pose.position.y = landmark.position.y
         msg.pose.position.z = self.zShift
-        msg.pose.orientation.x = 0
-        msg.pose.orientation.y = 0
-        msg.pose.orientation.z = 0
-        msg.pose.orientation.w = 1
+        msg.pose.orientation.x = 0.0
+        msg.pose.orientation.y = 0.0
+        msg.pose.orientation.z = 0.0
+        msg.pose.orientation.w = 1.0
 
         # Cone size
         msg.scale.x = self.coneRadius * 2
@@ -116,10 +116,10 @@ class MarkerViz:
 
         # Set marker color
         color = self.getConeColor(landmark.type)
-        msg.color.r = color[0]
-        msg.color.g = color[1]
-        msg.color.b = color[2]
-        msg.color.a = 0.75
+        msg.color.r = color[0] / 255.0
+        msg.color.g = color[1] / 255.0
+        msg.color.b = color[2] / 255.0
+        msg.color.a = 1.0
         return msg
 
     def conesToMarkers(self, landmarks: LandmarkArray) -> MarkerArray:

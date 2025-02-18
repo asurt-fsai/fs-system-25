@@ -18,7 +18,7 @@ class Yolov8Node(Node):
         self.declare_parameters(
             namespace='',
             parameters=[
-                ('/camera_interface/camera_feed', rclpy.Parameter.Type.STRING),
+                ('/fsds/camera/image_color', rclpy.Parameter.Type.STRING),
                 ('/yolov8/detections', rclpy.Parameter.Type.STRING),
                 ('/yolov8/cropped_detections', rclpy.Parameter.Type.STRING),
                 ('/yolov8/model_path', rclpy.Parameter.Type.STRING)
@@ -38,7 +38,9 @@ class Yolov8Node(Node):
     def start(self):
 
         #fetch parameters from launch file
-        camera_feed_topic = self.get_parameter('/camera_interface/camera_feed').get_parameter_value().string_value
+        #camera_feed_topic = self.get_parameter('/camera_interface/camera_feed').get_parameter_value().string_value #use for actual camera(untested yet)
+        camera_feed_topic = self.get_parameter('/fsds/camera/image_color').get_parameter_value().string_value 
+
         detections_topic = self.get_parameter('/yolov8/detections').get_parameter_value().string_value
         cropped_detections_topic = self.get_parameter('/yolov8/cropped_detections').get_parameter_value().string_value
 
@@ -57,8 +59,9 @@ class Yolov8Node(Node):
     def processBboxes(self, boxes, frame_id):
         
         detections = BoundingBoxes()
-
-        detections.view_id = int(frame_id)
+        self.get_logger().info(f"Frame ID: {frame_id}")  # Check value
+        #detections.view_id = int(frame_id)
+        detections.view_id = frame_id
         detections.object_count = len(boxes)
         detections.bounding_boxes = [] 
 
@@ -87,8 +90,10 @@ class Yolov8Node(Node):
     def cropBboxes(self, img, boxes, frame_id):
         
         cropped_detections = ConeImgArray()
+        self.get_logger().info(f"Frame ID: {frame_id}")  # Check value
 
-        cropped_detections.view_id = int(frame_id)
+        #cropped_detections.view_id = int(frame_id)
+        cropped_detections.view_id = frame_id
         cropped_detections.object_count = len(boxes)
         cropped_detections.imgs = []
 
@@ -113,8 +118,8 @@ class Yolov8Node(Node):
         return cropped_detections
 
     def callback_yolo(self, msg: Image):
+        self.get_logger().info("reached ms1")
 
-        
         # Convert ROS Image message to OpenCV image
         cv_image = self.bridge.imgmsg_to_cv2(msg, desired_encoding="rgb8")
 
@@ -123,16 +128,20 @@ class Yolov8Node(Node):
             result = self.detector(cv_image)[0]
             
             if (len(result)>0):
+                self.get_logger().info("reached if condition")
                 boxes = result.boxes.cpu().numpy()
-
+                self.get_logger().info("reached boxes")
                 # Process bounding boxes
                 processed_results = self.processBboxes(boxes, msg.header.frame_id)
-                
+                self.get_logger().info("proccessed boxes")
+
                 # Crop bounding boxes
                 cropped_bboxes = self.cropBboxes(cv_image, boxes, msg.header.frame_id)
-                
+                self.get_logger().info("cropped boxes")
+
                 # Publish bounding boxes
                 self.bboxes_publisher.publish(processed_results)
+                self.get_logger().info("pub proc boxes")
 
                 # Publish cropped bounding boxes
                 self.cropped_bboxes_publisher.publish(cropped_bboxes) 
