@@ -9,6 +9,6 @@
         <param name="/yolov8/cropped_detections" value="/yolov8/cropped_detections"/>
 
         <!-- model path -->
-        <param name="/yolov8/model_path" value="/home/ahmed/intial_moreo/src/fs-system/perception/yolov8/yolov8/models/bestv11.pt"/>
+        <param name="/yolov8/model_path" value="/home/mseliem/racing/fs-system/perception/yolov8/yolov8/models/yolov11_model.pt"/>
     </node>
 </launch>

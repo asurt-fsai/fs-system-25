@@ -57,19 +57,15 @@ class Yolov8Node(Node):
         self.detector = YOLO(MODEL_PATH)
 
     def processBboxes(self, boxes, frame_id):
-        
         detections = BoundingBoxes()
-        self.get_logger().info(f"Frame ID: {frame_id}")  # Check value
-        #detections.view_id = int(frame_id)
         detections.view_id = frame_id
         detections.object_count = len(boxes)
         detections.bounding_boxes = [] 
 
         for idx, box in enumerate(boxes):
-            
             detection = BoundingBox()
             detection.probability = float(box.conf[0])
-            
+
             detection.xmin = int(box.xyxy[0][0])
             detection.ymin = int(box.xyxy[0][1])
             detection.xmax = int(box.xyxy[0][2])
@@ -80,12 +76,32 @@ class Yolov8Node(Node):
             detection.height = int(box.xywh[0][3])
 
             detection.detection_id = idx
-            detection.track_id = 0 #yet to be tracked - track ids are 1-indexed
-            detection.type = int(box.cls[0])
+            detection.track_id = 0
+
+            class_id = int(box.cls[0])  # Get YOLO class ID
+
+            # Assign Landmark.type based on YOLO class ID
+            if class_id == 0:
+                detection.type = 0  # BLUE_CONE
+                self.get_logger().info(f"Class {class_id} -> BLUE_CONE")
+            elif class_id == 1:
+                detection.type = 1  # YELLOW_CONE
+                self.get_logger().info(f"Class {class_id} -> YELLOW_CONE")
+            elif class_id == 2:
+                detection.type = 2  # ORANGE_CONE
+                self.get_logger().info(f"Class {class_id} -> ORANGE_CONE")
+            elif class_id == 3:
+                detection.type = 3  # LARGE_CONE
+                self.get_logger().info(f"Class {class_id} -> LARGE_CONE")
+            else:
+                detection.type = 4  # CONE_TYPE_UNKNOWN
+                self.get_logger().warn(f"Unknown class {class_id}, assigning CONE_TYPE_UNKNOWN")
 
             detections.bounding_boxes.append(detection)  
-        
+
         return detections
+
+
 
     def cropBboxes(self, img, boxes, frame_id):
         
@@ -111,7 +127,7 @@ class Yolov8Node(Node):
             ymax = int(box.xyxy[0][3])
             
             cropped_img = img[ymin:ymax, xmin:xmax]
-            cropped_detection.img = self.bridge.cv2_to_imgmsg(cropped_img, encoding="rgb8")
+            cropped_detection.img = self.bridge.cv2_to_imgmsg(cropped_img, encoding="bgr8")
 
             cropped_detections.imgs.append(cropped_detection) 
 
@@ -121,37 +137,38 @@ class Yolov8Node(Node):
         self.get_logger().info("reached ms1")
 
         # Convert ROS Image message to OpenCV image
-        cv_image = self.bridge.imgmsg_to_cv2(msg, desired_encoding="rgb8")
+        cv_image = self.bridge.imgmsg_to_cv2(msg, desired_encoding="bgr8")
 
         # Process the image through YOLO
         try:
             result = self.detector(cv_image)[0]
-            
-            if (len(result)>0):
-                self.get_logger().info("reached if condition")
+
+            if len(result) > 0:
+                self.get_logger().info("Detected Objects:")
+
                 boxes = result.boxes.cpu().numpy()
-                self.get_logger().info("reached boxes")
+
+                for box in boxes:
+                    class_id = int(box.cls[0])  # Get YOLO class ID
+                    conf = float(box.conf[0])  # Get confidence
+                    self.get_logger().info(f"Detected: Class {class_id} with confidence {conf}")
+
                 # Process bounding boxes
                 processed_results = self.processBboxes(boxes, msg.header.frame_id)
-                self.get_logger().info("proccessed boxes")
-
-                # Crop bounding boxes
                 cropped_bboxes = self.cropBboxes(cv_image, boxes, msg.header.frame_id)
-                self.get_logger().info("cropped boxes")
 
                 # Publish bounding boxes
                 self.bboxes_publisher.publish(processed_results)
-                self.get_logger().info("pub proc boxes")
+                self.cropped_bboxes_publisher.publish(cropped_bboxes)
 
-                # Publish cropped bounding boxes
-                self.cropped_bboxes_publisher.publish(cropped_bboxes) 
+                self.get_logger().info('Published processed results')
 
-                self.get_logger().info('Published processed results' + msg.header.frame_id)
             else:
-                self.get_logger().info("Image has no detected objects")
+                self.get_logger().info("No objects detected")
 
         except Exception as e:
-           self.get_logger().error(f'Failed to process image: {e}')        
+            self.get_logger().error(f'Failed to process image: {e}')
+
 
 def main(args=None):
 

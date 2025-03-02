@@ -64,14 +64,22 @@ class MarkerViz:
         ValueError
             If the cone type is unknown
         """
-        if coneType == Landmark.BLUE_CONE:
+        if coneType == 0:  # BLUE_CONE
+            self.nodeObject.get_logger().info("Rendering BLUE_CONE")
             return [0, 0, 255]
-        if coneType == Landmark.YELLOW_CONE:
+        if coneType == 1:  # YELLOW_CONE
+            self.nodeObject.get_logger().info("Rendering YELLOW_CONE")
             return [255, 255, 0]
-        if coneType in [Landmark.ORANGE_CONE, Landmark.LARGE_CONE]:
-            return [255,0, 0]
-        if coneType == Landmark.CONE_TYPE_UNKNOWN:
+        if coneType == 2:  # ORANGE_CONE
+            self.nodeObject.get_logger().info("Rendering ORANGE_CONE")
+            return [255, 165, 0]
+        if coneType == 3:  # LARGE_CONE
+            self.nodeObject.get_logger().info("Rendering LARGE_CONE")
+            return [255, 0, 0]
+        if coneType == 4:  # CONE_TYPE_UNKNOWN
+            self.nodeObject.get_logger().warn("Rendering UNKNOWN_CONE")
             return [255, 255, 255]
+        
         raise ValueError(f"Unknown cone type: {coneType}")
 
     def coneToMarker(self, landmark: Landmark, frameId: str, idx: int) -> Marker:
