@@ -69,9 +69,9 @@ class MarkerViz:
         if coneType == Landmark.YELLOW_CONE:
             return [255, 255, 0]
         if coneType in [Landmark.ORANGE_CONE, Landmark.LARGE_CONE]:
-            return [255, 0, 0]
+            return [255,0, 0]
         if coneType == Landmark.CONE_TYPE_UNKNOWN:
-            return [0, 0, 0]
+            return [255, 255, 255]
         raise ValueError(f"Unknown cone type: {coneType}")
 
     def coneToMarker(self, landmark: Landmark, frameId: str, idx: int) -> Marker:
@@ -116,9 +116,13 @@ class MarkerViz:
 
         # Set marker color
         color = self.getConeColor(landmark.type)
-        msg.color.r = color[0] / 255.0
-        msg.color.g = color[1] / 255.0
-        msg.color.b = color[2] / 255.0
+        #msg.color.r = color[0] / 255.0
+        #msg.color.g = color[1] / 255.0
+        #msg.color.b = color[2] / 255.0
+        #msg.color.a = 1.0
+        msg.color.r = float(color[0])
+        msg.color.g = float(color[1])
+        msg.color.b = float(color[2])
         msg.color.a = 1.0
         return msg
 

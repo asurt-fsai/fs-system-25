@@ -126,7 +126,14 @@ parameters=[
             ),
             "worldCords_inCamera": np.array(
                 tf.quaternions.quat2mat(worldToCameraRotation)[:3, :3], dtype=int
-            ),
+            )
+            # AirSim (X=Right, Y=Forward, Z=Up) to ROS (X=Forward, Y=Left, Z=Up)
+           #"worldCords_inCamera" : np.array([
+           #     [0, 1, 0],
+           #     [-1, 0, 0],
+           #     [0, 0, 1]
+           # ],dtype=np.float64 )
+           ,
             "camera_height_from_ground": self.get_parameter("/physical/camera_height_from_ground").get_parameter_value().double_value,
             "cut_off_y": float(cutOffY),
             "cone_height": coneHeight,

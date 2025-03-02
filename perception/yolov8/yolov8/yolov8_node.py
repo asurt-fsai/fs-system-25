@@ -18,7 +18,7 @@ class Yolov8Node(Node):
         self.declare_parameters(
             namespace='',
             parameters=[
-                ('/fsds/camera/image_color', rclpy.Parameter.Type.STRING),
+                ('/fsds/camera/image_color', rclpy.Parameter.Type.STRING), #change to camera/camera_interface for camera interface
                 ('/yolov8/detections', rclpy.Parameter.Type.STRING),
                 ('/yolov8/cropped_detections', rclpy.Parameter.Type.STRING),
                 ('/yolov8/model_path', rclpy.Parameter.Type.STRING)

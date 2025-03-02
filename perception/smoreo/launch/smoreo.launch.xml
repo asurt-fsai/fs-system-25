@@ -32,10 +32,13 @@
 		<!-- <param from="$(find-pkg-share smoreo)/config/$(var setup_name)Params.yaml" /> -->
 		
 		<param name="/smoreo/cut_off_y" value="1000" />
-		<param name="/smoreo/cx" value="336.0" />
+		<!--<param name="/smoreo/cx" value="336.0" />
 		<param name="/smoreo/cy" value="188.0" />
-		<param name="/smoreo/f" value="336.0" />
-
+		<param name="/smoreo/f" value="336.0" />-->
+		<param name="/smoreo/cx" value="392.5" />
+		<param name="/smoreo/cy" value="392.5" />
+		<param name="/smoreo/f" value="392.5" />
+		
 
 
 		<param name="/physical/cone_radius"  value="0.16"/>
@@ -43,8 +46,8 @@
 		<param name="/physical/lidar_height"  value="0.3"/>
 		<param name="/physical/car_base_length"  value="2.2"/>
 		<param name="/physical/track_width"  value="3.5"/>
-		<param name="/physical/camera_height_from_ground"  value="0.19"/>
-		
+		<!--<param name="/physical/camera_height_from_ground"  value="0.19"/>original-->
+		<param name="/physical/camera_height_from_ground"  value="0.8"/>
 		<param name = "/smoreo/camera_frame" value = "zed_left" />
 	
 
