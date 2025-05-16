@@ -169,28 +169,38 @@ class Smoreo:
             bboxH,bboxCy,bboxCx,_,_,_,_,_,_ ,_,_,_ = box
             if self.filterNearBoxes(float(bboxCy),node):
                 x = bboxCx - self.params["cx"]
-                yBottom = bboxCy + bboxH // 2 - self.params["cy"]
-                yTop = bboxCy - bboxH // 2 - self.params["cy"]
+                yBottom = bboxCy + bboxH // 2 - self.params["cy"] #axis from top
+                #yBottom = -(bboxCy + bboxH // 2 - self.params["cy"]) #axis from bottom
+                cy = self.params["cy"]
+                logger.info(f"bboxCy + bboxH // 2 - cy ={bboxCy}+{bboxH}//2-{cy}={yBottom}")
+                yTop = bboxCy - bboxH // 2 - self.params["cy"] #axis from top 
+                #yTop = -(bboxCy - bboxH // 2 - self.params["cy"]) #axis from bottom
+
+                logger.info(f"bboxCy - bboxH //2 - cy = {bboxCy}-{bboxH}//2-{cy}={yTop}")
+                logger.info(f"|ybottom|>|ytop|={abs(yBottom)>abs(yTop)}")
                 if abs(yBottom) > abs(yTop):
                     # This means it's better to use the bottom of the cone
+                    logger.info("using bottom for tparm")
                     tParam = cameraHeight / (yBottom + 1e-6)
+                    logger.info(f"tparm = camerahieght /(yBottom + 1e-6) = {cameraHeight}/({yBottom} + {1e-6}= {tParam})")
                 else:
                     # This means it's better to use the top of the cone
                     tParam = (cameraHeight - self.params["cone_height"]) / (yTop + 1e-6)
+                logger.info(f"tparam = {tParam} yBottom = {yBottom} yTop = {yTop}")
+                logger.info(f">>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> x {x}")
+                logger.info(f">>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ytop {yTop}")
                 if tParam < 0:
                     logger.warning("Negative tParam, skipping box")
                     continue
-                pose = np.asarray([x * tParam, yTop * tParam, self.params["f"] * tParam]).reshape(
-                    1, 3
-                )
+                pose = np.asarray([ -1*x * tParam,yTop * tParam, self.params["f"] * tParam])
                 pose = self.params["worldCords_inCamera"].T @ pose.T
                 pose = pose.reshape(1, 3)
                 self.addToLandmarkArray(pose, box,node)
-                poses.append(pose.reshape(1, 3))
+                poses.append(pose)
         logger.info("Landmarks prediction completed")
         return self.allLandMarks
 
-    def predictWithBase(self, bboxes: npt.NDArray[np.float64]) -> LandmarkArray:
+    '''def predictWithBase(self, bboxes: npt.NDArray[np.float64]) -> LandmarkArray:
         """
         Uses the bounding boxes bases to estimate a
         3d position for every box by projecting their base on the ground.
@@ -217,7 +227,7 @@ class Smoreo:
                 yBottom = bboxCy + bboxH // 2 - self.params["cy"]
                 tOne = cameraHeight / (yBottom + 1e-6)
                 baseProjection = np.asarray(
-                    [x * tOne, yBottom * tOne, self.params["f"] * tOne]
+                    [-1*x * tOne,-1* yBottom * tOne, self.params["f"] * tOne]
                 ).reshape(1, 3)
                 pose = baseProjection
                 pose = self.params["worldCords_inCamera"].T @ pose.T
@@ -254,7 +264,7 @@ class Smoreo:
                 yTop = bboxCy - bboxH // 2 - self.params["cy"]
                 tTwo = (cameraHeight - self.params["cone_height"]) / yTop
                 topProjection = np.asarray(
-                    [x * tTwo, yTop * tTwo, self.params["f"] * tTwo]
+                    [-1*x * tTwo, -1*yTop * tTwo, self.params["f"] * tTwo]
                 ).reshape(1, 3)
                 pose = topProjection
                 pose = self.params["worldCords_inCamera"].T @ pose.T
@@ -262,4 +272,4 @@ class Smoreo:
                 self.addToLandmarkArray(pose, box)
                 poses.append(pose.reshape(1, 3))
         logger.info("Top projection landmarks prediction completed")
-        return self.allLandMarks
+        return self.allLandMarks'''

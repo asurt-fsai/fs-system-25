@@ -18,7 +18,7 @@ class Yolov8Node(Node):
         self.declare_parameters(
             namespace='',
             parameters=[
-                ('/fsds/camera/image_color', rclpy.Parameter.Type.STRING), #change to camera/camera_interface for camera interface
+                ('/zed/zed_node/rgb/image_rect_color', rclpy.Parameter.Type.STRING), #change to camera/camera_interface for camera interface
                 ('/yolov8/detections', rclpy.Parameter.Type.STRING),
                 ('/yolov8/cropped_detections', rclpy.Parameter.Type.STRING),
                 ('/yolov8/model_path', rclpy.Parameter.Type.STRING)
@@ -36,20 +36,25 @@ class Yolov8Node(Node):
         self.start()
 
     def start(self):
-
+        self.get_logger().info("started")
         #fetch parameters from launch file
         #camera_feed_topic = self.get_parameter('/camera_interface/camera_feed').get_parameter_value().string_value #use for actual camera(untested yet)
-        camera_feed_topic = self.get_parameter('/fsds/camera/image_color').get_parameter_value().string_value 
-
+        camera_feed_topic = self.get_parameter('/zed/zed_node/rgb/image_rect_color').get_parameter_value().string_value 
+        self.get_logger().info("got cam params")
         detections_topic = self.get_parameter('/yolov8/detections').get_parameter_value().string_value
+        self.get_logger().info("detections params")
         cropped_detections_topic = self.get_parameter('/yolov8/cropped_detections').get_parameter_value().string_value
-
+        self.get_logger().info("cropped params")
         MODEL_PATH = self.get_parameter('/yolov8/model_path').get_parameter_value().string_value
+        self.get_logger().info("loaded model")
 
         #define subscriber & publisher
         self.img_subscriber = self.create_subscription(Image, camera_feed_topic, self.callback_yolo, 10)
+        self.get_logger().info("sub")
         self.bboxes_publisher = self.create_publisher(BoundingBoxes, detections_topic, 10)
+        self.get_logger().info("pub1")
         self.cropped_bboxes_publisher = self.create_publisher(ConeImgArray, cropped_detections_topic, 10) 
+        self.get_logger().info("pub2")
 
         #define CvBridge
         self.bridge = CvBridge()

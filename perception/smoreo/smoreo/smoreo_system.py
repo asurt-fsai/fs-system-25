@@ -115,7 +115,7 @@ parameters=[
         coneHeight = self.get_parameter("/physical/cone_height").get_parameter_value().double_value
         cutOffY = self.get_parameter("/smoreo/cut_off_y").get_parameter_value().integer_value
 
-        worldToCameraRotation = [0.5, -0.5, 0.5, 0.5]
+        worldToCameraRotation = [-0.5, 0.5, 0.5, 0.5]
         params = {
             "cx": cameraCx,
             "cy": camerCy,
