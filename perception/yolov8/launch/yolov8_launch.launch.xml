@@ -1,0 +1,15 @@
+<launch>
+    <node pkg="yolov8" exec="yolov8_node" name="yolov8_node">
+
+        <!-- Subscribed topics -->
+        <param name="/zed/zed_node/rgb/image_rect_color" value="/fsds/camera/image_color"/> <!--/fsds/camera/image_color for airsim
+        or /zed/zed_node/rgb/image_rect_color for camera--> <!--"/zed2i/zed_node/rgb/image_rect_color" ##zed2i topic from abdulrahman hany-->
+
+        <!-- Published topics -->
+        <param name="/yolov8/detections" value="/yolov8/detections"/>
+        <param name="/yolov8/cropped_detections" value="/yolov8/cropped_detections"/>
+
+        <!-- model path -->
+        <param name="/yolov8/model_path" value="/home/ahmed/intial_moreo/src/fs-system/perception/yolov8/yolov8/models/bestold.pt"/>
+    </node>/
+</launch>

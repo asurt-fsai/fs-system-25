@@ -1,0 +1,13 @@
+[0.000000] (-) TimerEvent: {}
+[0.000310] (-) JobUnselected: {'identifier': 'camera_interface'}
+[0.000347] (-) JobUnselected: {'identifier': 'kp_reg'}
+[0.000371] (-) JobUnselected: {'identifier': 'moreo'}
+[0.000392] (-) JobUnselected: {'identifier': 'mrpython_pcl'}
+[0.000412] (-) JobUnselected: {'identifier': 'pnp'}
+[0.000432] (-) JobUnselected: {'identifier': 'smoreo'}
+[0.000451] (-) JobUnselected: {'identifier': 'smornn'}
+[0.000470] (-) JobUnselected: {'identifier': 'tracker'}
+[0.000490] (-) JobUnselected: {'identifier': 'video_processor'}
+[0.000509] (-) JobUnselected: {'identifier': 'visualizer'}
+[0.000528] (-) JobUnselected: {'identifier': 'yolov8'}
+[0.000548] (-) EventReactorShutdown: {}
