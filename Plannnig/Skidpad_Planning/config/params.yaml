@@ -1,5 +1,5 @@
 skidPadPathPlannerNode:
   ros__parameters:
-    pathTopic: "path"
-    conesTopic: "cones"
-    stateTopic: "state"
+    pathTopic: "/path"
+    conesTopic: "/cone_map"
+    stateTopic: "/carmaker/Odometry"

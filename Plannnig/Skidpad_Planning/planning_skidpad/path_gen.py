@@ -2,12 +2,13 @@
 # import time
 import rclpy
 from rclpy.node import Node
-from kinematic_bicycle.SkidPadPathPlanningClass import SendPath
+from planning_skidpad.SkidPadPathPlanningClass import SendPath
 import numpy as np
 from nav_msgs.msg import Odometry
 from nav_msgs.msg import Path
 from geometry_msgs.msg import PoseStamped
-from asurt_msgs.msg import LandmarkArray
+# from asurt_msgs.msg import LandmarkArray
+from visualization_msgs.msg import MarkerArray, Marker
 
 # import threading
 
@@ -51,7 +52,7 @@ class SkidPadPathPlannerNode(Node):  # type: ignore[misc]
         self.pathPub = self.create_publisher(Path, pathTopic, 10)
 
         # Subscriptions
-        self.create_subscription(LandmarkArray, conesTopic, self.listenerCallback, 10)
+        self.create_subscription(MarkerArray, conesTopic, self.listenerCallback, 10)
         self.create_subscription(Odometry, stateTopic, self.stateCallback, 10)
 
         # Initialize variables
@@ -75,7 +76,7 @@ class SkidPadPathPlannerNode(Node):  # type: ignore[misc]
         # Update the current state
         self.state = state
 
-    def listenerCallback(self, poseArrayMsg: LandmarkArray) -> None:
+    def listenerCallback(self, poseArrayMsg: MarkerArray) -> None:
         """
         Callback function for handling PoseArray messages.
 
@@ -88,24 +89,25 @@ class SkidPadPathPlannerNode(Node):  # type: ignore[misc]
         # Extract cone positions from the PoseArray message
         new_cone_positions = np.array(
             [
-                [pose.position.x, pose.position.y, pose.type]
-                for pose in poseArrayMsg.landmarks
+                [pose.pose.position.x, pose.pose.position.y, pose.type]
+                for pose in poseArrayMsg.markers
             ]
         )
 
         if new_cone_positions.size == 0:
             return
 
-        self.conePositions = np.append(
-            self.conePositions,
-            new_cone_positions,
-            axis=0,
-        )
+        # self.conePositions = np.append(
+        #     self.conePositions,
+        #     new_cone_positions,
+        #     axis=0,
+        # )
+        self.conePositions = new_cone_positions
 
         # Generate the path
         self.finalPath.poses = []
         # self.timeStart = time.time()
-        path, self.conePositions = self.pathGen.getPath(self.state, self.conePositions)
+        path = self.pathGen.getPath(self.state, self.conePositions)
         # self.timeStep = time.time() - self.timeStart
         # self.get_logger().info(f"path is {path} ")
         # self.get_logger().info(f"time_step is {self.timeStep} ")

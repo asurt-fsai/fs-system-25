@@ -29,75 +29,14 @@ class SendPath():
         self.count = 0
         self.pastPos = np.empty(2)
         self.origin = np.array([15, 0])
-        self.threshold = 0.5
+        self.threshold = 0.2
         self.radiusMean = 9.125
         self.rightCenter = np.array([15,-9.125])
         self.right_center_history = deque(maxlen=20)
         self.leftCenter = np.array([15,9.125])
         self.left_center_history = deque(maxlen=20)
         self.bigOrangeCones = np.empty((0, 3))
-
-    def mergePoints(self, points: np.ndarray, threshold: float) -> np.ndarray:
-        """
-        Merges points that are close to each other based on a given threshold,
-        considering the maximum repeated color.
-
-        Args:
-            points (np.ndarray): Array of points.
-            threshold (float): Maximum distance between points to merge.
-
-        Returns:
-            np.ndarray: Merged points array.
-        """
-        num = len(points)
-
-        # Create a boolean array to keep track of merged points
-        merged = np.zeros(num, dtype=bool)
-
-        # Initialize merged points array with zeros
-        mergedPoints = np.zeros((0, points.shape[1]), dtype=points.dtype)
-
-        # Create a dictionary to count the occurrences of each color
-        colorCounts: Dict[int, int] = {}
-
-        # Iterate over each point
-        for i in range(num):
-            # Skip if the current point has already been merged
-            if merged[i]:
-                continue
-
-            # Add the current point to the merged points array
-            mergedPoints = np.vstack((mergedPoints, points[i]))
-
-            # Get the color of the current point
-            color = points[i, 2]
-
-            # Reset the color counts dictionary
-            colorCounts.clear()
-
-            # Count the occurrences of the current color
-            colorCounts[color] = 1
-
-            # Compare the current point with the remaining points
-            for j in range(i + 1, num):
-                # Skip if the point has already been merged
-                if merged[j]:
-                    continue
-
-                # Calculate the Euclidean distance between the points
-                distance = np.linalg.norm(points[i, :2] - points[j, :2])
-
-                # Merge the points if they are close enough
-                if distance <= threshold:
-                    merged[j] = True
-                    # Update the color counts
-                    color = max(color, points[j, 2])
-                    colorCounts[points[j, 2]] = colorCounts.get(points[j, 2], 0) + 1
-
-            # Update the color of the merged point with the maximum repeated color
-            mergedPoints[-1, 2] = max(colorCounts, key=lambda x: colorCounts[x])
-
-        return mergedPoints
+        self.i = 0
 
     def conesClassification(
         self, cones: np.ndarray
@@ -264,6 +203,10 @@ class SendPath():
         Returns:
             np.ndarray: Array representing the line path.
         """
+        if orangeNodes.shape[0] < 2:
+            direction = self.origin - np.array([0,0])
+            return self.createStraightPath(pos, math.atan2(direction[1], direction[0]), 5)
+
         # Initialize variables
         if self.origin[0] != 0:
             x = np.append(orangeNodes[:, 0], self.origin[0])
@@ -281,6 +224,7 @@ class SendPath():
         noNeedIndex = np.flip(noNeedIndex)
         orangeNodes = np.delete(orangeNodes, noNeedIndex, axis=0)
 
+        # Check if there are no orange nodes
         if orangeNodes.shape[0] < 2:
             direction = self.origin - np.array([0,0])
             return self.createStraightPath(pos, math.atan2(direction[1], direction[0]), 5)
@@ -317,7 +261,7 @@ class SendPath():
             path = np.column_stack((x,np.full_like(x, pos[1])))
 
         return path
-
+    
     def find_circle_center_from_estimate(self, p1, p2, radius, estimated_center):
         """Return the candidate center closer to the estimated one."""
         p1 = p1[:2]
@@ -403,11 +347,11 @@ class SendPath():
         """
         # Fit circles to the given cones
         bestCenter1 = self.ransac_circle_with_estimate(points=outerCones,
-                                                            radius=self.radiusMean + 1.5,
+                                                            radius=self.radiusMean - 1.5,
                                                             estimated_center=estimatedCenter,
                                                             iterations=len(outerCones))
         bestCenter2 = self.ransac_circle_with_estimate(points=innerCones,
-                                                            radius=self.radiusMean - 1.5,
+                                                            radius=self.radiusMean + 1.5,
                                                             estimated_center=estimatedCenter,
                                                             iterations=len(innerCones))
 
@@ -685,7 +629,7 @@ class SendPath():
 
         # Calculate right circle center
         if len(rightYellowCones) >= 2 and len(rightBlueCones) >= 2:
-            self.meanCircles(innerCones=rightYellowCones, outerCones=rightBlueCones, estimatedCenter=self.rightCenter)
+            new_right_center = self.meanCircles(rightYellowCones, rightBlueCones, self.rightCenter)
         elif len(rightYellowCones) >= 2:
             new_right_center = self.ransac_circle_with_estimate(points=rightYellowCones,
                                                             radius=self.radiusMean - 1.5,
@@ -707,7 +651,7 @@ class SendPath():
 
         # Calculate left circle center
         if len(leftBlueCones) >= 2 and len(leftYellowCones) >= 2:
-            new_left_center= self.meanCircles(innerCones=leftBlueCones, outerCones=leftYellowCones, estimatedCenter=self.leftCenter)
+            new_left_center= self.meanCircles(leftBlueCones, leftYellowCones, self.leftCenter)
         elif len(leftBlueCones) >= 2:
             new_left_center = self.ransac_circle_with_estimate(points=leftBlueCones,
                                                             radius=self.radiusMean - 1.5,
@@ -778,6 +722,26 @@ class SendPath():
         else:
             return np.concatenate((path1, path2), axis=0)
 
+    def find_nearest_point_vectorized(self, path: np.ndarray, car_pos: np.ndarray) -> np.ndarray:
+        """
+        FASTEST METHOD: Vectorized computation using NumPy.
+        
+        Args:
+            path (np.ndarray): Array of path points [[x1, y1], [x2, y2], ...]
+            car_pos (np.ndarray): Car position [x, y]
+        
+        Returns:
+            Tuple[int, np.ndarray, float]: (index, nearest_point, distance)
+        """
+        if len(path) == 0:
+            return 0, car_pos, 0.0
+        
+        # Vectorized distance calculation - VERY FAST
+        distances_squared = np.sum((path - car_pos) ** 2, axis=1)
+        nearest_index = np.argmin(distances_squared)
+        
+        return nearest_index
+
     def path(
         self,
         leftBlueCones: np.ndarray,
@@ -830,12 +794,25 @@ class SendPath():
             path = np.concatenate((path, self.leftCirclePath()), axis=0)
         elif self.count < 5:
             path = self.leftCirclePath(pos)
-            if len(orangeNodes) > 0 and pos[0] < self.origin[0]:
-                path = np.concatenate((path, self.linePath(orangeNodes, path[-1])), axis=0)
+            if pos[0] < self.origin[0]:
+                original_direction = math.atan2(self.rightCenter[1] - self.origin[1], 
+                               self.rightCenter[0] - self.origin[0])
+
+                # Get perpendicular direction 
+                perpendicular_direction = original_direction + math.pi/2  # 90° counterclockwise
+                straightPath = self.createStraightPath(self.origin, perpendicular_direction, 20)
+                path = np.concatenate((path, straightPath), axis=0)
         elif self.count >= 5:
             if np.linalg.norm([pos[0] - self.origin[0], pos[1] - self.origin[1]]) > 10:
                 return path
-            path = self.linePath(orangeNodes, pos)
+            original_direction = math.atan2(self.rightCenter[1] - self.origin[1], 
+                               self.rightCenter[0] - self.origin[0])
+
+            # Get perpendicular direction (choose + or - based on desired rotation)
+            perpendicular_direction = original_direction + math.pi/2  # 90° counterclockwise
+            path = self.createStraightPath(self.origin, perpendicular_direction, 20)
+            startPointIndex = self.find_nearest_point_vectorized(path,np.array(pos))
+            path = path[startPointIndex:]
 
         return path
 
@@ -885,13 +862,13 @@ class SendPath():
         (_, _, yaw) = euler_from_quaternion(orientationList)
         self.carDirection = yaw
 
-        # Merge cones that are close to each other
-        if len(cones) > 300:
-            returnCones = self.mergePoints(cones, self.threshold)
-            cones = returnCones
-        else:
-            returnCones = cones
-            cones = self.mergePoints(cones, self.threshold)
+        # # Merge cones that are close to each other
+        # if len(cones) > 300:
+        #     returnCones = self.mergePoints(cones, self.threshold)
+        #     cones = returnCones
+        # else:
+        #     returnCones = cones
+        #     cones = self.mergePoints(cones, self.threshold)
         # initialize variables
         rightBlueCones = np.empty((0, 3))
         leftBlueCones = np.empty((0, 3))
@@ -912,15 +889,15 @@ class SendPath():
         # Filter out the orange cones
         orangeCones = self.orangeFilter(np.concatenate((orangeCones, self.bigOrangeCones), axis=0))
         # Classify unknown cones based on the known cones
-        if len(rightBlueCones) >= 3:
-            rightBlueCones = self.classifyPoints(rightBlueCones, unknownCones)
-        if len(leftBlueCones) >= 3:
-            leftBlueCones = self.classifyPoints(leftBlueCones, unknownCones)
-        if len(rightYellowCones) >= 3:
-            rightYellowCones = self.classifyPoints(rightYellowCones, unknownCones)
-        if len(leftYellowCones) >= 3:
-            leftYellowCones = self.classifyPoints(leftYellowCones, unknownCones)
+        # if len(rightBlueCones) >= 3:
+        #     rightBlueCones = self.classifyPoints(rightBlueCones, unknownCones)
+        # if len(leftBlueCones) >= 3:
+        #     leftBlueCones = self.classifyPoints(leftBlueCones, unknownCones)
+        # if len(rightYellowCones) >= 3:
+        #     rightYellowCones = self.classifyPoints(rightYellowCones, unknownCones)
+        # if len(leftYellowCones) >= 3:
+        #     leftYellowCones = self.classifyPoints(leftYellowCones, unknownCones)
         # Generate the path
         path = self.path(leftBlueCones,leftYellowCones, rightYellowCones, rightBlueCones, orangeCones)
 
-        return path, returnCones
+        return path
