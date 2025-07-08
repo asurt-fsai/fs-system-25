@@ -19,7 +19,7 @@ from asurt_msgs.msg import LandmarkArray
 from visualization_msgs.msg import MarkerArray
 
 
-from utils import Utils
+from .utils import Utils
 
 
 class TFHelper:

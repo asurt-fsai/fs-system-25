@@ -19,7 +19,7 @@ class SimpleGroundRemoval(GroundRemovalMethod, metaclass=SingletonMeta):
     startingValues : List[float]
         Starting values for the plane equation
     """
-
+    # edited value (nIters = 30)
     def __init__(self, startingValues: List[float], groundTh: float, nIters: int = 30):
         self.startingValues = startingValues
         self.groundTh = groundTh

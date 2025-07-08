@@ -108,7 +108,6 @@ examples-rclpy-minimal-client==0.15.3
 examples-rclpy-minimal-publisher==0.15.3
 examples-rclpy-minimal-service==0.15.3
 examples-rclpy-minimal-subscriber==0.15.3
--e git+https://github.com/f1tenth/f1tenth_gym@cd56335eda43ff4e401331c461877227474a3ed4#egg=f110_gym
 f1tenth-gym-ros==0.0.0
 fasteners==0.14.1
 ffmpeg-image-transport-msgs==1.1.2

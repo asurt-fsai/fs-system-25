@@ -124,14 +124,14 @@ class MarkerViz:
 
         # Set marker color
         color = self.getConeColor(landmark.type)
-        #msg.color.r = color[0] / 255.0
-        #msg.color.g = color[1] / 255.0
-        #msg.color.b = color[2] / 255.0
-        #msg.color.a = 1.0
-        msg.color.r = float(color[0])
-        msg.color.g = float(color[1])
-        msg.color.b = float(color[2])
+        msg.color.r = color[0] / 255.0
+        msg.color.g = color[1] / 255.0
+        msg.color.b = color[2] / 255.0
         msg.color.a = 1.0
+        #msg.color.r = float(color[0])
+        #msg.color.g = float(color[1])
+        #msg.color.b = float(color[2])
+        #msg.color.a = 1.0
         return msg
 
     def conesToMarkers(self, landmarks: LandmarkArray) -> MarkerArray:

@@ -12,7 +12,7 @@ from threading import Lock
 from pcl import PointCloud
 import numpy as np
 import numpy.typing as npt
-
+import logging
 from .Filter.Filter import Filter
 from .ConeClassifier.ConeClassifier import ConeClassifier
 from .Clusterer.AbstractClusterer import Clusterer
@@ -115,7 +115,7 @@ class LidarPipeline(metaclass=SingletonMeta):
             if self.subsample:
                 cloud = self.filterer.subsample(cloud)
             cloudFil = cloud.to_array()
-            
+
             clusterCenters = self.clusterer.cluster(cloudFil)
         except Exception as exp:  # pylint: disable=broad-except
             raise RuntimeError("Error in preprocessing") from exp
@@ -147,6 +147,12 @@ class LidarPipeline(metaclass=SingletonMeta):
         output["clustered"] = clusters
         output["clusterCenters"] = clusterCenters
         output["detected"] = cones
+
+        logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(message)s')
+        logging.info("\nhere is the detected cones: " + str(cones) + "\n")
+
+        # logging.basicConfig(filename="detectedCones.log" ,level=logging.INFO, format='%(asctime)s - %(message)s')
+        # logging.info(cones)
 
         # Update trackers, and add them to message
         if self.tracker is not None:

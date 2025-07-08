@@ -2,10 +2,9 @@
 """
 Main ros node for the lidar pipeline used to detect cones
 """
-import rclpy
+from typing import Any
 from rclpy.node import Node
-from typing import Any, Dict
-
+import rclpy
 from asurt_msgs.msg import LandmarkArray
 from sensor_msgs.msg import PointCloud2
 from visualization_msgs.msg import MarkerArray
@@ -21,11 +20,16 @@ from .LidarRosWrapper import LidarRosWrapper
 
 
 class LidarSystem(Node):
+    """
+    Initializes a LiDAR processing pipeline that includes filtering,
+    ground removal, clustering, cone classification, and tracking. It also
+    handles publishing the processed data to various ROS topics.
+    """
+
     def __init__(self, isDefaultEnabled: bool = False):
         super().__init__("lidar")
-        
-       
-        self.isDefaultEnabled  = isDefaultEnabled
+
+        self.isDefaultEnabled = isDefaultEnabled
 
         self.publishersFiltered: rclpy.publisher.Publisher
         self.publishersClustered: rclpy.publisher.Publisher
@@ -34,54 +38,44 @@ class LidarSystem(Node):
         self.publishersDetectedMarkers: rclpy.publisher.Publisher
 
         self.declare_parameters(
-            namespace='',
-            parameters=[  
+            namespace="",
+            parameters=[
+                ("/physical/lidar_height", rclpy.Parameter.Type.DOUBLE),
+                ("/physical/cone_height", rclpy.Parameter.Type.DOUBLE),
+                ("/physical/cone_radius", rclpy.Parameter.Type.DOUBLE),
+                ("/perception/lidar/subsample", rclpy.Parameter.Type.BOOL),
+                ("/perception/lidar/velodyne_topic", rclpy.Parameter.Type.STRING),
+                ("/perception/lidar/filtered_topic", rclpy.Parameter.Type.STRING),
+                ("/perception/lidar/clustered_topic", rclpy.Parameter.Type.STRING),
+                ("/perception/lidar/detected_topic", rclpy.Parameter.Type.STRING),
+                ("/perception/lidar/tracked_topic", rclpy.Parameter.Type.STRING),
+                ("/perception/lidar/detected_markers_topic", rclpy.Parameter.Type.STRING),
+                ("/perception/lidar/ransac_threshold", rclpy.Parameter.Type.DOUBLE),
+                ("/perception/lidar/view_bounds/xmin", rclpy.Parameter.Type.INTEGER),
+                ("/perception/lidar/view_bounds/xmax", rclpy.Parameter.Type.INTEGER),
+                ("/perception/lidar/view_bounds/ymin", rclpy.Parameter.Type.INTEGER),
+                ("/perception/lidar/view_bounds/ymax", rclpy.Parameter.Type.INTEGER),
+                ("/perception/lidar/view_bounds/zmax", rclpy.Parameter.Type.DOUBLE),
+                ("/perception/lidar/car_bounds/xmin", rclpy.Parameter.Type.INTEGER),
+                ("/perception/lidar/car_bounds/xmax", rclpy.Parameter.Type.DOUBLE),
+                ("/perception/lidar/car_bounds/ymin", rclpy.Parameter.Type.DOUBLE),
+                ("/perception/lidar/car_bounds/ymax", rclpy.Parameter.Type.DOUBLE),
+                ("/perception/lidar/reconst_radius", rclpy.Parameter.Type.DOUBLE),
+                ("/perception/lidar/cluster_strategy", rclpy.Parameter.Type.STRING),
+                ("/perception/lidar/mean_shift/n_grid_cells_x", rclpy.Parameter.Type.INTEGER),
+                ("/perception/lidar/mean_shift/n_grid_cells_y", rclpy.Parameter.Type.INTEGER),
+                ("/perception/lidar/mean_shift/nms_radius", rclpy.Parameter.Type.DOUBLE),
+                ("/perception/lidar/mean_shift/n_iters", rclpy.Parameter.Type.INTEGER),
+                ("/perception/lidar/mean_shift/min_cluster_points", rclpy.Parameter.Type.INTEGER),
+                ("/perception/lidar/cone_filter/min_points", rclpy.Parameter.Type.INTEGER),
+                ("/perception/lidar/cone_filter/l2_th", rclpy.Parameter.Type.DOUBLE),
+                ("/perception/lidar/cone_filter/lin_th", rclpy.Parameter.Type.DOUBLE),
+            ],
+        )
 
-                ('/physical/lidar_height', rclpy.Parameter.Type.DOUBLE),
-                ('/physical/cone_height', rclpy.Parameter.Type.DOUBLE),
-                ('/physical/cone_radius', rclpy.Parameter.Type.DOUBLE),
-                                
-                ('/perception/lidar/subsample', rclpy.Parameter.Type.BOOL),
-                ('/perception/lidar/velodyne_topic', rclpy.Parameter.Type.STRING),
-                ('/perception/lidar/filtered_topic', rclpy.Parameter.Type.STRING),
-                ('/perception/lidar/clustered_topic', rclpy.Parameter.Type.STRING),
-                ('/perception/lidar/detected_topic', rclpy.Parameter.Type.STRING),
-                ('/perception/lidar/tracked_topic', rclpy.Parameter.Type.STRING),
-                ('/perception/lidar/detected_markers_topic', rclpy.Parameter.Type.STRING),
-                ('/perception/lidar/ransac_threshold', rclpy.Parameter.Type.DOUBLE),
-
-                ('/perception/lidar/view_bounds/xmin', rclpy.Parameter.Type.INTEGER),
-                ('/perception/lidar/view_bounds/xmax', rclpy.Parameter.Type.INTEGER),
-                ('/perception/lidar/view_bounds/ymin', rclpy.Parameter.Type.INTEGER),
-                ('/perception/lidar/view_bounds/ymax', rclpy.Parameter.Type.INTEGER),
-                ('/perception/lidar/view_bounds/zmax', rclpy.Parameter.Type.DOUBLE),
-
-                ('/perception/lidar/car_bounds/xmin', rclpy.Parameter.Type.INTEGER),
-                ('/perception/lidar/car_bounds/xmax', rclpy.Parameter.Type.DOUBLE),
-                ('/perception/lidar/car_bounds/ymin', rclpy.Parameter.Type.DOUBLE),
-                ('/perception/lidar/car_bounds/ymax', rclpy.Parameter.Type.DOUBLE),
-
-                ('/perception/lidar/reconst_radius', rclpy.Parameter.Type.DOUBLE),
-                ('/perception/lidar/cluster_strategy', rclpy.Parameter.Type.STRING),
-                ('/perception/lidar/mean_shift/n_grid_cells_x', rclpy.Parameter.Type.INTEGER),
-                ('/perception/lidar/mean_shift/n_grid_cells_y', rclpy.Parameter.Type.INTEGER),
-                ('/perception/lidar/mean_shift/nms_radius', rclpy.Parameter.Type.DOUBLE),
-                ('/perception/lidar/mean_shift/n_iters', rclpy.Parameter.Type.INTEGER),
-                ('/perception/lidar/mean_shift/min_cluster_points', rclpy.Parameter.Type.INTEGER),
-                
-                ('/perception/lidar/cone_filter/min_points', rclpy.Parameter.Type.INTEGER),
-                ('/perception/lidar/cone_filter/l2_th', rclpy.Parameter.Type.DOUBLE),
-                ('/perception/lidar/cone_filter/lin_th', rclpy.Parameter.Type.DOUBLE),
-
-
-            ]
-            )
-
-        
         self.create_timer(0.1, self.timerCallback)
-        self.status = StatusPublisher("/status/lidar",self)
+        self.status = StatusPublisher("/status/lidar", self)
         self.status.starting()
-        
 
         self.lidar = self.buildPipeline()
         self.status.ready()
@@ -132,10 +126,16 @@ class LidarSystem(Node):
         clusterer = self.buildClusterer()
         coneClassifier = self.buildConeClassifier()
         tracker = None
-        lidarHeight = self.getParam("/physical/lidar_height",0.1).double_value
-        subsample = self.getParam("/perception/lidar/subsample",False).bool_value  
-        
-        publishersFiltered, publishersClustered,publishersDetected, publishersTracked,publishersDetectedMarkers= self.buildPublishers()
+        lidarHeight = self.getParam("/physical/lidar_height", 0.1).double_value
+        subsample = self.getParam("/perception/lidar/subsample", False).bool_value
+
+        (
+            publishersFiltered,
+            publishersClustered,
+            publishersDetected,
+            publishersTracked,
+            publishersDetectedMarkers,
+        ) = self.buildPublishers()
         lidarPipeline = LidarRosWrapper(
             # publishers,
             markerViz,
@@ -150,11 +150,13 @@ class LidarSystem(Node):
             coneClassifier,
             tracker,
             lidarHeight,
-            subsample
+            subsample,
         )
 
         velodyneTopic = self.getParam("/perception/lidar/velodyne_topic").string_value
-        self.subscription = self.create_subscription(PointCloud2,velodyneTopic, callback=lidarPipeline.setPointcloud, qos_profile=10)
+        self.subscription = self.create_subscription(
+            PointCloud2, velodyneTopic, callback=lidarPipeline.setPointcloud, qos_profile=10
+        )
 
         return lidarPipeline
 
@@ -168,24 +170,37 @@ class LidarSystem(Node):
             A rospy publisher for each topic:
                 filtered, clustered, detected, tracked, detected_markers
         """
-        filteredTopic = self.getParam("/perception/lidar/filtered_topic","/placeholder/lidar/filtered").string_value
-        clusteredTopics = self.getParam("/perception/lidar/clustered_topic", "/placeholder/lidar/clustered").string_value
-        detectedConesTopic = self.getParam("/perception/lidar/detected_topic", "/placeholder/lidar/detected").string_value
-        trackedConesTopic = self.getParam("/perception/lidar/tracked_topic", "/placeholder/lidar/tracked").string_value
-        detectedMarkersTopic = self.getParam("/perception/lidar/detected_markers_topic", "/placeholder/lidar/detected_markers").string_value
+        filteredTopic = self.getParam(
+            "/perception/lidar/filtered_topic", "/placeholder/lidar/filtered"
+        ).string_value
+        clusteredTopics = self.getParam(
+            "/perception/lidar/clustered_topic", "/placeholder/lidar/clustered"
+        ).string_value
+        detectedConesTopic = self.getParam(
+            "/perception/lidar/detected_topic", "/placeholder/lidar/detected"
+        ).string_value
+        trackedConesTopic = self.getParam(
+            "/perception/lidar/tracked_topic", "/placeholder/lidar/tracked"
+        ).string_value
+        detectedMarkersTopic = self.getParam(
+            "/perception/lidar/detected_markers_topic", "/placeholder/lidar/detected_markers"
+        ).string_value
 
-     
-        self.publishersFiltered = self.create_publisher( PointCloud2,filteredTopic, 10)
-        self.publishersClustered = self.create_publisher(PointCloud2,clusteredTopics,  10)
-        self.publishersDetected = self.create_publisher( LandmarkArray,detectedConesTopic, 10)
-        self.publishersTracked = self.create_publisher( LandmarkArray, trackedConesTopic,10)
-        self.publishersDetectedMarkers = self.create_publisher(MarkerArray,detectedMarkersTopic,  10)
+        self.publishersFiltered = self.create_publisher(PointCloud2, filteredTopic, 10)
+        self.publishersClustered = self.create_publisher(PointCloud2, clusteredTopics, 10)
+        self.publishersDetected = self.create_publisher(LandmarkArray, detectedConesTopic, 10)
+        self.publishersTracked = self.create_publisher(LandmarkArray, trackedConesTopic, 10)
+        self.publishersDetectedMarkers = self.create_publisher(
+            MarkerArray, detectedMarkersTopic, 10
+        )
 
-        return self.publishersFiltered, self.publishersClustered,  self.publishersDetected, self.publishersTracked,  self.publishersDetectedMarkers
-
- 
-
-
+        return (
+            self.publishersFiltered,
+            self.publishersClustered,
+            self.publishersDetected,
+            self.publishersTracked,
+            self.publishersDetectedMarkers,
+        )
 
     def buildFilter(self) -> Filter:
         """
@@ -196,28 +211,28 @@ class LidarSystem(Node):
         Filter
             The created Filter object
         """
-        ransacThreshold = self.getParam("/perception/lidar/ransac_threshold",0.1).double_value
-        lidarHeight = self.getParam("/physical/lidar_height",0.1).double_value
+        ransacThreshold = self.getParam("/perception/lidar/ransac_threshold", 0.1).double_value
+        lidarHeight = self.getParam("/physical/lidar_height", 0.1).double_value
 
         viewBounds = {"x": [0.0, 0.0], "y": [0.0, 0.0], "z": [0.0, 0.0]}
-        viewBounds["x"][0] = self.getParam("/perception/lidar/view_bounds/xmin",-10).integer_value
-        viewBounds["x"][1] = self.getParam("/perception/lidar/view_bounds/xmax",10).integer_value
+        viewBounds["x"][0] = self.getParam("/perception/lidar/view_bounds/xmin", -10).integer_value
+        viewBounds["x"][1] = self.getParam("/perception/lidar/view_bounds/xmax", 10).integer_value
 
-        viewBounds["y"][0] = self.getParam("/perception/lidar/view_bounds/ymin",-6).integer_value
-        viewBounds["y"][1] = self.getParam("/perception/lidar/view_bounds/ymax",6).integer_value
+        viewBounds["y"][0] = self.getParam("/perception/lidar/view_bounds/ymin", -6).integer_value
+        viewBounds["y"][1] = self.getParam("/perception/lidar/view_bounds/ymax", 6).integer_value
 
         viewBounds["z"][0] = -1 * lidarHeight + ransacThreshold
-        viewBounds["z"][1] = self.getParam("/perception/lidar/view_bounds/zmax",2.0).double_value
+        viewBounds["z"][1] = self.getParam("/perception/lidar/view_bounds/zmax", 2.0).double_value
 
         carBounds = {"x": [0.0, 0.0], "y": [0.0, 0.0]}
 
-        carBounds["x"][0] = self.getParam("/perception/lidar/car_bounds/xmin",-2).integer_value
-        carBounds["x"][1] = self.getParam("/perception/lidar/car_bounds/xmax",0.0).double_value  
+        carBounds["x"][0] = self.getParam("/perception/lidar/car_bounds/xmin", -2).integer_value
+        carBounds["x"][1] = self.getParam("/perception/lidar/car_bounds/xmax", 0.0).double_value
 
-        carBounds["y"][0] = self.getParam("/perception/lidar/car_bounds/ymin",-0.75).double_value
-        carBounds["y"][1] = self.getParam("/perception/lidar/car_bounds/ymax",0.75).double_value
+        carBounds["y"][0] = self.getParam("/perception/lidar/car_bounds/ymin", -0.75).double_value
+        carBounds["y"][1] = self.getParam("/perception/lidar/car_bounds/ymax", 0.75).double_value
 
-        reconstructParam = self.getParam("/perception/lidar/reconst_radius",0.228).double_value    
+        reconstructParam = self.getParam("/perception/lidar/reconst_radius", 0.228).double_value
 
         groundRemover = SimpleGroundRemoval([0, 0, -1, -1 * lidarHeight], ransacThreshold, nIters=1)
 
@@ -232,11 +247,11 @@ class LidarSystem(Node):
         ConeClassifier
             The created cone classifier object
         """
-        coneRadius = self.getParam("/physical/cone_radius",0.228).double_value
-        coneHeight = self.getParam("/physical/cone_height",0.4).double_value
-        minPoints = self.getParam("/perception/lidar/cone_filter/min_points",5).integer_value
-        l2Th = self.getParam("/perception/lidar/cone_filter/l2_th",0.03).double_value
-        linTh = self.getParam("/perception/lidar/cone_filter/lin_th",1e-4).double_value
+        coneRadius = self.getParam("/physical/cone_radius", 0.228).double_value
+        coneHeight = self.getParam("/physical/cone_height", 0.4).double_value
+        minPoints = self.getParam("/perception/lidar/cone_filter/min_points", 5).integer_value
+        l2Th = self.getParam("/perception/lidar/cone_filter/l2_th", 0.03).double_value
+        linTh = self.getParam("/perception/lidar/cone_filter/lin_th", 1e-4).double_value
 
         return ConeClassifier(coneRadius, coneHeight, minPoints, l2Th, linTh)
 
@@ -257,22 +272,30 @@ class LidarSystem(Node):
             When using cluster strategy other than the currently implemented:
             - mean_shift
         """
-        clusterStrategy = self.getParam("/perception/lidar/cluster_strategy","mean_shift").string_value
+        clusterStrategy = self.getParam(
+            "/perception/lidar/cluster_strategy", "mean_shift"
+        ).string_value
 
         if clusterStrategy == "mean_shift":
-            nGridCellsX = self.getParam("/perception/lidar/mean_shift/n_grid_cells_x",40).integer_value
-            nGridCellsY = self.getParam("/perception/lidar/mean_shift/n_grid_cells_y",40).integer_value
+            nGridCellsX = self.getParam(
+                "/perception/lidar/mean_shift/n_grid_cells_x", 40
+            ).integer_value
+            nGridCellsY = self.getParam(
+                "/perception/lidar/mean_shift/n_grid_cells_y", 40
+            ).integer_value
             nGridCells = [nGridCellsX, nGridCellsY]
-            nmsRadius = self.getParam("/perception/lidar/mean_shift/nms_radius",0.4).double_value
-            nIters = self.getParam("/perception/lidar/mean_shift/n_iters",3).integer_value
-            minClusterPoints = self.getParam("/perception/lidar/mean_shift/min_cluster_points",5).integer_value
+            nmsRadius = self.getParam("/perception/lidar/mean_shift/nms_radius", 0.4).double_value
+            nIters = self.getParam("/perception/lidar/mean_shift/n_iters", 3).integer_value
+            minClusterPoints = self.getParam(
+                "/perception/lidar/mean_shift/min_cluster_points", 5
+            ).integer_value
             return MeanClusterer(nGridCells, nmsRadius, nIters, minClusterPoints)
 
         if clusterStrategy == "euclidean":
             raise NotImplementedError(f"Invalid cluster strategy: {clusterStrategy}")
 
         raise ValueError(f"Invalid cluster strategy: {clusterStrategy}")
-    
+
     def buildMarkerViz(self) -> MarkerViz:
         """
         Creates a marker viz object using the ros parameters set
@@ -282,15 +305,15 @@ class LidarSystem(Node):
         MarkerViz
             The created marker viz object
         """
-        coneRadius = self.getParam("/physical/cone_radius",0.228).double_value
-        coneHeight = self.getParam("/physical/cone_height",0.4).double_value
-        lidarHeight = self.getParam("/physical/lidar_height",0.1).double_value
-        markerViz = MarkerViz(self,coneRadius, coneHeight, -1 * lidarHeight + coneHeight / 2)
+        coneRadius = self.getParam("/physical/cone_radius", 0.228).double_value
+        coneHeight = self.getParam("/physical/cone_height", 0.4).double_value
+        lidarHeight = self.getParam("/physical/lidar_height", 0.1).double_value
+        markerViz = MarkerViz(self, coneRadius, coneHeight, -1 * lidarHeight + coneHeight / 2)
         return markerViz
-    
+
     def timerCallback(self):
         """
-         This method is called periodically by the ROS timer to process the LiDAR data.
+        This method is called periodically by the ROS timer to process the LiDAR data.
         """
         try:
             out = self.lidar.run(self)
@@ -300,16 +323,14 @@ class LidarSystem(Node):
         if out is None:
             return
         self.status.running()
-        
 
 
-
-def main(args = None) -> None:
+def main(args=None) -> None:
     """
     Main Loop
-    """    
-   
-    rclpy.init(args = args)
+    """
+
+    rclpy.init(args=args)
     node = LidarSystem()
     node.get_logger().info("Starting Lidar Node")
 
@@ -322,3 +343,7 @@ if __name__ == "__main__":
         main()
     except rclpy.exceptions.ROSInterruptException:
         pass
+
+
+    # if cloudArray.ndim == 3:
+    #     cloudArray = cloudArray.reshape(-1, cloudArray.shape[-1])

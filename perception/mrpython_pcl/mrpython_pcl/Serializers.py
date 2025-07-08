@@ -109,7 +109,7 @@ def rosToPcl(rosPc2: PointCloud2, squeeze: bool = True) -> PointCloud:
         cloudNp = np.array([x, y, z]).T
 
     cloud = npToPcl(cloudNp)
-    
+
     return cloud
 
 
@@ -130,6 +130,9 @@ def npToPcl(cloudArray: npt.NDArray[np.float64]) -> PointCloud:
     ###########################################################################
     ########################   This is slow  ##################################
     ###########################################################################
+    if cloudArray.ndim == 3:
+        cloudArray = cloudArray.reshape(-1, cloudArray.shape[-1])
+        
     if cloudArray.shape[1] == 3:
         cloud = PointCloud()
     elif cloudArray.shape[1] == 4:
@@ -188,7 +191,7 @@ def npToRos(cloudArray: npt.NDArray[np.float64], frameId: str = "velodyne") -> P
     # header
     try:
         cloudRos.header.stamp = Time().to_msg()
-    except  rclpy.exceptions.NotInitializedException:
+    except rclpy.exceptions.NotInitializedException:
         rclpy.logging.warn("ROS not initialized, using time 0 for header")
 
     cloudRos.header.frame_id = frameId
