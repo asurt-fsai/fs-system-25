@@ -3,6 +3,6 @@ acceleration_node:
     acceleration:
       topics:
         frame_id: "map"
-        pathTopic: "/acc_planning"
+        pathTopic: "/path"
         odometryTopic: "/carmaker/Odometry"
-        conesTopic: "/Landmarks/Observed"
+        conesTopic: "/cone_map"

@@ -13,6 +13,7 @@ from geometry_msgs.msg import Pose, PoseStamped
 import numpy as np
 from numpy.typing import NDArray
 from tf_transformations import euler_from_quaternion
+from visualization_msgs.msg import MarkerArray, Marker
 
 from src.calculate_path import CalculatePath
 from src.cone_types import ConeTypes
@@ -107,41 +108,46 @@ class AccPlanningNode(Node):
         )
         self.publisher = self.create_publisher(Path, pathTopic, 10)
         self.subscriber1 = self.create_subscription(
-            LandmarkArray, conesTopic, self.receiveFromPerception, 10
+            MarkerArray, conesTopic, self.receiveFromPerception, 10
         )
         self.subscriber2 = self.create_subscription(
             Odometry, odometryTopic, self.receiveFromLocalization, 10
         )
         
 
-    def receiveFromPerception(self, msg: LandmarkArray) -> None:
+    def receiveFromPerception(self, msg: MarkerArray) -> None:
         """
         Receives data from perception.
 
         Args:
             msg (LandmarkArray): The data received from perception.
         """
-        # get cones_colors, cones_positions
         self.cones = [np.zeros((0, 2)) for _ in ConeTypes]
-        for landmark in msg.landmarks:
-            if landmark.type == Landmark.BLUE_CONE:
-                self.cones[ConeTypes.BLUE] = np.vstack(
-                    (self.cones[ConeTypes.BLUE],
-                     np.array([landmark.position.x,
-                               landmark.position.y]))
-                )
-            elif landmark.type == Landmark.YELLOW_CONE:
-                self.cones[ConeTypes.YELLOW] = np.vstack(
-                    (self.cones[ConeTypes.YELLOW],
-                     np.array([landmark.position.x,
-                               landmark.position.y]))
-                )
-            else:
-                self.cones[ConeTypes.UNKNOWN] = np.vstack(
-                    (self.cones[ConeTypes.UNKNOWN],
-                     np.array([landmark.position.x,
-                               landmark.position.y]))
-                )
+        for marker in msg.markers:
+            self.get_logger().info(f"Marker color: r={marker.color.r}, g={marker.color.g}, b={marker.color.b}, a={marker.color.a}")
+            r, g, b = marker.color.r, marker.color.g, marker.color.b
+            x, y = marker.pose.position.x, marker.pose.position.y
+
+            # Skip white markers (possibly artifacts or ignored markers)
+            if r > 0.95 and g > 0.95 and b > 0.95:
+                #self.get_logger().info("\nSkipping white marker...\n")
+                continue
+            
+            # Determine cone type based on color
+            elif g > 0.8:  # Yellow Cone
+                self.get_logger().info("\Yellow Cone\n")
+                cone_type = ConeTypes.YELLOW
+            elif b > 0.8 and g < 0.4 and r < 0.4:  # Blue Cone
+                cone_type = ConeTypes.BLUE
+                self.get_logger().info("\Blue Cone\n")
+            elif marker.ns == "Large Orange Cone":  # Large Orange Cone
+                cone_type = ConeTypes.ORANGE_BIG
+            else:  # Unknown cone type
+                cone_type = ConeTypes.UNKNOWN
+                self.get_logger().info("\nDakhalt Fel Unknown Zeft\n")
+
+            # Append position to the corresponding cone type
+            self.cones[cone_type] = np.vstack((self.cones[cone_type], np.array([x, y])))
 
         self.sendToControl()
 

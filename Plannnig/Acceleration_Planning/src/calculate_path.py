@@ -25,6 +25,8 @@ class CalculatePath:
         self.carPosition = carPosition
         self.carDirection = carDirection
         self.cones = cones
+        self.initialPosition = carPosition
+        self.updatedInitialPosition = carPosition
 
     def getPath(
         self,
@@ -32,35 +34,34 @@ class CalculatePath:
         '''
         calculates the path
         '''
+        if len(self.cones[ConeTypes.left]) >= 2 and len(self.cones[ConeTypes.right]) >= 2:
+            sortedleft = sortCones(self.cones[ConeTypes.left], self.initialPosition)
+            sortedright = sortCones(self.cones[ConeTypes.right], self.initialPosition)
+            self.updatedInitialPosition = (sortedleft[0] + sortedright[0])/2
+            self.destination = (sortedleft[-1] + sortedright[-1])/2
+            direction = self.destination - self.updatedInitialPosition
+            direction = np.float_(angleFrom2dVector(direction))
+            path = createStraightPath(self.updatedInitialPosition, direction, 80)
+            startIndex = find_nearest_point_vectorized(path, self.carPosition)
+            return path[startIndex:]
+        if len(self.cones[ConeTypes.left]) >= 1 and len(self.cones[ConeTypes.right]) >= 1:
+            self.destination = (self.cones[ConeTypes.left][-1] + self.cones[ConeTypes.right][-1])/2
+            direction = self.destination - self.initialPosition
+            direction = np.float_(angleFrom2dVector(direction))
+            path = createStraightPath(self.carPosition, direction, 100)
+            startIndex = find_nearest_point_vectorized(path, self.carPosition)
+            return path[startIndex:]
         if len(self.cones[ConeTypes.left]) >= 2:
             sortedCones = sortCones(self.cones[ConeTypes.left], self.carPosition)
             return self.getPathFrom2PointsSameSide(sortedCones, ConeTypes.BLUE)
         if len(self.cones[ConeTypes.right]) >= 2:
             sortedCones = sortCones(self.cones[ConeTypes.right], self.carPosition)
             return self.getPathFrom2PointsSameSide(sortedCones, ConeTypes.YELLOW)
-        if len(self.cones[ConeTypes.left]) == 1 and len(self.cones[ConeTypes.right]) == 1:
-            if abs(self.cones[ConeTypes.left][0][0] - self.cones[ConeTypes.right][0][0]) > 2:
-                return self.getPathFrom2PointsDifferentX()
-            return self.getPathFrom2DifferentPoints()
         if len(self.cones[ConeTypes.left]) == 1:
             return self.pathToAvoidCone(self.cones[ConeTypes.left], ConeTypes.BLUE)
         if len(self.cones[ConeTypes.right]) == 1:
             return self.pathToAvoidCone(self.cones[ConeTypes.right], ConeTypes.YELLOW)
-        return createStraightPath(self.carPosition, self.carDirection, 10)
-
-    def getPathFrom2PointsDifferentX(self):
-        if self.cones[ConeTypes.right][0][0] > self.cones[ConeTypes.left][0][0]:
-            point1 = np.array(self.cones[ConeTypes.left][0][0], self.cones[ConeTypes.left][0][1] - 1.5)
-            point2 = np.array(self.cones[ConeTypes.right][0][0], self.cones[ConeTypes.right][0][1] + 1.5)
-        else:
-            point2 = np.array(self.cones[ConeTypes.left][0][0], self.cones[ConeTypes.left][0][1] - 1.5)
-            point1 = np.array(self.cones[ConeTypes.right][0][0], self.cones[ConeTypes.right][0][1] + 1.5)
-
-        direction = point2-point1
-        direction = angleFrom2dVector(direction)
-        path = createStraightPath(point1, direction, 10)
-
-        return np.row_stack((self.connectPathToCar(point1), path))
+        return createStraightPath(self.carPosition, self.carDirection, 100)
 
     def pathToAvoidCone(
         self,
@@ -72,14 +73,14 @@ class CalculatePath:
         '''
         if color == ConeTypes.YELLOW:
             if self.isConeOnRightSide(cone):
-                return createStraightPath(self.carPosition, self.carDirection, 10)
+                return createStraightPath(self.carPosition, self.carDirection, 20)
             newDirection = np.float_(angleFrom2dVector(cone - self.carPosition)) + 0.4
-            return createStraightPath(self.carPosition, newDirection, 10)
+            return createStraightPath(self.carPosition, newDirection, 20)
         # if cone is BLUE
         if not self.isConeOnRightSide(cone):
-            return createStraightPath(self.carPosition, self.carDirection, 10)
+            return createStraightPath(self.carPosition, self.carDirection, 20)
         newDirection = np.float_(angleFrom2dVector(cone - self.carPosition)) - 0.4
-        return createStraightPath(self.carPosition, newDirection, 10)
+        return createStraightPath(self.carPosition, newDirection, 20)
 
     def isConeOnRightSide(
         self,
@@ -106,16 +107,6 @@ class CalculatePath:
             return True
         return False
 
-    def getPathFrom2DifferentPoints(self) -> FloatArray:
-        '''
-        get straight path from car position passing between the two points
-        '''
-        point = (self.cones[ConeTypes.left][0] + self.cones[ConeTypes.right][0]) / 2
-        direction = point - self.carPosition
-        directionAngle = np.float_(angleFrom2dVector(direction))
-        path = createStraightPath(self.carPosition, directionAngle, 10)
-        return path
-
     def getPathFrom2PointsSameSide(
         self,
         cones: FloatArray,
@@ -134,23 +125,8 @@ class CalculatePath:
             directionConeToPoint = directionConeToPoint / np.linalg.norm(directionConeToPoint)
         points: FloatArray = cones + directionConeToPoint * 1.5
         pointsDirectionAngle: np.float_ = np.float_(angleFrom2dVector(pointsDirection))
-        path = createStraightPath(points[0], pointsDirectionAngle, 10)
-        pathExtention = self.connectPathToCar(path[0])
-        path = np.row_stack((pathExtention, path))
+        path = createStraightPath(points[0], pointsDirectionAngle, 80)
         return path
-
-    def connectPathToCar(self, firstPoint: FloatArray) -> FloatArray:
-        """
-        Connect the path update to the current path of the car. This is done by
-        calculating the distance between the last point of the path update and the
-        current position of the car. The path update is then shifted by this distance.
-        """
-        numOfPoints = math.floor(distanceBetweenPoints(self.carPosition, firstPoint))
-        direction = np.float_(angleFrom2dVector(firstPoint - self.carPosition))
-
-        pathUpdate = createStraightPath(self.carPosition, direction, numOfPoints)
-
-        return pathUpdate
     
     def updateInput(self, carPosition, carDirection, cones):
         self.carPosition = carPosition
@@ -163,9 +139,12 @@ def sortCones(cones: FloatArray, carPosition: FloatArray) -> FloatArray:
     sorts the cones
     '''
     sortedCones: FloatArray = cones
-    if distanceBetweenPoints(carPosition, cones[0]) > distanceBetweenPoints(carPosition, cones[1]):
-        sortedCones[0] = cones[1]
-        sortedCones[1] = cones[0]
+    cones = cones[
+            np.argsort(
+                (cones[:, 0] - carPosition[0]) ** 2
+                + (cones[:, 1] - carPosition[1]) ** 2
+            )
+        ]
     return sortedCones
 
 def createStraightPath(startPoint: FloatArray, direction: np.float_, numPoints: int) -> FloatArray:
@@ -194,21 +173,6 @@ def createStraightPath(startPoint: FloatArray, direction: np.float_, numPoints: 
         path = np.row_stack((path, newPoint))
 
     return path
-
-def distanceBetweenPoints(point1: FloatArray, point2: FloatArray) -> np.float_:
-    """
-    Calculates the distance between two 2D points.
-
-    Args:
-        point1: A tuple (x, y) representing the first point.
-        point2: A tuple (x, y) representing the second point.
-
-    Returns:
-        The distance between the two points.
-    """
-    x1, y1 = point1
-    x2, y2 = point2
-    return np.float_(math.sqrt((x2 - x1)**2 + (y2 - y1)**2))
 
 def angleToVector(angle: np.float_) -> FloatArray:
     """
@@ -254,3 +218,23 @@ def angleFrom2dVector(vecs: np.ndarray) -> np.ndarray:
     returnValue = angles.reshape(vecs.shape[:-1])
 
     return returnValue
+
+def find_nearest_point_vectorized(path: np.ndarray, car_pos: np.ndarray) -> np.ndarray:
+        """
+        FASTEST METHOD: Vectorized computation using NumPy.
+        
+        Args:
+            path (np.ndarray): Array of path points [[x1, y1], [x2, y2], ...]
+            car_pos (np.ndarray): Car position [x, y]
+        
+        Returns:
+            Tuple[int, np.ndarray, float]: (index, nearest_point, distance)
+        """
+        if len(path) == 0:
+            return 0, car_pos, 0.0
+        
+        # Vectorized distance calculation - VERY FAST
+        distances_squared = np.sum((path - car_pos) ** 2, axis=1)
+        nearest_index = np.argmin(distances_squared)
+        
+        return nearest_index
