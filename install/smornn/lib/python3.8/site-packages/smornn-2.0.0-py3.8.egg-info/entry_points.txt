@@ -1,0 +1,3 @@
+[console_scripts]
+smornn_node = smornn.smornnNode:main
+

@@ -1,0 +1,3 @@
+[console_scripts]
+smoreo = smoreo.smoreo_system:main
+

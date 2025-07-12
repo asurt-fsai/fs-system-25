@@ -1,0 +1,19 @@
+running egg_info
+writing ../../build/smornn/smornn.egg-info/PKG-INFO
+writing dependency_links to ../../build/smornn/smornn.egg-info/dependency_links.txt
+writing entry points to ../../build/smornn/smornn.egg-info/entry_points.txt
+writing requirements to ../../build/smornn/smornn.egg-info/requires.txt
+writing top-level names to ../../build/smornn/smornn.egg-info/top_level.txt
+reading manifest file '../../build/smornn/smornn.egg-info/SOURCES.txt'
+writing manifest file '../../build/smornn/smornn.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages/smornn-2.0.0-py3.8.egg-info' (and everything under it)
+Copying ../../build/smornn/smornn.egg-info to /home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages/smornn-2.0.0-py3.8.egg-info
+running install_scripts
+Installing smornn_node script to /home/fsai/fs-system-25/install/smornn/lib/smornn
+writing list of installed files to '/home/fsai/fs-system-25/build/smornn/install.log'

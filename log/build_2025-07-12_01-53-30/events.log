@@ -1,0 +1,144 @@
+[0.000000] (-) TimerEvent: {}
+[0.002837] (ackermann_msgs) JobQueued: {'identifier': 'ackermann_msgs', 'dependencies': OrderedDict()}
+[0.003403] (aloam_velodyne) JobQueued: {'identifier': 'aloam_velodyne', 'dependencies': OrderedDict()}
+[0.003532] (asurt_msgs) JobQueued: {'identifier': 'asurt_msgs', 'dependencies': OrderedDict()}
+[0.003666] (camera_interface) JobQueued: {'identifier': 'camera_interface', 'dependencies': OrderedDict()}
+[0.003754] (common_params) JobQueued: {'identifier': 'common_params', 'dependencies': OrderedDict()}
+[0.003844] (cones_to_marker) JobQueued: {'identifier': 'cones_to_marker', 'dependencies': OrderedDict()}
+[0.003947] (eufs_msgs) JobQueued: {'identifier': 'eufs_msgs', 'dependencies': OrderedDict()}
+[0.004074] (fast_gicp) JobQueued: {'identifier': 'fast_gicp', 'dependencies': OrderedDict()}
+[0.004544] (hdl_global_localization) JobQueued: {'identifier': 'hdl_global_localization', 'dependencies': OrderedDict()}
+[0.004633] (interfaces) JobQueued: {'identifier': 'interfaces', 'dependencies': OrderedDict()}
+[0.004737] (kp_reg) JobQueued: {'identifier': 'kp_reg', 'dependencies': OrderedDict()}
+[0.004903] (ndt_omp) JobQueued: {'identifier': 'ndt_omp', 'dependencies': OrderedDict()}
+[0.005198] (planning_apf) JobQueued: {'identifier': 'planning_apf', 'dependencies': OrderedDict()}
+[0.005284] (planning_trees) JobQueued: {'identifier': 'planning_trees', 'dependencies': OrderedDict()}
+[0.005364] (ros_numpy) JobQueued: {'identifier': 'ros_numpy', 'dependencies': OrderedDict()}
+[0.005464] (slam_manager) JobQueued: {'identifier': 'slam_manager', 'dependencies': OrderedDict()}
+[0.005583] (spinnaker_sdk_camera_driver) JobQueued: {'identifier': 'spinnaker_sdk_camera_driver', 'dependencies': OrderedDict()}
+[0.005826] (video_processor) JobQueued: {'identifier': 'video_processor', 'dependencies': OrderedDict()}
+[0.006148] (waypoint_cleaner) JobQueued: {'identifier': 'waypoint_cleaner', 'dependencies': OrderedDict()}
+[0.006262] (zed_opencv) JobQueued: {'identifier': 'zed_opencv', 'dependencies': OrderedDict()}
+[0.006602] (centerline_calc) JobQueued: {'identifier': 'centerline_calc', 'dependencies': OrderedDict([('ros_numpy', '/home/fsai/fs-system-25/install/ros_numpy')])}
+[0.006745] (hdl_localization) JobQueued: {'identifier': 'hdl_localization', 'dependencies': OrderedDict([('fast_gicp', '/home/fsai/fs-system-25/install/fast_gicp'), ('hdl_global_localization', '/home/fsai/fs-system-25/install/hdl_global_localization'), ('ndt_omp', '/home/fsai/fs-system-25/install/ndt_omp')])}
+[0.006899] (lqr) JobQueued: {'identifier': 'lqr', 'dependencies': OrderedDict([('ros_numpy', '/home/fsai/fs-system-25/install/ros_numpy')])}
+[0.007044] (moreo) JobQueued: {'identifier': 'moreo', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.007145] (mrpython_pcl) JobQueued: {'identifier': 'mrpython_pcl', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('common_params', '/home/fsai/fs-system-25/install/common_params')])}
+[0.007318] (pnp) JobQueued: {'identifier': 'pnp', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.007522] (pure_pursuit) JobQueued: {'identifier': 'pure_pursuit', 'dependencies': OrderedDict([('ackermann_msgs', '/home/fsai/fs-system-25/install/ackermann_msgs'), ('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('ros_numpy', '/home/fsai/fs-system-25/install/ros_numpy')])}
+[0.007936] (simple_pure_pursuit) JobQueued: {'identifier': 'simple_pure_pursuit', 'dependencies': OrderedDict([('ackermann_msgs', '/home/fsai/fs-system-25/install/ackermann_msgs'), ('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('ros_numpy', '/home/fsai/fs-system-25/install/ros_numpy')])}
+[0.008080] (smoreo) JobQueued: {'identifier': 'smoreo', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.008203] (smornn) JobQueued: {'identifier': 'smornn', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.008436] (supervisor) JobQueued: {'identifier': 'supervisor', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('ros_numpy', '/home/fsai/fs-system-25/install/ros_numpy')])}
+[0.008615] (trapper) JobQueued: {'identifier': 'trapper', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.008958] (visualizer) JobQueued: {'identifier': 'visualizer', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.009058] (yolov8) JobQueued: {'identifier': 'yolov8', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('camera_interface', '/home/fsai/fs-system-25/install/camera_interface')])}
+[0.009187] (tracker) JobQueued: {'identifier': 'tracker', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('camera_interface', '/home/fsai/fs-system-25/install/camera_interface'), ('yolov8', '/home/fsai/fs-system-25/install/yolov8')])}
+[0.009321] (asurt_msgs) JobStarted: {'identifier': 'asurt_msgs'}
+[0.036366] (ros_numpy) JobStarted: {'identifier': 'ros_numpy'}
+[0.063150] (ackermann_msgs) JobStarted: {'identifier': 'ackermann_msgs'}
+[0.095546] (camera_interface) JobStarted: {'identifier': 'camera_interface'}
+[0.098724] (-) TimerEvent: {}
+[0.146951] (asurt_msgs) JobProgress: {'identifier': 'asurt_msgs', 'progress': 'cmake'}
+[0.151279] (asurt_msgs) JobProgress: {'identifier': 'asurt_msgs', 'progress': 'build'}
+[0.155401] (asurt_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/fsai/fs-system-25/build/asurt_msgs', '--', '-j4', '-l4'], 'cwd': '/home/fsai/fs-system-25/build/asurt_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'fsai'), ('LC_TIME', 'en_GB.UTF-8'), ('SSH_AGENT_PID', '3441'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64:'), ('HOME', '/home/fsai'), ('OLDPWD', '/home/fsai'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_GB.UTF-8'), ('MANAGERPID', '3342'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'fsai'), ('JOURNAL_STREAM', '8:67285'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'fsai'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/foxy/bin:/usr/local/cuda-11.4/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/fsai-desktop:@/tmp/.ICE-unix/3476,unix/fsai-desktop:/tmp/.ICE-unix/3476'), ('INVOCATION_ID', 'bfb7f0af8f8e45638330b33c8ae1e5ef'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5f8c8475_84a1_4400_ac0b_4ed8eafe30b1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.103'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/fsai/fs-system-25/build/asurt_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/opt/ros/foxy')]), 'shell': False}
+[0.178191] (ros_numpy) JobProgress: {'identifier': 'ros_numpy', 'progress': 'cmake'}
+[0.182471] (ros_numpy) Command: {'cmd': ['/usr/bin/cmake', '/home/fsai/fs-system-25/dependencies/ros2_numpy', '-DCATKIN_INSTALL_INTO_PREFIX_ROOT=0', '-DCMAKE_INSTALL_PREFIX=/home/fsai/fs-system-25/install/ros_numpy'], 'cwd': '/home/fsai/fs-system-25/build/ros_numpy', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'fsai'), ('LC_TIME', 'en_GB.UTF-8'), ('SSH_AGENT_PID', '3441'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64:'), ('HOME', '/home/fsai'), ('OLDPWD', '/home/fsai'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_GB.UTF-8'), ('MANAGERPID', '3342'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'fsai'), ('JOURNAL_STREAM', '8:67285'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'fsai'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/foxy/bin:/usr/local/cuda-11.4/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/fsai-desktop:@/tmp/.ICE-unix/3476,unix/fsai-desktop:/tmp/.ICE-unix/3476'), ('INVOCATION_ID', 'bfb7f0af8f8e45638330b33c8ae1e5ef'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5f8c8475_84a1_4400_ac0b_4ed8eafe30b1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.103'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/fsai/fs-system-25/build/ros_numpy'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6003')]), 'shell': False}
+[0.198243] (ackermann_msgs) JobProgress: {'identifier': 'ackermann_msgs', 'progress': 'cmake'}
+[0.198835] (-) TimerEvent: {}
+[0.203250] (ackermann_msgs) JobProgress: {'identifier': 'ackermann_msgs', 'progress': 'build'}
+[0.210392] (ackermann_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/fsai/fs-system-25/build/ackermann_msgs', '--', '-j4', '-l4'], 'cwd': '/home/fsai/fs-system-25/build/ackermann_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'fsai'), ('LC_TIME', 'en_GB.UTF-8'), ('SSH_AGENT_PID', '3441'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64:'), ('HOME', '/home/fsai'), ('OLDPWD', '/home/fsai'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_GB.UTF-8'), ('MANAGERPID', '3342'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'fsai'), ('JOURNAL_STREAM', '8:67285'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'fsai'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/foxy/bin:/usr/local/cuda-11.4/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/fsai-desktop:@/tmp/.ICE-unix/3476,unix/fsai-desktop:/tmp/.ICE-unix/3476'), ('INVOCATION_ID', 'bfb7f0af8f8e45638330b33c8ae1e5ef'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5f8c8475_84a1_4400_ac0b_4ed8eafe30b1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.103'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/fsai/fs-system-25/build/ackermann_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/opt/ros/foxy')]), 'shell': False}
+[0.299742] (-) TimerEvent: {}
+[0.402926] (-) TimerEvent: {}
+[0.503764] (-) TimerEvent: {}
+[0.604631] (-) TimerEvent: {}
+[0.705737] (-) TimerEvent: {}
+[0.806688] (-) TimerEvent: {}
+[0.907559] (-) TimerEvent: {}
+[1.008492] (-) TimerEvent: {}
+[1.109524] (-) TimerEvent: {}
+[1.210622] (-) TimerEvent: {}
+[1.311672] (-) TimerEvent: {}
+[1.410739] (asurt_msgs) StdoutLine: {'line': b'[  0%] Built target asurt_msgs__cpp\n'}
+[1.412557] (-) TimerEvent: {}
+[1.414083] (asurt_msgs) StdoutLine: {'line': b'[ 12%] Built target asurt_msgs__rosidl_generator_c\n'}
+[1.416102] (asurt_msgs) StdoutLine: {'line': b'[ 24%] Built target asurt_msgs__rosidl_typesupport_introspection_cpp\n'}
+[1.416635] (asurt_msgs) StdoutLine: {'line': b'[ 36%] Built target asurt_msgs__rosidl_typesupport_cpp\n'}
+[1.417044] (asurt_msgs) StdoutLine: {'line': b'[ 55%] Built target asurt_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[1.417355] (asurt_msgs) StdoutLine: {'line': b'[ 59%] Built target asurt_msgs__rosidl_typesupport_introspection_c\n'}
+[1.417748] (asurt_msgs) StdoutLine: {'line': b'[ 70%] Built target asurt_msgs__rosidl_typesupport_c\n'}
+[1.418054] (asurt_msgs) StdoutLine: {'line': b'[ 82%] Built target asurt_msgs__rosidl_typesupport_fastrtps_c\n'}
+[1.418358] (asurt_msgs) StdoutLine: {'line': b'[ 82%] Built target asurt_msgs\n'}
+[1.418675] (asurt_msgs) StdoutLine: {'line': b'[ 83%] Built target asurt_msgs__py\n'}
+[1.418947] (asurt_msgs) StdoutLine: {'line': b'[ 94%] Built target asurt_msgs__python\n'}
+[1.441735] (ackermann_msgs) StdoutLine: {'line': b'[  2%] Built target ackermann_msgs__cpp\n'}
+[1.442595] (ackermann_msgs) StdoutLine: {'line': b'[ 12%] Built target ackermann_msgs__rosidl_generator_c\n'}
+[1.443002] (ackermann_msgs) StdoutLine: {'line': b'[ 23%] Built target ackermann_msgs__rosidl_typesupport_cpp\n'}
+[1.443398] (ackermann_msgs) StdoutLine: {'line': b'[ 33%] Built target ackermann_msgs__rosidl_typesupport_introspection_c\n'}
+[1.443686] (ackermann_msgs) StdoutLine: {'line': b'[ 43%] Built target ackermann_msgs__rosidl_typesupport_introspection_cpp\n'}
+[1.443986] (ackermann_msgs) StdoutLine: {'line': b'[ 53%] Built target ackermann_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[1.444252] (ackermann_msgs) StdoutLine: {'line': b'[ 64%] Built target ackermann_msgs__rosidl_typesupport_c\n'}
+[1.444543] (ackermann_msgs) StdoutLine: {'line': b'[ 74%] Built target ackermann_msgs__rosidl_typesupport_fastrtps_c\n'}
+[1.445007] (ackermann_msgs) StdoutLine: {'line': b'[ 74%] Built target ackermann_msgs\n'}
+[1.445342] (ackermann_msgs) StdoutLine: {'line': b'[ 76%] Built target ackermann_msgs__py\n'}
+[1.445615] (ackermann_msgs) StdoutLine: {'line': b'[ 84%] Built target ackermann_msgs__python\n'}
+[1.446605] (ros_numpy) StderrLine: {'line': b'CMake Error: The source "/home/fsai/fs-system-25/dependencies/ros2_numpy/CMakeLists.txt" does not match the source "/home/fsai/fs-system-25/dependencies/ros_numpy/CMakeLists.txt" used to generate cache.  Re-run cmake with a different source directory.\n'}
+[1.457462] (ros_numpy) CommandEnded: {'returncode': 1}
+[1.491883] (ackermann_msgs) StdoutLine: {'line': b'[ 89%] Built target ackermann_msgs__rosidl_typesupport_c__pyext\n'}
+[1.509659] (ackermann_msgs) StdoutLine: {'line': b'[ 94%] Built target ackermann_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[1.512952] (-) TimerEvent: {}
+[1.520512] (ackermann_msgs) StdoutLine: {'line': b'[100%] Built target ackermann_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[1.533229] (asurt_msgs) StdoutLine: {'line': b'[ 96%] Built target asurt_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[1.549810] (asurt_msgs) StdoutLine: {'line': b'[ 98%] Built target asurt_msgs__rosidl_typesupport_c__pyext\n'}
+[1.559552] (asurt_msgs) StdoutLine: {'line': b'[100%] Built target asurt_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[1.613119] (-) TimerEvent: {}
+[1.620644] (ros_numpy) JobEnded: {'identifier': 'ros_numpy', 'rc': 1}
+[1.627988] (asurt_msgs) JobEnded: {'identifier': 'asurt_msgs', 'rc': 'SIGINT'}
+[1.629687] (ackermann_msgs) JobEnded: {'identifier': 'ackermann_msgs', 'rc': 'SIGINT'}
+[1.713314] (-) TimerEvent: {}
+[1.814121] (-) TimerEvent: {}
+[1.914967] (-) TimerEvent: {}
+[2.015874] (-) TimerEvent: {}
+[2.116912] (-) TimerEvent: {}
+[2.217754] (-) TimerEvent: {}
+[2.318738] (-) TimerEvent: {}
+[2.419754] (-) TimerEvent: {}
+[2.520841] (-) TimerEvent: {}
+[2.621751] (-) TimerEvent: {}
+[2.722537] (-) TimerEvent: {}
+[2.823375] (-) TimerEvent: {}
+[2.924425] (-) TimerEvent: {}
+[3.017435] (camera_interface) JobEnded: {'identifier': 'camera_interface', 'rc': 'SIGINT'}
+[3.022983] (aloam_velodyne) JobSkipped: {'identifier': 'aloam_velodyne'}
+[3.023151] (common_params) JobSkipped: {'identifier': 'common_params'}
+[3.023266] (cones_to_marker) JobSkipped: {'identifier': 'cones_to_marker'}
+[3.023371] (eufs_msgs) JobSkipped: {'identifier': 'eufs_msgs'}
+[3.023507] (fast_gicp) JobSkipped: {'identifier': 'fast_gicp'}
+[3.023610] (hdl_global_localization) JobSkipped: {'identifier': 'hdl_global_localization'}
+[3.023712] (interfaces) JobSkipped: {'identifier': 'interfaces'}
+[3.023838] (kp_reg) JobSkipped: {'identifier': 'kp_reg'}
+[3.024015] (ndt_omp) JobSkipped: {'identifier': 'ndt_omp'}
+[3.024115] (planning_apf) JobSkipped: {'identifier': 'planning_apf'}
+[3.024212] (planning_trees) JobSkipped: {'identifier': 'planning_trees'}
+[3.024305] (slam_manager) JobSkipped: {'identifier': 'slam_manager'}
+[3.024386] (-) TimerEvent: {}
+[3.024757] (spinnaker_sdk_camera_driver) JobSkipped: {'identifier': 'spinnaker_sdk_camera_driver'}
+[3.024978] (video_processor) JobSkipped: {'identifier': 'video_processor'}
+[3.025106] (waypoint_cleaner) JobSkipped: {'identifier': 'waypoint_cleaner'}
+[3.025228] (zed_opencv) JobSkipped: {'identifier': 'zed_opencv'}
+[3.025349] (centerline_calc) JobSkipped: {'identifier': 'centerline_calc'}
+[3.025470] (hdl_localization) JobSkipped: {'identifier': 'hdl_localization'}
+[3.025589] (lqr) JobSkipped: {'identifier': 'lqr'}
+[3.025742] (moreo) JobSkipped: {'identifier': 'moreo'}
+[3.025865] (mrpython_pcl) JobSkipped: {'identifier': 'mrpython_pcl'}
+[3.026010] (pnp) JobSkipped: {'identifier': 'pnp'}
+[3.026161] (pure_pursuit) JobSkipped: {'identifier': 'pure_pursuit'}
+[3.026282] (simple_pure_pursuit) JobSkipped: {'identifier': 'simple_pure_pursuit'}
+[3.026431] (smoreo) JobSkipped: {'identifier': 'smoreo'}
+[3.026552] (smornn) JobSkipped: {'identifier': 'smornn'}
+[3.026670] (supervisor) JobSkipped: {'identifier': 'supervisor'}
+[3.026793] (trapper) JobSkipped: {'identifier': 'trapper'}
+[3.026912] (visualizer) JobSkipped: {'identifier': 'visualizer'}
+[3.027052] (yolov8) JobSkipped: {'identifier': 'yolov8'}
+[3.027182] (tracker) JobSkipped: {'identifier': 'tracker'}
+[3.027304] (-) EventReactorShutdown: {}

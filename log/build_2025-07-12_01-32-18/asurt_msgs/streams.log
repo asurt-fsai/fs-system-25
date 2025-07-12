@@ -1,0 +1,15 @@
+[0.160s] Invoking command in '/home/fsai/fs-system-25/build/asurt_msgs': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/fsai/fs-system-25/build/asurt_msgs -- -j4 -l4
+[0.445s] [  0%] Built target asurt_msgs__cpp
+[0.538s] [ 12%] Built target asurt_msgs__rosidl_generator_c
+[0.646s] [ 24%] Built target asurt_msgs__rosidl_typesupport_cpp
+[0.657s] [ 35%] Built target asurt_msgs__rosidl_typesupport_fastrtps_cpp
+[0.766s] [ 47%] Built target asurt_msgs__rosidl_typesupport_introspection_cpp
+[0.780s] [ 59%] Built target asurt_msgs__rosidl_typesupport_introspection_c
+[0.892s] [ 70%] Built target asurt_msgs__rosidl_typesupport_c
+[0.960s] [ 82%] Built target asurt_msgs__rosidl_typesupport_fastrtps_c
+[1.056s] [ 82%] Built target asurt_msgs
+[1.158s] [ 83%] Built target asurt_msgs__py
+[1.307s] [ 94%] Built target asurt_msgs__python
+[1.504s] [ 96%] Built target asurt_msgs__rosidl_typesupport_introspection_c__pyext
+[1.505s] [ 98%] Built target asurt_msgs__rosidl_typesupport_fastrtps_c__pyext
+[1.529s] [100%] Built target asurt_msgs__rosidl_typesupport_c__pyext

@@ -1,0 +1,15 @@
+{
+  "package_name": "asurt_msgs",
+  "non_idl_tuples": [
+    "/home/fsai/fs-system-25/dependencies/asurt_msgs:msg/Landmark.msg",
+    "/home/fsai/fs-system-25/dependencies/asurt_msgs:msg/LandmarkArray.msg",
+    "/home/fsai/fs-system-25/dependencies/asurt_msgs:msg/NodeStatus.msg",
+    "/home/fsai/fs-system-25/dependencies/asurt_msgs:msg/Roadstate.msg",
+    "/home/fsai/fs-system-25/dependencies/asurt_msgs:msg/CloudInfo.msg",
+    "/home/fsai/fs-system-25/dependencies/asurt_msgs:msg/BoundingBox.msg",
+    "/home/fsai/fs-system-25/dependencies/asurt_msgs:msg/BoundingBoxes.msg",
+    "/home/fsai/fs-system-25/dependencies/asurt_msgs:msg/ConeImg.msg",
+    "/home/fsai/fs-system-25/dependencies/asurt_msgs:msg/ConeImgArray.msg",
+    "/home/fsai/fs-system-25/dependencies/asurt_msgs:msg/KeyPoints.msg"
+  ]
+}

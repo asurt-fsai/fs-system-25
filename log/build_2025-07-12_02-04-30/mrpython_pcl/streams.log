@@ -1,0 +1,100 @@
+[2.389s] Invoking command in '/home/fsai/fs-system-25/perception/mrpython_pcl': AMENT_PREFIX_PATH=/home/fsai/fs-system-25/install/common_params:/home/fsai/fs-system-25/install/asurt_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fsai/fs-system-25/install/common_params:/home/fsai/fs-system-25/install/asurt_msgs LD_LIBRARY_PATH=/home/fsai/fs-system-25/install/asurt_msgs/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/fsai/fs-system-25/build/mrpython_pcl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages:/home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mrpython_pcl build --build-base /home/fsai/fs-system-25/build/mrpython_pcl/build install --record /home/fsai/fs-system-25/build/mrpython_pcl/install.log --single-version-externally-managed install_data
+[3.161s] running egg_info
+[3.163s] creating ../../build/mrpython_pcl/mrpython_pcl.egg-info
+[3.163s] writing ../../build/mrpython_pcl/mrpython_pcl.egg-info/PKG-INFO
+[3.164s] writing dependency_links to ../../build/mrpython_pcl/mrpython_pcl.egg-info/dependency_links.txt
+[3.165s] writing entry points to ../../build/mrpython_pcl/mrpython_pcl.egg-info/entry_points.txt
+[3.165s] writing requirements to ../../build/mrpython_pcl/mrpython_pcl.egg-info/requires.txt
+[3.166s] writing top-level names to ../../build/mrpython_pcl/mrpython_pcl.egg-info/top_level.txt
+[3.170s] writing manifest file '../../build/mrpython_pcl/mrpython_pcl.egg-info/SOURCES.txt'
+[3.282s] reading manifest file '../../build/mrpython_pcl/mrpython_pcl.egg-info/SOURCES.txt'
+[3.285s] writing manifest file '../../build/mrpython_pcl/mrpython_pcl.egg-info/SOURCES.txt'
+[3.286s] running build
+[3.286s] running build_py
+[3.287s] creating /home/fsai/fs-system-25/build/mrpython_pcl/build
+[3.287s] creating /home/fsai/fs-system-25/build/mrpython_pcl/build/lib
+[3.287s] creating /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl
+[3.288s] copying mrpython_pcl/__init__.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl
+[3.288s] copying mrpython_pcl/LidarRosWrapper.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl
+[3.288s] copying mrpython_pcl/Serializers.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl
+[3.289s] copying mrpython_pcl/lidar.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl
+[3.290s] creating /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline
+[3.290s] copying mrpython_pcl/LidarPipeline/__init__.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline
+[3.291s] copying mrpython_pcl/LidarPipeline/helpers.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline
+[3.296s] copying mrpython_pcl/LidarPipeline/LidarPipeline.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline
+[3.297s] creating /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/Filter
+[3.297s] copying mrpython_pcl/LidarPipeline/Filter/__init__.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/Filter
+[3.298s] copying mrpython_pcl/LidarPipeline/Filter/Filter.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/Filter
+[3.298s] creating /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/ConeClassifier
+[3.298s] copying mrpython_pcl/LidarPipeline/ConeClassifier/__init__.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/ConeClassifier
+[3.299s] copying mrpython_pcl/LidarPipeline/ConeClassifier/ConeClassifier.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/ConeClassifier
+[3.299s] creating /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/Clusterer
+[3.300s] copying mrpython_pcl/LidarPipeline/Clusterer/__init__.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/Clusterer
+[3.300s] copying mrpython_pcl/LidarPipeline/Clusterer/AbstractClusterer.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/Clusterer
+[3.301s] copying mrpython_pcl/LidarPipeline/Clusterer/MeanClusterer.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/Clusterer
+[3.302s] creating /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/GroundRemoval
+[3.303s] copying mrpython_pcl/LidarPipeline/GroundRemoval/__init__.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/GroundRemoval
+[3.303s] copying mrpython_pcl/LidarPipeline/GroundRemoval/SimpleGroundRemoval.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/GroundRemoval
+[3.304s] copying mrpython_pcl/LidarPipeline/GroundRemoval/AdaptiveGroundRemoval.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/GroundRemoval
+[3.304s] copying mrpython_pcl/LidarPipeline/GroundRemoval/GroundRemovalMethod.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/GroundRemoval
+[3.305s] copying mrpython_pcl/LidarPipeline/GroundRemoval/RansacGroundRemoval.py -> /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/GroundRemoval
+[3.308s] running install
+[3.311s] running install_lib
+[3.314s] creating /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl
+[3.315s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/__init__.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl
+[3.315s] creating /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline
+[3.316s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/__init__.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline
+[3.316s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/helpers.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline
+[3.317s] creating /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/Filter
+[3.317s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/Filter/__init__.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/Filter
+[3.318s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/Filter/Filter.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/Filter
+[3.318s] creating /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/ConeClassifier
+[3.319s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/ConeClassifier/__init__.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/ConeClassifier
+[3.319s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/ConeClassifier/ConeClassifier.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/ConeClassifier
+[3.320s] creating /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/Clusterer
+[3.320s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/Clusterer/__init__.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/Clusterer
+[3.321s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/Clusterer/AbstractClusterer.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/Clusterer
+[3.321s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/Clusterer/MeanClusterer.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/Clusterer
+[3.321s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/LidarPipeline.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline
+[3.322s] creating /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/GroundRemoval
+[3.322s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/GroundRemoval/__init__.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/GroundRemoval
+[3.323s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/GroundRemoval/SimpleGroundRemoval.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/GroundRemoval
+[3.323s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/GroundRemoval/AdaptiveGroundRemoval.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/GroundRemoval
+[3.324s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/GroundRemoval/GroundRemovalMethod.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/GroundRemoval
+[3.324s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarPipeline/GroundRemoval/RansacGroundRemoval.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/GroundRemoval
+[3.325s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/LidarRosWrapper.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl
+[3.325s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/Serializers.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl
+[3.326s] copying /home/fsai/fs-system-25/build/mrpython_pcl/build/lib/mrpython_pcl/lidar.py -> /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl
+[3.328s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/__init__.py to __init__.cpython-38.pyc
+[3.332s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/__init__.py to __init__.cpython-38.pyc
+[3.333s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/helpers.py to helpers.cpython-38.pyc
+[3.335s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/Filter/__init__.py to __init__.cpython-38.pyc
+[3.336s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/Filter/Filter.py to Filter.cpython-38.pyc
+[3.340s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/ConeClassifier/__init__.py to __init__.cpython-38.pyc
+[3.341s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/ConeClassifier/ConeClassifier.py to ConeClassifier.cpython-38.pyc
+[3.344s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/Clusterer/__init__.py to __init__.cpython-38.pyc
+[3.345s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/Clusterer/AbstractClusterer.py to AbstractClusterer.cpython-38.pyc
+[3.346s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/Clusterer/MeanClusterer.py to MeanClusterer.cpython-38.pyc
+[3.352s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/LidarPipeline.py to LidarPipeline.cpython-38.pyc
+[3.355s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/GroundRemoval/__init__.py to __init__.cpython-38.pyc
+[3.356s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/GroundRemoval/SimpleGroundRemoval.py to SimpleGroundRemoval.cpython-38.pyc
+[3.358s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/GroundRemoval/AdaptiveGroundRemoval.py to AdaptiveGroundRemoval.cpython-38.pyc
+[3.360s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/GroundRemoval/GroundRemovalMethod.py to GroundRemovalMethod.cpython-38.pyc
+[3.361s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarPipeline/GroundRemoval/RansacGroundRemoval.py to RansacGroundRemoval.cpython-38.pyc
+[3.362s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/LidarRosWrapper.py to LidarRosWrapper.cpython-38.pyc
+[3.364s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/Serializers.py to Serializers.cpython-38.pyc
+[3.368s] byte-compiling /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl/lidar.py to lidar.cpython-38.pyc
+[3.375s] running install_data
+[3.375s] creating /home/fsai/fs-system-25/install/mrpython_pcl/share/ament_index
+[3.376s] creating /home/fsai/fs-system-25/install/mrpython_pcl/share/ament_index/resource_index
+[3.376s] creating /home/fsai/fs-system-25/install/mrpython_pcl/share/ament_index/resource_index/packages
+[3.376s] copying resource/mrpython_pcl -> /home/fsai/fs-system-25/install/mrpython_pcl/share/ament_index/resource_index/packages
+[3.377s] copying package.xml -> /home/fsai/fs-system-25/install/mrpython_pcl/share/mrpython_pcl
+[3.378s] creating /home/fsai/fs-system-25/install/mrpython_pcl/share/mrpython_pcl/launch
+[3.378s] copying launch/lidar.launch.xml -> /home/fsai/fs-system-25/install/mrpython_pcl/share/mrpython_pcl/launch
+[3.378s] running install_egg_info
+[3.383s] Copying ../../build/mrpython_pcl/mrpython_pcl.egg-info to /home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages/mrpython_pcl-0.0.0-py3.8.egg-info
+[3.387s] running install_scripts
+[3.443s] Installing lidar script to /home/fsai/fs-system-25/install/mrpython_pcl/lib/mrpython_pcl
+[3.446s] writing list of installed files to '/home/fsai/fs-system-25/build/mrpython_pcl/install.log'
+[3.532s] Invoked command in '/home/fsai/fs-system-25/perception/mrpython_pcl' returned '0': AMENT_PREFIX_PATH=/home/fsai/fs-system-25/install/common_params:/home/fsai/fs-system-25/install/asurt_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fsai/fs-system-25/install/common_params:/home/fsai/fs-system-25/install/asurt_msgs LD_LIBRARY_PATH=/home/fsai/fs-system-25/install/asurt_msgs/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/fsai/fs-system-25/build/mrpython_pcl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages:/home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mrpython_pcl build --build-base /home/fsai/fs-system-25/build/mrpython_pcl/build install --record /home/fsai/fs-system-25/build/mrpython_pcl/install.log --single-version-externally-managed install_data

@@ -1,0 +1,55 @@
+[2.355s] Invoking command in '/home/fsai/fs-system-25/perception/smornn': AMENT_PREFIX_PATH=/home/fsai/fs-system-25/install/asurt_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fsai/fs-system-25/install/asurt_msgs LD_LIBRARY_PATH=/home/fsai/fs-system-25/install/asurt_msgs/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/fsai/fs-system-25/build/smornn/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages:/home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/smornn build --build-base /home/fsai/fs-system-25/build/smornn/build install --record /home/fsai/fs-system-25/build/smornn/install.log --single-version-externally-managed install_data
+[3.108s] running egg_info
+[3.110s] creating ../../build/smornn/smornn.egg-info
+[3.111s] writing ../../build/smornn/smornn.egg-info/PKG-INFO
+[3.112s] writing dependency_links to ../../build/smornn/smornn.egg-info/dependency_links.txt
+[3.112s] writing entry points to ../../build/smornn/smornn.egg-info/entry_points.txt
+[3.113s] writing requirements to ../../build/smornn/smornn.egg-info/requires.txt
+[3.113s] writing top-level names to ../../build/smornn/smornn.egg-info/top_level.txt
+[3.118s] writing manifest file '../../build/smornn/smornn.egg-info/SOURCES.txt'
+[3.230s] reading manifest file '../../build/smornn/smornn.egg-info/SOURCES.txt'
+[3.232s] writing manifest file '../../build/smornn/smornn.egg-info/SOURCES.txt'
+[3.233s] running build
+[3.233s] running build_py
+[3.234s] creating /home/fsai/fs-system-25/build/smornn/build
+[3.234s] creating /home/fsai/fs-system-25/build/smornn/build/lib
+[3.235s] creating /home/fsai/fs-system-25/build/smornn/build/lib/tests
+[3.235s] copying tests/__init__.py -> /home/fsai/fs-system-25/build/smornn/build/lib/tests
+[3.235s] copying tests/smornn_test.py -> /home/fsai/fs-system-25/build/smornn/build/lib/tests
+[3.241s] creating /home/fsai/fs-system-25/build/smornn/build/lib/smornn
+[3.242s] copying smornn/Smornn.py -> /home/fsai/fs-system-25/build/smornn/build/lib/smornn
+[3.242s] copying smornn/__init__.py -> /home/fsai/fs-system-25/build/smornn/build/lib/smornn
+[3.243s] copying smornn/smornnNode.py -> /home/fsai/fs-system-25/build/smornn/build/lib/smornn
+[3.244s] copying smornn/helpers.py -> /home/fsai/fs-system-25/build/smornn/build/lib/smornn
+[3.245s] running install
+[3.248s] running install_lib
+[3.252s] creating /home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages/tests
+[3.253s] copying /home/fsai/fs-system-25/build/smornn/build/lib/tests/__init__.py -> /home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages/tests
+[3.253s] copying /home/fsai/fs-system-25/build/smornn/build/lib/tests/smornn_test.py -> /home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages/tests
+[3.254s] creating /home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages/smornn
+[3.254s] copying /home/fsai/fs-system-25/build/smornn/build/lib/smornn/Smornn.py -> /home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages/smornn
+[3.254s] copying /home/fsai/fs-system-25/build/smornn/build/lib/smornn/__init__.py -> /home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages/smornn
+[3.256s] copying /home/fsai/fs-system-25/build/smornn/build/lib/smornn/smornnNode.py -> /home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages/smornn
+[3.256s] copying /home/fsai/fs-system-25/build/smornn/build/lib/smornn/helpers.py -> /home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages/smornn
+[3.259s] byte-compiling /home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages/tests/__init__.py to __init__.cpython-38.pyc
+[3.263s] byte-compiling /home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages/tests/smornn_test.py to smornn_test.cpython-38.pyc
+[3.267s] byte-compiling /home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages/smornn/Smornn.py to Smornn.cpython-38.pyc
+[3.269s] byte-compiling /home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages/smornn/__init__.py to __init__.cpython-38.pyc
+[3.270s] byte-compiling /home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages/smornn/smornnNode.py to smornnNode.cpython-38.pyc
+[3.273s] byte-compiling /home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages/smornn/helpers.py to helpers.cpython-38.pyc
+[3.274s] running install_data
+[3.275s] creating /home/fsai/fs-system-25/install/smornn/share/ament_index
+[3.275s] creating /home/fsai/fs-system-25/install/smornn/share/ament_index/resource_index
+[3.276s] creating /home/fsai/fs-system-25/install/smornn/share/ament_index/resource_index/packages
+[3.276s] copying resource/smornn -> /home/fsai/fs-system-25/install/smornn/share/ament_index/resource_index/packages
+[3.277s] copying package.xml -> /home/fsai/fs-system-25/install/smornn/share/smornn
+[3.277s] creating /home/fsai/fs-system-25/install/smornn/share/smornn/launch
+[3.278s] copying launch/smornn.launch.py -> /home/fsai/fs-system-25/install/smornn/share/smornn/launch
+[3.278s] creating /home/fsai/fs-system-25/install/smornn/share/smornn/config
+[3.278s] copying config/smornn_parameters.yaml -> /home/fsai/fs-system-25/install/smornn/share/smornn/config
+[3.279s] running install_egg_info
+[3.285s] Copying ../../build/smornn/smornn.egg-info to /home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages/smornn-2.0.0-py3.8.egg-info
+[3.289s] running install_scripts
+[3.346s] Installing smornn_node script to /home/fsai/fs-system-25/install/smornn/lib/smornn
+[3.348s] writing list of installed files to '/home/fsai/fs-system-25/build/smornn/install.log'
+[3.433s] Invoked command in '/home/fsai/fs-system-25/perception/smornn' returned '0': AMENT_PREFIX_PATH=/home/fsai/fs-system-25/install/asurt_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fsai/fs-system-25/install/asurt_msgs LD_LIBRARY_PATH=/home/fsai/fs-system-25/install/asurt_msgs/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/fsai/fs-system-25/build/smornn/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages:/home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/smornn build --build-base /home/fsai/fs-system-25/build/smornn/build install --record /home/fsai/fs-system-25/build/smornn/install.log --single-version-externally-managed install_data

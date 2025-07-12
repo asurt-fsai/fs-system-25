@@ -1,0 +1,14 @@
+[  0%] Built target asurt_msgs__cpp
+[ 12%] Built target asurt_msgs__rosidl_generator_c
+[ 24%] Built target asurt_msgs__rosidl_typesupport_cpp
+[ 35%] Built target asurt_msgs__rosidl_typesupport_fastrtps_cpp
+[ 47%] Built target asurt_msgs__rosidl_typesupport_introspection_cpp
+[ 59%] Built target asurt_msgs__rosidl_typesupport_introspection_c
+[ 70%] Built target asurt_msgs__rosidl_typesupport_c
+[ 82%] Built target asurt_msgs__rosidl_typesupport_fastrtps_c
+[ 82%] Built target asurt_msgs
+[ 83%] Built target asurt_msgs__py
+[ 94%] Built target asurt_msgs__python
+[ 96%] Built target asurt_msgs__rosidl_typesupport_introspection_c__pyext
+[ 98%] Built target asurt_msgs__rosidl_typesupport_fastrtps_c__pyext
+[100%] Built target asurt_msgs__rosidl_typesupport_c__pyext

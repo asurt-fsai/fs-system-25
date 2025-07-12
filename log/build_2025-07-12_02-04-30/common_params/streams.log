@@ -1,0 +1,45 @@
+[0.090s] Invoking command in '/home/fsai/fs-system-25/build/common_params': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/fsai/fs-system-25/dependencies/common_params -DCMAKE_INSTALL_PREFIX=/home/fsai/fs-system-25/install/common_params
+[0.350s] -- The C compiler identification is GNU 9.4.0
+[0.619s] -- The CXX compiler identification is GNU 9.4.0
+[0.638s] -- Check for working C compiler: /usr/bin/cc
+[0.942s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.948s] -- Detecting C compiler ABI info
+[1.282s] -- Detecting C compiler ABI info - done
+[1.326s] -- Detecting C compile features
+[1.328s] -- Detecting C compile features - done
+[1.338s] -- Check for working CXX compiler: /usr/bin/c++
+[1.690s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.695s] -- Detecting CXX compiler ABI info
+[2.031s] -- Detecting CXX compiler ABI info - done
+[2.081s] -- Detecting CXX compile features
+[2.083s] -- Detecting CXX compile features - done
+[2.090s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[2.173s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[2.173s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.867s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[3.106s] -- Added test 'lint_cmake' to check CMake code style
+[3.110s] -- Added test 'xmllint' to check XML markup files
+[3.119s] -- Configuring done
+[3.128s] -- Generating done
+[3.135s] -- Build files have been written to: /home/fsai/fs-system-25/build/common_params
+[3.149s] Invoked command in '/home/fsai/fs-system-25/build/common_params' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/fsai/fs-system-25/dependencies/common_params -DCMAKE_INSTALL_PREFIX=/home/fsai/fs-system-25/install/common_params
+[3.161s] Invoking command in '/home/fsai/fs-system-25/build/common_params': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/fsai/fs-system-25/build/common_params -- -j4 -l4
+[3.335s] Invoked command in '/home/fsai/fs-system-25/build/common_params' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/fsai/fs-system-25/build/common_params -- -j4 -l4
+[3.349s] Invoking command in '/home/fsai/fs-system-25/build/common_params': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/fsai/fs-system-25/build/common_params
+[3.382s] -- Install configuration: ""
+[3.383s] -- Installing: /home/fsai/fs-system-25/install/common_params/share/ament_index/resource_index/package_run_dependencies/common_params
+[3.384s] -- Installing: /home/fsai/fs-system-25/install/common_params/share/ament_index/resource_index/parent_prefix_path/common_params
+[3.384s] -- Installing: /home/fsai/fs-system-25/install/common_params/share/common_params/environment/ament_prefix_path.sh
+[3.385s] -- Installing: /home/fsai/fs-system-25/install/common_params/share/common_params/environment/ament_prefix_path.dsv
+[3.386s] -- Installing: /home/fsai/fs-system-25/install/common_params/share/common_params/environment/path.sh
+[3.386s] -- Installing: /home/fsai/fs-system-25/install/common_params/share/common_params/environment/path.dsv
+[3.387s] -- Installing: /home/fsai/fs-system-25/install/common_params/share/common_params/local_setup.bash
+[3.388s] -- Installing: /home/fsai/fs-system-25/install/common_params/share/common_params/local_setup.sh
+[3.389s] -- Installing: /home/fsai/fs-system-25/install/common_params/share/common_params/local_setup.zsh
+[3.390s] -- Installing: /home/fsai/fs-system-25/install/common_params/share/common_params/local_setup.dsv
+[3.390s] -- Installing: /home/fsai/fs-system-25/install/common_params/share/common_params/package.dsv
+[3.391s] -- Installing: /home/fsai/fs-system-25/install/common_params/share/ament_index/resource_index/packages/common_params
+[3.392s] -- Installing: /home/fsai/fs-system-25/install/common_params/share/common_params/cmake/common_paramsConfig.cmake
+[3.392s] -- Installing: /home/fsai/fs-system-25/install/common_params/share/common_params/cmake/common_paramsConfig-version.cmake
+[3.393s] -- Installing: /home/fsai/fs-system-25/install/common_params/share/common_params/package.xml
+[3.406s] Invoked command in '/home/fsai/fs-system-25/build/common_params' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/fsai/fs-system-25/build/common_params

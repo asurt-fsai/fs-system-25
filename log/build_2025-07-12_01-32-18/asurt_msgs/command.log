@@ -1,0 +1,1 @@
+Invoking command in '/home/fsai/fs-system-25/build/asurt_msgs': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/fsai/fs-system-25/build/asurt_msgs -- -j4 -l4

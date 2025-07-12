@@ -1,0 +1,320 @@
+[0.000000] (-) TimerEvent: {}
+[0.003352] (ackermann_msgs) JobQueued: {'identifier': 'ackermann_msgs', 'dependencies': OrderedDict()}
+[0.004065] (aloam_velodyne) JobQueued: {'identifier': 'aloam_velodyne', 'dependencies': OrderedDict()}
+[0.004264] (asurt_msgs) JobQueued: {'identifier': 'asurt_msgs', 'dependencies': OrderedDict()}
+[0.004363] (camera_interface) JobQueued: {'identifier': 'camera_interface', 'dependencies': OrderedDict()}
+[0.004890] (common_params) JobQueued: {'identifier': 'common_params', 'dependencies': OrderedDict()}
+[0.004991] (cones_to_marker) JobQueued: {'identifier': 'cones_to_marker', 'dependencies': OrderedDict()}
+[0.005188] (eufs_msgs) JobQueued: {'identifier': 'eufs_msgs', 'dependencies': OrderedDict()}
+[0.005576] (fast_gicp) JobQueued: {'identifier': 'fast_gicp', 'dependencies': OrderedDict()}
+[0.005690] (hdl_global_localization) JobQueued: {'identifier': 'hdl_global_localization', 'dependencies': OrderedDict()}
+[0.005833] (interfaces) JobQueued: {'identifier': 'interfaces', 'dependencies': OrderedDict()}
+[0.005908] (kp_reg) JobQueued: {'identifier': 'kp_reg', 'dependencies': OrderedDict()}
+[0.005992] (ndt_omp) JobQueued: {'identifier': 'ndt_omp', 'dependencies': OrderedDict()}
+[0.006172] (planning_apf) JobQueued: {'identifier': 'planning_apf', 'dependencies': OrderedDict()}
+[0.006356] (planning_trees) JobQueued: {'identifier': 'planning_trees', 'dependencies': OrderedDict()}
+[0.006729] (ros_numpy) JobQueued: {'identifier': 'ros_numpy', 'dependencies': OrderedDict()}
+[0.006803] (slam_manager) JobQueued: {'identifier': 'slam_manager', 'dependencies': OrderedDict()}
+[0.006910] (spinnaker_sdk_camera_driver) JobQueued: {'identifier': 'spinnaker_sdk_camera_driver', 'dependencies': OrderedDict()}
+[0.007023] (video_processor) JobQueued: {'identifier': 'video_processor', 'dependencies': OrderedDict()}
+[0.007173] (waypoint_cleaner) JobQueued: {'identifier': 'waypoint_cleaner', 'dependencies': OrderedDict()}
+[0.007420] (zed_opencv) JobQueued: {'identifier': 'zed_opencv', 'dependencies': OrderedDict()}
+[0.007513] (centerline_calc) JobQueued: {'identifier': 'centerline_calc', 'dependencies': OrderedDict([('ros_numpy', '/home/fsai/fs-system-25/install/ros_numpy')])}
+[0.007599] (hdl_localization) JobQueued: {'identifier': 'hdl_localization', 'dependencies': OrderedDict([('fast_gicp', '/home/fsai/fs-system-25/install/fast_gicp'), ('hdl_global_localization', '/home/fsai/fs-system-25/install/hdl_global_localization'), ('ndt_omp', '/home/fsai/fs-system-25/install/ndt_omp')])}
+[0.007686] (lqr) JobQueued: {'identifier': 'lqr', 'dependencies': OrderedDict([('ros_numpy', '/home/fsai/fs-system-25/install/ros_numpy')])}
+[0.007808] (moreo) JobQueued: {'identifier': 'moreo', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.007968] (mrpython_pcl) JobQueued: {'identifier': 'mrpython_pcl', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('common_params', '/home/fsai/fs-system-25/install/common_params')])}
+[0.008305] (pnp) JobQueued: {'identifier': 'pnp', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.008586] (pure_pursuit) JobQueued: {'identifier': 'pure_pursuit', 'dependencies': OrderedDict([('ackermann_msgs', '/home/fsai/fs-system-25/install/ackermann_msgs'), ('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('ros_numpy', '/home/fsai/fs-system-25/install/ros_numpy')])}
+[0.008710] (simple_pure_pursuit) JobQueued: {'identifier': 'simple_pure_pursuit', 'dependencies': OrderedDict([('ackermann_msgs', '/home/fsai/fs-system-25/install/ackermann_msgs'), ('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('ros_numpy', '/home/fsai/fs-system-25/install/ros_numpy')])}
+[0.008847] (smoreo) JobQueued: {'identifier': 'smoreo', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.009002] (smornn) JobQueued: {'identifier': 'smornn', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.009083] (supervisor) JobQueued: {'identifier': 'supervisor', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('ros_numpy', '/home/fsai/fs-system-25/install/ros_numpy')])}
+[0.009327] (trapper) JobQueued: {'identifier': 'trapper', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.009676] (visualizer) JobQueued: {'identifier': 'visualizer', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.009767] (yolov8) JobQueued: {'identifier': 'yolov8', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('camera_interface', '/home/fsai/fs-system-25/install/camera_interface')])}
+[0.009850] (tracker) JobQueued: {'identifier': 'tracker', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('camera_interface', '/home/fsai/fs-system-25/install/camera_interface'), ('yolov8', '/home/fsai/fs-system-25/install/yolov8')])}
+[0.009938] (asurt_msgs) JobStarted: {'identifier': 'asurt_msgs'}
+[0.040822] (ros_numpy) JobStarted: {'identifier': 'ros_numpy'}
+[0.070311] (ackermann_msgs) JobStarted: {'identifier': 'ackermann_msgs'}
+[0.098549] (camera_interface) JobStarted: {'identifier': 'camera_interface'}
+[0.099800] (-) TimerEvent: {}
+[0.158657] (asurt_msgs) JobProgress: {'identifier': 'asurt_msgs', 'progress': 'cmake'}
+[0.162438] (asurt_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/fsai/fs-system-25/dependencies/asurt_msgs', '-DCMAKE_INSTALL_PREFIX=/home/fsai/fs-system-25/install/asurt_msgs'], 'cwd': '/home/fsai/fs-system-25/build/asurt_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'fsai'), ('LC_TIME', 'en_GB.UTF-8'), ('SSH_AGENT_PID', '3441'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64:'), ('HOME', '/home/fsai'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_GB.UTF-8'), ('MANAGERPID', '3342'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'fsai'), ('JOURNAL_STREAM', '8:67285'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'fsai'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/foxy/bin:/usr/local/cuda-11.4/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/fsai-desktop:@/tmp/.ICE-unix/3476,unix/fsai-desktop:/tmp/.ICE-unix/3476'), ('INVOCATION_ID', 'bfb7f0af8f8e45638330b33c8ae1e5ef'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5f8c8475_84a1_4400_ac0b_4ed8eafe30b1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.103'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/fsai/fs-system-25/build/asurt_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/opt/ros/foxy')]), 'shell': False}
+[0.183963] (ros_numpy) JobProgress: {'identifier': 'ros_numpy', 'progress': 'cmake'}
+[0.188246] (ros_numpy) Command: {'cmd': ['/usr/bin/cmake', '/home/fsai/fs-system-25/dependencies/ros_numpy', '-DCATKIN_INSTALL_INTO_PREFIX_ROOT=0', '-DCMAKE_INSTALL_PREFIX=/home/fsai/fs-system-25/install/ros_numpy'], 'cwd': '/home/fsai/fs-system-25/build/ros_numpy', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'fsai'), ('LC_TIME', 'en_GB.UTF-8'), ('SSH_AGENT_PID', '3441'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64:'), ('HOME', '/home/fsai'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_GB.UTF-8'), ('MANAGERPID', '3342'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'fsai'), ('JOURNAL_STREAM', '8:67285'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'fsai'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/foxy/bin:/usr/local/cuda-11.4/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/fsai-desktop:@/tmp/.ICE-unix/3476,unix/fsai-desktop:/tmp/.ICE-unix/3476'), ('INVOCATION_ID', 'bfb7f0af8f8e45638330b33c8ae1e5ef'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5f8c8475_84a1_4400_ac0b_4ed8eafe30b1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.103'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/fsai/fs-system-25/build/ros_numpy'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6003')]), 'shell': False}
+[0.202263] (-) TimerEvent: {}
+[0.204754] (ackermann_msgs) JobProgress: {'identifier': 'ackermann_msgs', 'progress': 'cmake'}
+[0.207385] (ackermann_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/fsai/fs-system-25/dependencies/ackermann_msgs', '-DCMAKE_INSTALL_PREFIX=/home/fsai/fs-system-25/install/ackermann_msgs'], 'cwd': '/home/fsai/fs-system-25/build/ackermann_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'fsai'), ('LC_TIME', 'en_GB.UTF-8'), ('SSH_AGENT_PID', '3441'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64:'), ('HOME', '/home/fsai'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_GB.UTF-8'), ('MANAGERPID', '3342'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'fsai'), ('JOURNAL_STREAM', '8:67285'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'fsai'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/foxy/bin:/usr/local/cuda-11.4/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/fsai-desktop:@/tmp/.ICE-unix/3476,unix/fsai-desktop:/tmp/.ICE-unix/3476'), ('INVOCATION_ID', 'bfb7f0af8f8e45638330b33c8ae1e5ef'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5f8c8475_84a1_4400_ac0b_4ed8eafe30b1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.103'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/fsai/fs-system-25/build/ackermann_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/opt/ros/foxy')]), 'shell': False}
+[0.302975] (-) TimerEvent: {}
+[0.406233] (-) TimerEvent: {}
+[0.507141] (-) TimerEvent: {}
+[0.608192] (-) TimerEvent: {}
+[0.709063] (-) TimerEvent: {}
+[0.809931] (-) TimerEvent: {}
+[0.911548] (-) TimerEvent: {}
+[1.012908] (-) TimerEvent: {}
+[1.113855] (-) TimerEvent: {}
+[1.215496] (-) TimerEvent: {}
+[1.313431] (asurt_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 9.4.0\n'}
+[1.315405] (asurt_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 9.4.0\n'}
+[1.315912] (-) TimerEvent: {}
+[1.318576] (asurt_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[1.321720] (asurt_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- works\n'}
+[1.326748] (asurt_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.329851] (ros_numpy) StdoutLine: {'line': b'-- The C compiler identification is GNU 9.4.0\n'}
+[1.330693] (ros_numpy) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 9.4.0\n'}
+[1.331036] (ros_numpy) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[1.341084] (ackermann_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 9.4.0\n'}
+[1.341922] (ackermann_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 9.4.0\n'}
+[1.342249] (ackermann_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[1.359554] (ackermann_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- works\n'}
+[1.368353] (ackermann_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.416260] (-) TimerEvent: {}
+[1.433569] (ros_numpy) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- works\n'}
+[1.440717] (ros_numpy) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.516490] (-) TimerEvent: {}
+[1.617940] (-) TimerEvent: {}
+[1.702330] (asurt_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.718685] (-) TimerEvent: {}
+[1.742022] (ackermann_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.770592] (asurt_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.774466] (asurt_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.788076] (asurt_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++\n'}
+[1.794678] (ackermann_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.796455] (ackermann_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.808842] (ackermann_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++\n'}
+[1.819007] (-) TimerEvent: {}
+[1.845139] (ros_numpy) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.919216] (-) TimerEvent: {}
+[1.925605] (ros_numpy) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.929036] (ros_numpy) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.957004] (ros_numpy) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++\n'}
+[2.019530] (-) TimerEvent: {}
+[2.121056] (-) TimerEvent: {}
+[2.214758] (asurt_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ -- works\n'}
+[2.217640] (ackermann_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ -- works\n'}
+[2.221228] (-) TimerEvent: {}
+[2.223202] (ackermann_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.225147] (asurt_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.321433] (-) TimerEvent: {}
+[2.393404] (ros_numpy) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ -- works\n'}
+[2.401914] (ros_numpy) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.421703] (-) TimerEvent: {}
+[2.523103] (-) TimerEvent: {}
+[2.624563] (-) TimerEvent: {}
+[2.654343] (asurt_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.687145] (ackermann_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.709894] (asurt_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.712560] (asurt_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.724761] (-) TimerEvent: {}
+[2.733689] (asurt_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)\n'}
+[2.764565] (ackermann_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.768846] (ackermann_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.778082] (ackermann_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)\n'}
+[2.825040] (-) TimerEvent: {}
+[2.844475] (asurt_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") \n'}
+[2.847039] (asurt_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.850414] (ros_numpy) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.897024] (ackermann_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") \n'}
+[2.898009] (ackermann_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.925264] (-) TimerEvent: {}
+[2.928114] (ros_numpy) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.931897] (ros_numpy) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.979018] (ros_numpy) StderrLine: {'line': b'CMake Error at CMakeLists.txt:7 (find_package):\n'}
+[2.979896] (ros_numpy) StderrLine: {'line': b'  By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has\n'}
+[2.980207] (ros_numpy) StderrLine: {'line': b'  asked CMake to find a package configuration file provided by "catkin", but\n'}
+[2.980471] (ros_numpy) StderrLine: {'line': b'  CMake did not find one.\n'}
+[2.980731] (ros_numpy) StderrLine: {'line': b'\n'}
+[2.980975] (ros_numpy) StderrLine: {'line': b'  Could not find a package configuration file provided by "catkin" with any\n'}
+[2.981221] (ros_numpy) StderrLine: {'line': b'  of the following names:\n'}
+[2.981729] (ros_numpy) StderrLine: {'line': b'\n'}
+[2.982080] (ros_numpy) StderrLine: {'line': b'    catkinConfig.cmake\n'}
+[2.982382] (ros_numpy) StderrLine: {'line': b'    catkin-config.cmake\n'}
+[2.982675] (ros_numpy) StderrLine: {'line': b'\n'}
+[2.982973] (ros_numpy) StderrLine: {'line': b'  Add the installation prefix of "catkin" to CMAKE_PREFIX_PATH or set\n'}
+[2.983356] (ros_numpy) StderrLine: {'line': b'  "catkin_DIR" to a directory containing one of the above files.  If "catkin"\n'}
+[2.983686] (ros_numpy) StderrLine: {'line': b'  provides a separate development package or SDK, be sure it has been\n'}
+[2.984004] (ros_numpy) StderrLine: {'line': b'  installed.\n'}
+[2.984291] (ros_numpy) StderrLine: {'line': b'\n'}
+[2.984578] (ros_numpy) StderrLine: {'line': b'\n'}
+[2.984893] (ros_numpy) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[2.985483] (ros_numpy) StdoutLine: {'line': b'See also "/home/fsai/fs-system-25/build/ros_numpy/CMakeFiles/CMakeOutput.log".\n'}
+[3.010938] (ros_numpy) CommandEnded: {'returncode': 1}
+[3.025519] (-) TimerEvent: {}
+[3.126981] (-) TimerEvent: {}
+[3.140262] (ros_numpy) JobEnded: {'identifier': 'ros_numpy', 'rc': 1}
+[3.227395] (-) TimerEvent: {}
+[3.294247] (camera_interface) JobEnded: {'identifier': 'camera_interface', 'rc': 'SIGINT'}
+[3.327599] (-) TimerEvent: {}
+[3.428410] (-) TimerEvent: {}
+[3.529386] (-) TimerEvent: {}
+[3.630420] (-) TimerEvent: {}
+[3.731694] (-) TimerEvent: {}
+[3.749462] (asurt_msgs) StdoutLine: {'line': b'-- Found builtin_interfaces: 1.0.0 (/opt/ros/foxy/share/builtin_interfaces/cmake)\n'}
+[3.817316] (ackermann_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)\n'}
+[3.831885] (-) TimerEvent: {}
+[3.833201] (ackermann_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.866654] (ackermann_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)\n'}
+[3.869423] (asurt_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.895623] (asurt_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)\n'}
+[3.932149] (-) TimerEvent: {}
+[4.033832] (-) TimerEvent: {}
+[4.134864] (-) TimerEvent: {}
+[4.236150] (-) TimerEvent: {}
+[4.297396] (asurt_msgs) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  \n'}
+[4.322426] (ackermann_msgs) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  \n'}
+[4.336394] (-) TimerEvent: {}
+[4.408534] (asurt_msgs) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/foxy/include  \n'}
+[4.436094] (ackermann_msgs) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/foxy/include  \n'}
+[4.436920] (-) TimerEvent: {}
+[4.538469] (-) TimerEvent: {}
+[4.640203] (-) TimerEvent: {}
+[4.741812] (-) TimerEvent: {}
+[4.751925] (asurt_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.770104] (ackermann_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.842112] (-) TimerEvent: {}
+[4.894573] (asurt_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)\n'}
+[4.899882] (ackermann_msgs) StdoutLine: {'line': b'-- Found std_msgs: 2.0.5 (/opt/ros/foxy/share/std_msgs/cmake)\n'}
+[4.942425] (-) TimerEvent: {}
+[4.944550] (asurt_msgs) StdoutLine: {'line': b'-- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)\n'}
+[5.042679] (-) TimerEvent: {}
+[5.142194] (asurt_msgs) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)\n'}
+[5.143009] (-) TimerEvent: {}
+[5.143979] (ackermann_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") \n'}
+[5.149645] (asurt_msgs) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[5.155479] (asurt_msgs) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[5.243228] (-) TimerEvent: {}
+[5.344289] (-) TimerEvent: {}
+[5.445346] (-) TimerEvent: {}
+[5.516911] (asurt_msgs) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[5.518852] (asurt_msgs) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[5.545531] (-) TimerEvent: {}
+[5.646523] (-) TimerEvent: {}
+[5.747681] (-) TimerEvent: {}
+[5.808780] (ackermann_msgs) StdoutLine: {'line': b'-- Found ament_cmake_cppcheck: 0.9.8 (/opt/ros/foxy/share/ament_cmake_cppcheck/cmake)\n'}
+[5.817220] (ackermann_msgs) StdoutLine: {'line': b'-- Found ament_cmake_cpplint: 0.9.8 (/opt/ros/foxy/share/ament_cmake_cpplint/cmake)\n'}
+[5.825629] (ackermann_msgs) StdoutLine: {'line': b'-- Found ament_cmake_uncrustify: 0.9.8 (/opt/ros/foxy/share/ament_cmake_uncrustify/cmake)\n'}
+[5.835609] (ackermann_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)\n'}
+[5.848006] (-) TimerEvent: {}
+[5.869315] (asurt_msgs) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed\n'}
+[5.870222] (asurt_msgs) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads\n'}
+[5.948158] (-) TimerEvent: {}
+[6.049124] (-) TimerEvent: {}
+[6.148239] (asurt_msgs) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads - not found\n'}
+[6.149109] (asurt_msgs) StdoutLine: {'line': b'-- Looking for pthread_create in pthread\n'}
+[6.149532] (-) TimerEvent: {}
+[6.251044] (-) TimerEvent: {}
+[6.352112] (-) TimerEvent: {}
+[6.453065] (-) TimerEvent: {}
+[6.474017] (asurt_msgs) StdoutLine: {'line': b'-- Looking for pthread_create in pthread - found\n'}
+[6.478773] (asurt_msgs) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[6.553338] (-) TimerEvent: {}
+[6.558190] (ackermann_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[6.653608] (-) TimerEvent: {}
+[6.754713] (-) TimerEvent: {}
+[6.829634] (ackermann_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[6.854987] (-) TimerEvent: {}
+[6.933092] (ackermann_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") \n'}
+[6.937929] (ackermann_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)\n'}
+[6.955201] (-) TimerEvent: {}
+[7.025845] (asurt_msgs) StdoutLine: {'line': b'-- Found geometry_msgs: 2.0.5 (/opt/ros/foxy/share/geometry_msgs/cmake)\n'}
+[7.042618] (ackermann_msgs) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") \n'}
+[7.043510] (ackermann_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[7.043963] (ackermann_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8\n'}
+[7.044261] (ackermann_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.8.so\n'}
+[7.055454] (-) TimerEvent: {}
+[7.129311] (ackermann_msgs) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[7.147166] (asurt_msgs) StdoutLine: {'line': b'-- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)\n'}
+[7.155705] (-) TimerEvent: {}
+[7.256842] (-) TimerEvent: {}
+[7.357868] (-) TimerEvent: {}
+[7.375104] (ackermann_msgs) StdoutLine: {'line': b'-- Found ament_cmake_flake8: 0.9.8 (/opt/ros/foxy/share/ament_cmake_flake8/cmake)\n'}
+[7.382543] (ackermann_msgs) StdoutLine: {'line': b'-- Found ament_cmake_pep257: 0.9.8 (/opt/ros/foxy/share/ament_cmake_pep257/cmake)\n'}
+[7.441940] (ackermann_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[7.458139] (-) TimerEvent: {}
+[7.459155] (asurt_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") \n'}
+[7.558420] (-) TimerEvent: {}
+[7.660007] (-) TimerEvent: {}
+[7.704348] (ackermann_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[7.760332] (-) TimerEvent: {}
+[7.775648] (ackermann_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/fsai/fs-system-25/build/ackermann_msgs\n'}
+[7.814522] (ackermann_msgs) JobEnded: {'identifier': 'ackermann_msgs', 'rc': 'SIGINT'}
+[7.860592] (-) TimerEvent: {}
+[7.961563] (-) TimerEvent: {}
+[8.062592] (-) TimerEvent: {}
+[8.163668] (-) TimerEvent: {}
+[8.264694] (-) TimerEvent: {}
+[8.309967] (asurt_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)\n'}
+[8.364951] (-) TimerEvent: {}
+[8.465995] (-) TimerEvent: {}
+[8.566951] (-) TimerEvent: {}
+[8.667923] (-) TimerEvent: {}
+[8.768980] (-) TimerEvent: {}
+[8.869885] (-) TimerEvent: {}
+[8.970812] (-) TimerEvent: {}
+[9.071845] (-) TimerEvent: {}
+[9.172794] (-) TimerEvent: {}
+[9.190672] (asurt_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[9.272992] (-) TimerEvent: {}
+[9.373961] (-) TimerEvent: {}
+[9.474983] (-) TimerEvent: {}
+[9.576055] (-) TimerEvent: {}
+[9.605611] (asurt_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[9.676307] (-) TimerEvent: {}
+[9.698603] (asurt_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") \n'}
+[9.702518] (asurt_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)\n'}
+[9.776612] (-) TimerEvent: {}
+[9.796018] (asurt_msgs) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") \n'}
+[9.796995] (asurt_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[9.797321] (asurt_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8\n'}
+[9.797587] (asurt_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.8.so\n'}
+[9.873275] (asurt_msgs) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[9.876725] (-) TimerEvent: {}
+[9.977539] (-) TimerEvent: {}
+[10.078490] (-) TimerEvent: {}
+[10.162253] (asurt_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)\n'}
+[10.178655] (-) TimerEvent: {}
+[10.243523] (asurt_msgs) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[10.264173] (asurt_msgs) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[10.278788] (-) TimerEvent: {}
+[10.292351] (asurt_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[10.379067] (-) TimerEvent: {}
+[10.480163] (-) TimerEvent: {}
+[10.581166] (-) TimerEvent: {}
+[10.635101] (asurt_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[10.681463] (-) TimerEvent: {}
+[10.713476] (asurt_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/fsai/fs-system-25/build/asurt_msgs\n'}
+[10.750507] (asurt_msgs) JobEnded: {'identifier': 'asurt_msgs', 'rc': 'SIGINT'}
+[10.758075] (aloam_velodyne) JobSkipped: {'identifier': 'aloam_velodyne'}
+[10.758278] (common_params) JobSkipped: {'identifier': 'common_params'}
+[10.758458] (cones_to_marker) JobSkipped: {'identifier': 'cones_to_marker'}
+[10.758630] (eufs_msgs) JobSkipped: {'identifier': 'eufs_msgs'}
+[10.758767] (fast_gicp) JobSkipped: {'identifier': 'fast_gicp'}
+[10.758944] (hdl_global_localization) JobSkipped: {'identifier': 'hdl_global_localization'}
+[10.759077] (interfaces) JobSkipped: {'identifier': 'interfaces'}
+[10.759202] (kp_reg) JobSkipped: {'identifier': 'kp_reg'}
+[10.759404] (ndt_omp) JobSkipped: {'identifier': 'ndt_omp'}
+[10.759539] (planning_apf) JobSkipped: {'identifier': 'planning_apf'}
+[10.759662] (planning_trees) JobSkipped: {'identifier': 'planning_trees'}
+[10.759799] (slam_manager) JobSkipped: {'identifier': 'slam_manager'}
+[10.759922] (spinnaker_sdk_camera_driver) JobSkipped: {'identifier': 'spinnaker_sdk_camera_driver'}
+[10.760042] (video_processor) JobSkipped: {'identifier': 'video_processor'}
+[10.760161] (waypoint_cleaner) JobSkipped: {'identifier': 'waypoint_cleaner'}
+[10.760327] (zed_opencv) JobSkipped: {'identifier': 'zed_opencv'}
+[10.760442] (centerline_calc) JobSkipped: {'identifier': 'centerline_calc'}
+[10.760582] (hdl_localization) JobSkipped: {'identifier': 'hdl_localization'}
+[10.760671] (lqr) JobSkipped: {'identifier': 'lqr'}
+[10.760771] (moreo) JobSkipped: {'identifier': 'moreo'}
+[10.760838] (mrpython_pcl) JobSkipped: {'identifier': 'mrpython_pcl'}
+[10.760903] (pnp) JobSkipped: {'identifier': 'pnp'}
+[10.760969] (pure_pursuit) JobSkipped: {'identifier': 'pure_pursuit'}
+[10.761033] (simple_pure_pursuit) JobSkipped: {'identifier': 'simple_pure_pursuit'}
+[10.761098] (smoreo) JobSkipped: {'identifier': 'smoreo'}
+[10.761168] (smornn) JobSkipped: {'identifier': 'smornn'}
+[10.761236] (supervisor) JobSkipped: {'identifier': 'supervisor'}
+[10.761302] (trapper) JobSkipped: {'identifier': 'trapper'}
+[10.761368] (visualizer) JobSkipped: {'identifier': 'visualizer'}
+[10.761432] (yolov8) JobSkipped: {'identifier': 'yolov8'}
+[10.761509] (tracker) JobSkipped: {'identifier': 'tracker'}
+[10.761576] (-) EventReactorShutdown: {}

@@ -1,0 +1,454 @@
+[0.000000] (-) TimerEvent: {}
+[0.001216] (-) JobUnselected: {'identifier': 'ackermann_msgs'}
+[0.002228] (-) JobUnselected: {'identifier': 'aloam_velodyne'}
+[0.002385] (-) JobUnselected: {'identifier': 'camera_interface'}
+[0.002520] (-) JobUnselected: {'identifier': 'centerline_calc'}
+[0.003105] (-) JobUnselected: {'identifier': 'common_params'}
+[0.003232] (-) JobUnselected: {'identifier': 'cones_to_marker'}
+[0.003339] (-) JobUnselected: {'identifier': 'eufs_msgs'}
+[0.003463] (-) JobUnselected: {'identifier': 'fast_gicp'}
+[0.003558] (-) JobUnselected: {'identifier': 'hdl_global_localization'}
+[0.003672] (-) JobUnselected: {'identifier': 'hdl_localization'}
+[0.003779] (-) JobUnselected: {'identifier': 'interfaces'}
+[0.003867] (-) JobUnselected: {'identifier': 'kp_reg'}
+[0.003953] (-) JobUnselected: {'identifier': 'lqr'}
+[0.004420] (-) JobUnselected: {'identifier': 'moreo'}
+[0.004506] (-) JobUnselected: {'identifier': 'mrpython_pcl'}
+[0.004588] (-) JobUnselected: {'identifier': 'ndt_omp'}
+[0.004667] (-) JobUnselected: {'identifier': 'planning_apf'}
+[0.004866] (-) JobUnselected: {'identifier': 'planning_trees'}
+[0.004947] (-) JobUnselected: {'identifier': 'pnp'}
+[0.005070] (-) JobUnselected: {'identifier': 'pure_pursuit'}
+[0.005632] (-) JobUnselected: {'identifier': 'ros_numpy'}
+[0.006014] (-) JobUnselected: {'identifier': 'simple_pure_pursuit'}
+[0.006101] (-) JobUnselected: {'identifier': 'slam_manager'}
+[0.006180] (-) JobUnselected: {'identifier': 'smornn'}
+[0.006254] (-) JobUnselected: {'identifier': 'spinnaker_sdk_camera_driver'}
+[0.006328] (-) JobUnselected: {'identifier': 'supervisor'}
+[0.006411] (-) JobUnselected: {'identifier': 'tracker'}
+[0.006516] (-) JobUnselected: {'identifier': 'trapper'}
+[0.006590] (-) JobUnselected: {'identifier': 'video_processor'}
+[0.006662] (-) JobUnselected: {'identifier': 'visualizer'}
+[0.006749] (-) JobUnselected: {'identifier': 'waypoint_cleaner'}
+[0.006821] (-) JobUnselected: {'identifier': 'yolov8'}
+[0.006892] (-) JobUnselected: {'identifier': 'zed_opencv'}
+[0.006993] (asurt_msgs) JobQueued: {'identifier': 'asurt_msgs', 'dependencies': OrderedDict()}
+[0.007085] (smoreo) JobQueued: {'identifier': 'smoreo', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.007179] (asurt_msgs) JobStarted: {'identifier': 'asurt_msgs'}
+[0.044600] (asurt_msgs) JobProgress: {'identifier': 'asurt_msgs', 'progress': 'cmake'}
+[0.048603] (asurt_msgs) JobProgress: {'identifier': 'asurt_msgs', 'progress': 'build'}
+[0.051903] (asurt_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/fsai/fs-system-25/build/asurt_msgs', '--', '-j4', '-l4'], 'cwd': '/home/fsai/fs-system-25/build/asurt_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'fsai'), ('LC_TIME', 'en_GB.UTF-8'), ('SSH_AGENT_PID', '3441'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64:'), ('HOME', '/home/fsai'), ('OLDPWD', '/home/fsai'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_GB.UTF-8'), ('MANAGERPID', '3342'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'fsai'), ('JOURNAL_STREAM', '8:67285'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'fsai'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/foxy/bin:/usr/local/cuda-11.4/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/fsai-desktop:@/tmp/.ICE-unix/3476,unix/fsai-desktop:/tmp/.ICE-unix/3476'), ('INVOCATION_ID', 'bfb7f0af8f8e45638330b33c8ae1e5ef'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5f8c8475_84a1_4400_ac0b_4ed8eafe30b1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.103'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/fsai/fs-system-25/build/asurt_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/opt/ros/foxy')]), 'shell': False}
+[0.098960] (-) TimerEvent: {}
+[0.200186] (-) TimerEvent: {}
+[0.301330] (-) TimerEvent: {}
+[0.313631] (asurt_msgs) StdoutLine: {'line': b'[  0%] Built target asurt_msgs__cpp\n'}
+[0.327437] (asurt_msgs) StdoutLine: {'line': b'[ 12%] Built target asurt_msgs__rosidl_generator_c\n'}
+[0.401585] (-) TimerEvent: {}
+[0.439710] (asurt_msgs) StdoutLine: {'line': b'[ 36%] Built target asurt_msgs__rosidl_typesupport_introspection_cpp\n'}
+[0.440447] (asurt_msgs) StdoutLine: {'line': b'[ 36%] Built target asurt_msgs__rosidl_typesupport_cpp\n'}
+[0.456269] (asurt_msgs) StdoutLine: {'line': b'[ 47%] Built target asurt_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[0.462910] (asurt_msgs) StdoutLine: {'line': b'[ 59%] Built target asurt_msgs__rosidl_typesupport_introspection_c\n'}
+[0.501818] (-) TimerEvent: {}
+[0.546914] (asurt_msgs) StdoutLine: {'line': b'[ 70%] Built target asurt_msgs__rosidl_typesupport_c\n'}
+[0.578731] (asurt_msgs) StdoutLine: {'line': b'[ 82%] Built target asurt_msgs__rosidl_typesupport_fastrtps_c\n'}
+[0.601996] (-) TimerEvent: {}
+[0.667213] (asurt_msgs) StdoutLine: {'line': b'[ 82%] Built target asurt_msgs\n'}
+[0.702274] (-) TimerEvent: {}
+[0.762663] (asurt_msgs) StdoutLine: {'line': b'[ 83%] Built target asurt_msgs__py\n'}
+[0.802533] (-) TimerEvent: {}
+[0.892712] (asurt_msgs) StdoutLine: {'line': b'[ 94%] Built target asurt_msgs__python\n'}
+[0.902755] (-) TimerEvent: {}
+[1.003726] (-) TimerEvent: {}
+[1.006549] (asurt_msgs) StdoutLine: {'line': b'[ 97%] Built target asurt_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[1.007488] (asurt_msgs) StdoutLine: {'line': b'[100%] Built target asurt_msgs__rosidl_typesupport_c__pyext\n'}
+[1.008105] (asurt_msgs) StdoutLine: {'line': b'[ 99%] Built target asurt_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[1.071446] (asurt_msgs) CommandEnded: {'returncode': 0}
+[1.075509] (asurt_msgs) JobProgress: {'identifier': 'asurt_msgs', 'progress': 'install'}
+[1.104603] (-) TimerEvent: {}
+[1.124739] (asurt_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/fsai/fs-system-25/build/asurt_msgs'], 'cwd': '/home/fsai/fs-system-25/build/asurt_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'fsai'), ('LC_TIME', 'en_GB.UTF-8'), ('SSH_AGENT_PID', '3441'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64:'), ('HOME', '/home/fsai'), ('OLDPWD', '/home/fsai'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_GB.UTF-8'), ('MANAGERPID', '3342'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'fsai'), ('JOURNAL_STREAM', '8:67285'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'fsai'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/foxy/bin:/usr/local/cuda-11.4/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/fsai-desktop:@/tmp/.ICE-unix/3476,unix/fsai-desktop:/tmp/.ICE-unix/3476'), ('INVOCATION_ID', 'bfb7f0af8f8e45638330b33c8ae1e5ef'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5f8c8475_84a1_4400_ac0b_4ed8eafe30b1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.103'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/fsai/fs-system-25/build/asurt_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/opt/ros/foxy')]), 'shell': False}
+[1.167117] (asurt_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.167982] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/ament_index/resource_index/rosidl_interfaces/asurt_msgs\n'}
+[1.168793] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs\n'}
+[1.169352] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg\n'}
+[1.169837] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/key_points.h\n'}
+[1.170281] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail\n'}
+[1.170605] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img_array__functions.h\n'}
+[1.171128] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark_array__type_support.h\n'}
+[1.171626] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/key_points__type_support.h\n'}
+[1.172196] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/roadstate__functions.h\n'}
+[1.172718] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_box__type_support.h\n'}
+[1.173271] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark_array__functions.h\n'}
+[1.173875] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/roadstate__struct.h\n'}
+[1.174396] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_box__functions.h\n'}
+[1.174925] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/node_status__functions.c\n'}
+[1.175482] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/node_status__functions.h\n'}
+[1.176076] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/key_points__functions.h\n'}
+[1.176592] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img__functions.c\n'}
+[1.177208] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img_array__type_support.h\n'}
+[1.178385] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/roadstate__functions.c\n'}
+[1.178941] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark_array__functions.c\n'}
+[1.179516] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img__type_support.h\n'}
+[1.180036] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img__struct.h\n'}
+[1.180519] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark__type_support.h\n'}
+[1.181039] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark_array__struct.h\n'}
+[1.181685] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/key_points__struct.h\n'}
+[1.182180] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cloud_info__functions.c\n'}
+[1.182888] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img_array__struct.h\n'}
+[1.183416] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/roadstate__type_support.h\n'}
+[1.183784] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_boxes__struct.h\n'}
+[1.184287] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/node_status__type_support.h\n'}
+[1.184810] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_box__struct.h\n'}
+[1.185447] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark__functions.h\n'}
+[1.185993] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_boxes__type_support.h\n'}
+[1.186524] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_box__functions.c\n'}
+[1.187076] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/key_points__functions.c\n'}
+[1.187739] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark__struct.h\n'}
+[1.188233] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img__functions.h\n'}
+[1.188782] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark__functions.c\n'}
+[1.189369] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_boxes__functions.h\n'}
+[1.189957] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cloud_info__functions.h\n'}
+[1.190634] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_boxes__functions.c\n'}
+[1.191116] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cloud_info__struct.h\n'}
+[1.191577] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/node_status__struct.h\n'}
+[1.192182] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cloud_info__type_support.h\n'}
+[1.192674] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img_array__functions.c\n'}
+[1.193345] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/landmark.h\n'}
+[1.193800] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/cone_img_array.h\n'}
+[1.194341] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/cloud_info.h\n'}
+[1.194867] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/roadstate.h\n'}
+[1.195381] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/node_status.h\n'}
+[1.195889] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/landmark_array.h\n'}
+[1.196381] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/cone_img.h\n'}
+[1.196836] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/bounding_boxes.h\n'}
+[1.197414] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[1.197888] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/bounding_box.h\n'}
+[1.198939] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/environment/library_path.sh\n'}
+[1.199719] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/environment/library_path.dsv\n'}
+[1.200696] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/libasurt_msgs__rosidl_generator_c.so\n'}
+[1.203237] (asurt_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/fsai/fs-system-25/install/asurt_msgs/lib/libasurt_msgs__rosidl_generator_c.so" to ""\n'}
+[1.203594] (asurt_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs\n'}
+[1.204031] (asurt_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg\n'}
+[1.204348] (-) TimerEvent: {}
+[1.205240] (asurt_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail\n'}
+[1.205649] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/node_status__rosidl_typesupport_fastrtps_c.h\n'}
+[1.205994] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark_array__rosidl_typesupport_fastrtps_c.h\n'}
+[1.206351] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark__rosidl_typesupport_fastrtps_c.h\n'}
+[1.206724] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/roadstate__rosidl_typesupport_fastrtps_c.h\n'}
+[1.206982] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cloud_info__rosidl_typesupport_fastrtps_c.h\n'}
+[1.207285] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/key_points__rosidl_typesupport_fastrtps_c.h\n'}
+[1.207699] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img_array__rosidl_typesupport_fastrtps_c.h\n'}
+[1.208214] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_box__rosidl_typesupport_fastrtps_c.h\n'}
+[1.208728] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_boxes__rosidl_typesupport_fastrtps_c.h\n'}
+[1.209319] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img__rosidl_typesupport_fastrtps_c.h\n'}
+[1.209784] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[1.210736] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/libasurt_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[1.213078] (asurt_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/fsai/fs-system-25/install/asurt_msgs/lib/libasurt_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[1.213541] (asurt_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs\n'}
+[1.214020] (asurt_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg\n'}
+[1.214378] (asurt_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail\n'}
+[1.214667] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/roadstate__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.215122] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.215475] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.215851] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_boxes__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.217085] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/node_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.217811] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cloud_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.218299] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_box__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.218779] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/key_points__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.219285] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img_array__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.219810] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/dds_fastrtps\n'}
+[1.220358] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark_array__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.220810] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[1.221804] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/libasurt_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[1.225318] (asurt_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/fsai/fs-system-25/install/asurt_msgs/lib/libasurt_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[1.225817] (asurt_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs\n'}
+[1.226179] (asurt_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg\n'}
+[1.226593] (asurt_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail\n'}
+[1.226890] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_boxes__type_support.c\n'}
+[1.227232] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark__rosidl_typesupport_introspection_c.h\n'}
+[1.227579] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/key_points__type_support.c\n'}
+[1.228024] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark_array__type_support.c\n'}
+[1.228572] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark__type_support.c\n'}
+[1.229102] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_boxes__rosidl_typesupport_introspection_c.h\n'}
+[1.229680] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/node_status__rosidl_typesupport_introspection_c.h\n'}
+[1.230266] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/node_status__type_support.c\n'}
+[1.230761] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img_array__type_support.c\n'}
+[1.231317] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img__type_support.c\n'}
+[1.231825] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cloud_info__rosidl_typesupport_introspection_c.h\n'}
+[1.232581] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img_array__rosidl_typesupport_introspection_c.h\n'}
+[1.233363] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/roadstate__rosidl_typesupport_introspection_c.h\n'}
+[1.233897] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark_array__rosidl_typesupport_introspection_c.h\n'}
+[1.234872] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cloud_info__type_support.c\n'}
+[1.235490] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img__rosidl_typesupport_introspection_c.h\n'}
+[1.236019] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_box__rosidl_typesupport_introspection_c.h\n'}
+[1.236770] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/key_points__rosidl_typesupport_introspection_c.h\n'}
+[1.237458] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/roadstate__type_support.c\n'}
+[1.237897] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_box__type_support.c\n'}
+[1.238263] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[1.239235] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/libasurt_msgs__rosidl_typesupport_introspection_c.so\n'}
+[1.241420] (asurt_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/fsai/fs-system-25/install/asurt_msgs/lib/libasurt_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[1.242011] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/libasurt_msgs__rosidl_typesupport_c.so\n'}
+[1.243940] (asurt_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/fsai/fs-system-25/install/asurt_msgs/lib/libasurt_msgs__rosidl_typesupport_c.so" to ""\n'}
+[1.244355] (asurt_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs\n'}
+[1.244774] (asurt_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg\n'}
+[1.245025] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/key_points.hpp\n'}
+[1.245439] (asurt_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail\n'}
+[1.245737] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_boxes__traits.hpp\n'}
+[1.246069] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cloud_info__type_support.hpp\n'}
+[1.246558] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_box__traits.hpp\n'}
+[1.247061] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/node_status__builder.hpp\n'}
+[1.247641] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/roadstate__builder.hpp\n'}
+[1.248164] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img__traits.hpp\n'}
+[1.248665] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/node_status__type_support.hpp\n'}
+[1.249154] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark_array__struct.hpp\n'}
+[1.249769] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_boxes__builder.hpp\n'}
+[1.250560] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img_array__traits.hpp\n'}
+[1.250959] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/roadstate__traits.hpp\n'}
+[1.251412] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark__builder.hpp\n'}
+[1.251867] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/key_points__type_support.hpp\n'}
+[1.252345] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cloud_info__traits.hpp\n'}
+[1.252968] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/key_points__struct.hpp\n'}
+[1.253570] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_box__builder.hpp\n'}
+[1.254111] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark__struct.hpp\n'}
+[1.254666] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/node_status__traits.hpp\n'}
+[1.255139] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img_array__builder.hpp\n'}
+[1.255616] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img_array__type_support.hpp\n'}
+[1.256339] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/roadstate__struct.hpp\n'}
+[1.256851] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img_array__struct.hpp\n'}
+[1.257444] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark__traits.hpp\n'}
+[1.257971] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/node_status__struct.hpp\n'}
+[1.258490] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_boxes__struct.hpp\n'}
+[1.259032] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/roadstate__type_support.hpp\n'}
+[1.259525] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_boxes__type_support.hpp\n'}
+[1.260031] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_box__struct.hpp\n'}
+[1.260587] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img__builder.hpp\n'}
+[1.261089] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img__struct.hpp\n'}
+[1.261822] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark_array__type_support.hpp\n'}
+[1.262328] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark_array__traits.hpp\n'}
+[1.262870] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark_array__builder.hpp\n'}
+[1.263372] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cloud_info__builder.hpp\n'}
+[1.263866] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/key_points__builder.hpp\n'}
+[1.264372] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cloud_info__struct.hpp\n'}
+[1.264910] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/key_points__traits.hpp\n'}
+[1.265452] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark__type_support.hpp\n'}
+[1.265988] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_box__type_support.hpp\n'}
+[1.266566] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img__type_support.hpp\n'}
+[1.266958] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/cloud_info.hpp\n'}
+[1.267471] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/landmark_array.hpp\n'}
+[1.267957] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/roadstate.hpp\n'}
+[1.268463] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/bounding_boxes.hpp\n'}
+[1.268942] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/cone_img_array.hpp\n'}
+[1.269631] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[1.270104] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/node_status.hpp\n'}
+[1.270593] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/bounding_box.hpp\n'}
+[1.271074] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/landmark.hpp\n'}
+[1.271559] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/cone_img.hpp\n'}
+[1.272366] (asurt_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs\n'}
+[1.272820] (asurt_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg\n'}
+[1.273284] (asurt_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail\n'}
+[1.273525] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/roadstate__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.273902] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_box__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.274283] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark_array__type_support.cpp\n'}
+[1.274762] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/key_points__type_support.cpp\n'}
+[1.275264] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cloud_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.275769] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_boxes__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.276280] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.276829] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_box__type_support.cpp\n'}
+[1.277430] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/key_points__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.277936] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark_array__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.278449] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img_array__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.278957] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img__type_support.cpp\n'}
+[1.279500] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.280041] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/landmark__type_support.cpp\n'}
+[1.280531] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cone_img_array__type_support.cpp\n'}
+[1.281070] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/node_status__type_support.cpp\n'}
+[1.281690] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/cloud_info__type_support.cpp\n'}
+[1.282226] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/bounding_boxes__type_support.cpp\n'}
+[1.282833] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/node_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.283307] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/include/asurt_msgs/msg/detail/roadstate__type_support.cpp\n'}
+[1.284299] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/libasurt_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[1.288007] (asurt_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/fsai/fs-system-25/install/asurt_msgs/lib/libasurt_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[1.288510] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/libasurt_msgs__rosidl_typesupport_cpp.so\n'}
+[1.290623] (asurt_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/fsai/fs-system-25/install/asurt_msgs/lib/libasurt_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[1.291080] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/environment/pythonpath.sh\n'}
+[1.291849] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/environment/pythonpath.dsv\n'}
+[1.292851] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/__init__.py\n'}
+[1.304644] (-) TimerEvent: {}
+[1.405607] (-) TimerEvent: {}
+[1.407706] (asurt_msgs) StdoutLine: {'line': b"Compiling '/home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/__init__.py'...\n"}
+[1.421002] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg\n'}
+[1.421778] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_landmark_array_s.c\n'}
+[1.422450] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_cone_img_s.c\n'}
+[1.423045] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/__init__.py\n'}
+[1.423576] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_node_status_s.c\n'}
+[1.424129] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_bounding_boxes_s.c\n'}
+[1.424720] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_cloud_info_s.c\n'}
+[1.425459] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_cone_img.py\n'}
+[1.426020] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_bounding_box.py\n'}
+[1.426546] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_bounding_box_s.c\n'}
+[1.427109] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_cone_img_array.py\n'}
+[1.427601] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_key_points.py\n'}
+[1.428147] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_roadstate_s.c\n'}
+[1.428651] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_node_status.py\n'}
+[1.429254] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_landmark.py\n'}
+[1.429752] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_cone_img_array_s.c\n'}
+[1.430242] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_landmark_s.c\n'}
+[1.430735] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_bounding_boxes.py\n'}
+[1.431285] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_landmark_array.py\n'}
+[1.431789] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_roadstate.py\n'}
+[1.432346] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_key_points_s.c\n'}
+[1.433030] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/msg/_cloud_info.py\n'}
+[1.434471] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/asurt_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so\n'}
+[1.437273] (asurt_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/asurt_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so" to ""\n'}
+[1.438714] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/asurt_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so\n'}
+[1.440206] (asurt_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/asurt_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so" to ""\n'}
+[1.440874] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/asurt_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so\n'}
+[1.443288] (asurt_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages/asurt_msgs/asurt_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so" to ""\n'}
+[1.443772] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/lib/libasurt_msgs__python.so\n'}
+[1.446328] (asurt_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/fsai/fs-system-25/install/asurt_msgs/lib/libasurt_msgs__python.so" to ""\n'}
+[1.446854] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/Landmark.idl\n'}
+[1.447582] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/LandmarkArray.idl\n'}
+[1.448251] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/NodeStatus.idl\n'}
+[1.448932] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/Roadstate.idl\n'}
+[1.449740] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/CloudInfo.idl\n'}
+[1.450446] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/BoundingBox.idl\n'}
+[1.451413] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/BoundingBoxes.idl\n'}
+[1.451925] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/ConeImg.idl\n'}
+[1.452542] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/ConeImgArray.idl\n'}
+[1.453310] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/KeyPoints.idl\n'}
+[1.454156] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/Landmark.msg\n'}
+[1.454798] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/LandmarkArray.msg\n'}
+[1.455447] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/NodeStatus.msg\n'}
+[1.456061] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/Roadstate.msg\n'}
+[1.456735] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/CloudInfo.msg\n'}
+[1.457424] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/BoundingBox.msg\n'}
+[1.458067] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/BoundingBoxes.msg\n'}
+[1.458701] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/ConeImg.msg\n'}
+[1.459360] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/ConeImgArray.msg\n'}
+[1.460046] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/msg/KeyPoints.msg\n'}
+[1.460905] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/ament_index/resource_index/package_run_dependencies/asurt_msgs\n'}
+[1.461744] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/ament_index/resource_index/parent_prefix_path/asurt_msgs\n'}
+[1.462444] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/environment/ament_prefix_path.sh\n'}
+[1.463128] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/environment/ament_prefix_path.dsv\n'}
+[1.463771] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/environment/path.sh\n'}
+[1.464429] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/environment/path.dsv\n'}
+[1.465068] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/local_setup.bash\n'}
+[1.465744] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/local_setup.sh\n'}
+[1.466449] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/local_setup.zsh\n'}
+[1.467117] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/local_setup.dsv\n'}
+[1.467805] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/package.dsv\n'}
+[1.468609] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/ament_index/resource_index/packages/asurt_msgs\n'}
+[1.469667] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/asurt_msgs__rosidl_generator_cExport.cmake\n'}
+[1.470461] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/asurt_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[1.471236] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/asurt_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[1.471974] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/asurt_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[1.472752] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/asurt_msgs__rosidl_typesupport_cExport.cmake\n'}
+[1.473516] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/asurt_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[1.474331] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/asurt_msgs__rosidl_generator_cppExport.cmake\n'}
+[1.475181] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/asurt_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[1.475904] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/asurt_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[1.476713] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/asurt_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[1.477499] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/asurt_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[1.478172] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[1.478810] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[1.479535] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[1.480350] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[1.480967] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[1.481670] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[1.482302] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[1.482940] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/asurt_msgsConfig.cmake\n'}
+[1.483501] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/cmake/asurt_msgsConfig-version.cmake\n'}
+[1.484212] (asurt_msgs) StdoutLine: {'line': b'-- Installing: /home/fsai/fs-system-25/install/asurt_msgs/share/asurt_msgs/package.xml\n'}
+[1.494342] (asurt_msgs) CommandEnded: {'returncode': 0}
+[1.505996] (-) TimerEvent: {}
+[1.594181] (asurt_msgs) JobEnded: {'identifier': 'asurt_msgs', 'rc': 0}
+[1.599329] (smoreo) JobStarted: {'identifier': 'smoreo'}
+[1.606179] (-) TimerEvent: {}
+[1.707503] (-) TimerEvent: {}
+[1.810203] (-) TimerEvent: {}
+[1.911064] (-) TimerEvent: {}
+[2.011961] (-) TimerEvent: {}
+[2.112876] (-) TimerEvent: {}
+[2.213946] (-) TimerEvent: {}
+[2.314938] (-) TimerEvent: {}
+[2.416101] (-) TimerEvent: {}
+[2.518755] (-) TimerEvent: {}
+[2.622188] (-) TimerEvent: {}
+[2.723153] (-) TimerEvent: {}
+[2.823998] (-) TimerEvent: {}
+[2.924869] (-) TimerEvent: {}
+[3.025803] (-) TimerEvent: {}
+[3.126701] (-) TimerEvent: {}
+[3.227725] (-) TimerEvent: {}
+[3.328575] (-) TimerEvent: {}
+[3.429461] (-) TimerEvent: {}
+[3.530332] (-) TimerEvent: {}
+[3.631222] (-) TimerEvent: {}
+[3.732093] (-) TimerEvent: {}
+[3.833027] (-) TimerEvent: {}
+[3.934238] (-) TimerEvent: {}
+[3.953946] (smoreo) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/smoreo', 'build', '--build-base', '/home/fsai/fs-system-25/build/smoreo/build', 'install', '--record', '/home/fsai/fs-system-25/build/smoreo/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/fsai/fs-system-25/perception/smoreo', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'fsai', 'LC_TIME': 'en_GB.UTF-8', 'SSH_AGENT_PID': '3441', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/fsai/fs-system-25/install/asurt_msgs/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64', 'HOME': '/home/fsai', 'OLDPWD': '/home/fsai', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'en_GB.UTF-8', 'MANAGERPID': '3342', 'DBUS_STARTER_BUS_TYPE': 'session', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'ROS_DISTRO': 'foxy', 'LOGNAME': 'fsai', 'JOURNAL_STREAM': '8:67285', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'fsai', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '2', 'PATH': '/opt/ros/foxy/bin:/usr/local/cuda-11.4/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/fsai-desktop:@/tmp/.ICE-unix/3476,unix/fsai-desktop:/tmp/.ICE-unix/3476', 'INVOCATION_ID': 'bfb7f0af8f8e45638330b33c8ae1e5ef', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'en_GB.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/5f8c8475_84a1_4400_ac0b_4ed8eafe30b1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'en_GB.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.103', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/fsai/fs-system-25/install/asurt_msgs:/opt/ros/foxy', 'SHELL': '/bin/bash', 'LC_NAME': 'en_GB.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'en_GB.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'LC_IDENTIFICATION': 'en_GB.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/fsai/fs-system-25/build/smoreo', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/fsai/fs-system-25/build/smoreo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages:/home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages', 'LC_NUMERIC': 'en_GB.UTF-8', 'LC_PAPER': 'en_GB.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6003', 'CMAKE_PREFIX_PATH': '/home/fsai/fs-system-25/install/asurt_msgs'}, 'shell': False}
+[4.034562] (-) TimerEvent: {}
+[4.135729] (-) TimerEvent: {}
+[4.236613] (-) TimerEvent: {}
+[4.337719] (-) TimerEvent: {}
+[4.438706] (-) TimerEvent: {}
+[4.539800] (-) TimerEvent: {}
+[4.640970] (-) TimerEvent: {}
+[4.734740] (smoreo) StdoutLine: {'line': b'running egg_info\n'}
+[4.737427] (smoreo) StdoutLine: {'line': b'creating ../../build/smoreo/smoreo.egg-info\n'}
+[4.738129] (smoreo) StdoutLine: {'line': b'writing ../../build/smoreo/smoreo.egg-info/PKG-INFO\n'}
+[4.738969] (smoreo) StdoutLine: {'line': b'writing dependency_links to ../../build/smoreo/smoreo.egg-info/dependency_links.txt\n'}
+[4.739520] (smoreo) StdoutLine: {'line': b'writing entry points to ../../build/smoreo/smoreo.egg-info/entry_points.txt\n'}
+[4.740146] (smoreo) StdoutLine: {'line': b'writing requirements to ../../build/smoreo/smoreo.egg-info/requires.txt\n'}
+[4.740451] (smoreo) StdoutLine: {'line': b'writing top-level names to ../../build/smoreo/smoreo.egg-info/top_level.txt\n'}
+[4.741087] (-) TimerEvent: {}
+[4.754818] (smoreo) StdoutLine: {'line': b"writing manifest file '../../build/smoreo/smoreo.egg-info/SOURCES.txt'\n"}
+[4.841428] (-) TimerEvent: {}
+[4.867879] (smoreo) StdoutLine: {'line': b"reading manifest file '../../build/smoreo/smoreo.egg-info/SOURCES.txt'\n"}
+[4.870748] (smoreo) StdoutLine: {'line': b"writing manifest file '../../build/smoreo/smoreo.egg-info/SOURCES.txt'\n"}
+[4.871562] (smoreo) StdoutLine: {'line': b'running build\n'}
+[4.871866] (smoreo) StdoutLine: {'line': b'running build_py\n'}
+[4.872481] (smoreo) StdoutLine: {'line': b'creating /home/fsai/fs-system-25/build/smoreo/build\n'}
+[4.872833] (smoreo) StdoutLine: {'line': b'creating /home/fsai/fs-system-25/build/smoreo/build/lib\n'}
+[4.873241] (smoreo) StdoutLine: {'line': b'creating /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo\n'}
+[4.873825] (smoreo) StdoutLine: {'line': b'copying smoreo/smoreo.py -> /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo\n'}
+[4.874112] (smoreo) StdoutLine: {'line': b'copying smoreo/__init__.py -> /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo\n'}
+[4.874598] (smoreo) StdoutLine: {'line': b'copying smoreo/smoreo_system.py -> /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo\n'}
+[4.875078] (smoreo) StdoutLine: {'line': b'copying smoreo/tuner.py -> /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo\n'}
+[4.875822] (smoreo) StdoutLine: {'line': b'copying smoreo/utils.py -> /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo\n'}
+[4.877031] (smoreo) StdoutLine: {'line': b'running install\n'}
+[4.880071] (smoreo) StdoutLine: {'line': b'running install_lib\n'}
+[4.883900] (smoreo) StdoutLine: {'line': b'creating /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo\n'}
+[4.884578] (smoreo) StdoutLine: {'line': b'copying /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo/smoreo.py -> /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo\n'}
+[4.885070] (smoreo) StdoutLine: {'line': b'copying /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo/__init__.py -> /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo\n'}
+[4.885647] (smoreo) StdoutLine: {'line': b'copying /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo/smoreo_system.py -> /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo\n'}
+[4.886122] (smoreo) StdoutLine: {'line': b'copying /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo/tuner.py -> /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo\n'}
+[4.886534] (smoreo) StdoutLine: {'line': b'copying /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo/utils.py -> /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo\n'}
+[4.888472] (smoreo) StdoutLine: {'line': b'byte-compiling /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo/smoreo.py to smoreo.cpython-38.pyc\n'}
+[4.896501] (smoreo) StdoutLine: {'line': b'byte-compiling /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo/__init__.py to __init__.cpython-38.pyc\n'}
+[4.897328] (smoreo) StdoutLine: {'line': b'byte-compiling /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo/smoreo_system.py to smoreo_system.cpython-38.pyc\n'}
+[4.901841] (smoreo) StdoutLine: {'line': b'byte-compiling /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo/tuner.py to tuner.cpython-38.pyc\n'}
+[4.904833] (smoreo) StdoutLine: {'line': b'byte-compiling /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo/utils.py to utils.cpython-38.pyc\n'}
+[4.905970] (smoreo) StdoutLine: {'line': b'running install_data\n'}
+[4.906414] (smoreo) StdoutLine: {'line': b'creating /home/fsai/fs-system-25/install/smoreo/share/ament_index\n'}
+[4.907052] (smoreo) StdoutLine: {'line': b'creating /home/fsai/fs-system-25/install/smoreo/share/ament_index/resource_index\n'}
+[4.907391] (smoreo) StdoutLine: {'line': b'creating /home/fsai/fs-system-25/install/smoreo/share/ament_index/resource_index/packages\n'}
+[4.907818] (smoreo) StdoutLine: {'line': b'copying resource/smoreo -> /home/fsai/fs-system-25/install/smoreo/share/ament_index/resource_index/packages\n'}
+[4.908331] (smoreo) StdoutLine: {'line': b'copying package.xml -> /home/fsai/fs-system-25/install/smoreo/share/smoreo\n'}
+[4.908612] (smoreo) StdoutLine: {'line': b'creating /home/fsai/fs-system-25/install/smoreo/share/smoreo/launch\n'}
+[4.908886] (smoreo) StdoutLine: {'line': b'copying launch/smoreo.launch.xml -> /home/fsai/fs-system-25/install/smoreo/share/smoreo/launch\n'}
+[4.909497] (smoreo) StdoutLine: {'line': b'creating /home/fsai/fs-system-25/install/smoreo/share/smoreo/config\n'}
+[4.909809] (smoreo) StdoutLine: {'line': b'copying config/zedWrapperRectParams.yaml -> /home/fsai/fs-system-25/install/smoreo/share/smoreo/config\n'}
+[4.910328] (smoreo) StdoutLine: {'line': b'copying config/zedParams.yaml -> /home/fsai/fs-system-25/install/smoreo/share/smoreo/config\n'}
+[4.910745] (smoreo) StdoutLine: {'line': b'copying config/flirParams.yaml -> /home/fsai/fs-system-25/install/smoreo/share/smoreo/config\n'}
+[4.911263] (smoreo) StdoutLine: {'line': b'copying config/ipgParams.yaml -> /home/fsai/fs-system-25/install/smoreo/share/smoreo/config\n'}
+[4.911784] (smoreo) StdoutLine: {'line': b'running install_egg_info\n'}
+[4.917381] (smoreo) StdoutLine: {'line': b'Copying ../../build/smoreo/smoreo.egg-info to /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo-0.0.0-py3.8.egg-info\n'}
+[4.921555] (smoreo) StdoutLine: {'line': b'running install_scripts\n'}
+[4.941574] (-) TimerEvent: {}
+[4.975158] (smoreo) StdoutLine: {'line': b'Installing smoreo script to /home/fsai/fs-system-25/install/smoreo/lib/smoreo\n'}
+[4.976650] (smoreo) StdoutLine: {'line': b"writing list of installed files to '/home/fsai/fs-system-25/build/smoreo/install.log'\n"}
+[5.042311] (-) TimerEvent: {}
+[5.061746] (smoreo) CommandEnded: {'returncode': 0}
+[5.091926] (smoreo) JobEnded: {'identifier': 'smoreo', 'rc': 0}
+[5.095142] (-) EventReactorShutdown: {}

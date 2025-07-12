@@ -1,0 +1,1041 @@
+[0.000000] (-) TimerEvent: {}
+[0.003158] (ackermann_msgs) JobQueued: {'identifier': 'ackermann_msgs', 'dependencies': OrderedDict()}
+[0.003805] (aloam_velodyne) JobQueued: {'identifier': 'aloam_velodyne', 'dependencies': OrderedDict()}
+[0.003946] (asurt_msgs) JobQueued: {'identifier': 'asurt_msgs', 'dependencies': OrderedDict()}
+[0.004067] (camera_interface) JobQueued: {'identifier': 'camera_interface', 'dependencies': OrderedDict()}
+[0.004198] (common_params) JobQueued: {'identifier': 'common_params', 'dependencies': OrderedDict()}
+[0.004355] (cones_to_marker) JobQueued: {'identifier': 'cones_to_marker', 'dependencies': OrderedDict()}
+[0.004461] (eufs_msgs) JobQueued: {'identifier': 'eufs_msgs', 'dependencies': OrderedDict()}
+[0.004575] (fast_gicp) JobQueued: {'identifier': 'fast_gicp', 'dependencies': OrderedDict()}
+[0.005099] (hdl_global_localization) JobQueued: {'identifier': 'hdl_global_localization', 'dependencies': OrderedDict()}
+[0.005225] (interfaces) JobQueued: {'identifier': 'interfaces', 'dependencies': OrderedDict()}
+[0.005436] (kp_reg) JobQueued: {'identifier': 'kp_reg', 'dependencies': OrderedDict()}
+[0.005528] (ndt_omp) JobQueued: {'identifier': 'ndt_omp', 'dependencies': OrderedDict()}
+[0.005616] (planning_apf) JobQueued: {'identifier': 'planning_apf', 'dependencies': OrderedDict()}
+[0.005699] (planning_trees) JobQueued: {'identifier': 'planning_trees', 'dependencies': OrderedDict()}
+[0.005780] (ros_numpy) JobQueued: {'identifier': 'ros_numpy', 'dependencies': OrderedDict()}
+[0.005862] (slam_manager) JobQueued: {'identifier': 'slam_manager', 'dependencies': OrderedDict()}
+[0.005986] (spinnaker_sdk_camera_driver) JobQueued: {'identifier': 'spinnaker_sdk_camera_driver', 'dependencies': OrderedDict()}
+[0.006093] (video_processor) JobQueued: {'identifier': 'video_processor', 'dependencies': OrderedDict()}
+[0.006191] (waypoint_cleaner) JobQueued: {'identifier': 'waypoint_cleaner', 'dependencies': OrderedDict()}
+[0.006294] (zed_opencv) JobQueued: {'identifier': 'zed_opencv', 'dependencies': OrderedDict()}
+[0.006374] (centerline_calc) JobQueued: {'identifier': 'centerline_calc', 'dependencies': OrderedDict([('ros_numpy', '/home/fsai/fs-system-25/install/ros_numpy')])}
+[0.006463] (hdl_localization) JobQueued: {'identifier': 'hdl_localization', 'dependencies': OrderedDict([('fast_gicp', '/home/fsai/fs-system-25/install/fast_gicp'), ('hdl_global_localization', '/home/fsai/fs-system-25/install/hdl_global_localization'), ('ndt_omp', '/home/fsai/fs-system-25/install/ndt_omp')])}
+[0.006559] (lqr) JobQueued: {'identifier': 'lqr', 'dependencies': OrderedDict([('ros_numpy', '/home/fsai/fs-system-25/install/ros_numpy')])}
+[0.006791] (moreo) JobQueued: {'identifier': 'moreo', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.006895] (mrpython_pcl) JobQueued: {'identifier': 'mrpython_pcl', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('common_params', '/home/fsai/fs-system-25/install/common_params')])}
+[0.007109] (pnp) JobQueued: {'identifier': 'pnp', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.007198] (pure_pursuit) JobQueued: {'identifier': 'pure_pursuit', 'dependencies': OrderedDict([('ackermann_msgs', '/home/fsai/fs-system-25/install/ackermann_msgs'), ('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('ros_numpy', '/home/fsai/fs-system-25/install/ros_numpy')])}
+[0.007376] (simple_pure_pursuit) JobQueued: {'identifier': 'simple_pure_pursuit', 'dependencies': OrderedDict([('ackermann_msgs', '/home/fsai/fs-system-25/install/ackermann_msgs'), ('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('ros_numpy', '/home/fsai/fs-system-25/install/ros_numpy')])}
+[0.007548] (smoreo) JobQueued: {'identifier': 'smoreo', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.007733] (smornn) JobQueued: {'identifier': 'smornn', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.007835] (supervisor) JobQueued: {'identifier': 'supervisor', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('ros_numpy', '/home/fsai/fs-system-25/install/ros_numpy')])}
+[0.008005] (trapper) JobQueued: {'identifier': 'trapper', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.008090] (visualizer) JobQueued: {'identifier': 'visualizer', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs')])}
+[0.008177] (yolov8) JobQueued: {'identifier': 'yolov8', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('camera_interface', '/home/fsai/fs-system-25/install/camera_interface')])}
+[0.008282] (tracker) JobQueued: {'identifier': 'tracker', 'dependencies': OrderedDict([('asurt_msgs', '/home/fsai/fs-system-25/install/asurt_msgs'), ('camera_interface', '/home/fsai/fs-system-25/install/camera_interface'), ('yolov8', '/home/fsai/fs-system-25/install/yolov8')])}
+[0.008541] (asurt_msgs) JobStarted: {'identifier': 'asurt_msgs'}
+[0.038826] (ros_numpy) JobStarted: {'identifier': 'ros_numpy'}
+[0.068018] (ackermann_msgs) JobStarted: {'identifier': 'ackermann_msgs'}
+[0.100629] (camera_interface) JobStarted: {'identifier': 'camera_interface'}
+[0.106848] (-) TimerEvent: {}
+[0.151773] (asurt_msgs) JobProgress: {'identifier': 'asurt_msgs', 'progress': 'cmake'}
+[0.155584] (asurt_msgs) JobProgress: {'identifier': 'asurt_msgs', 'progress': 'build'}
+[0.158868] (asurt_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/fsai/fs-system-25/build/asurt_msgs', '--', '-j4', '-l4'], 'cwd': '/home/fsai/fs-system-25/build/asurt_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'fsai'), ('LC_TIME', 'en_GB.UTF-8'), ('SSH_AGENT_PID', '3441'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64:'), ('HOME', '/home/fsai'), ('OLDPWD', '/home/fsai'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_GB.UTF-8'), ('MANAGERPID', '3342'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'fsai'), ('JOURNAL_STREAM', '8:67285'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'fsai'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/foxy/bin:/usr/local/cuda-11.4/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/fsai-desktop:@/tmp/.ICE-unix/3476,unix/fsai-desktop:/tmp/.ICE-unix/3476'), ('INVOCATION_ID', 'bfb7f0af8f8e45638330b33c8ae1e5ef'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5f8c8475_84a1_4400_ac0b_4ed8eafe30b1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.103'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/fsai/fs-system-25/build/asurt_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/opt/ros/foxy')]), 'shell': False}
+[0.179771] (ros_numpy) JobProgress: {'identifier': 'ros_numpy', 'progress': 'cmake'}
+[0.184036] (ros_numpy) Command: {'cmd': ['/usr/bin/cmake', '/home/fsai/fs-system-25/dependencies/ros_numpy', '-DCATKIN_INSTALL_INTO_PREFIX_ROOT=0', '-DCMAKE_INSTALL_PREFIX=/home/fsai/fs-system-25/install/ros_numpy'], 'cwd': '/home/fsai/fs-system-25/build/ros_numpy', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'fsai'), ('LC_TIME', 'en_GB.UTF-8'), ('SSH_AGENT_PID', '3441'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64:'), ('HOME', '/home/fsai'), ('OLDPWD', '/home/fsai'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_GB.UTF-8'), ('MANAGERPID', '3342'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'fsai'), ('JOURNAL_STREAM', '8:67285'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'fsai'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/foxy/bin:/usr/local/cuda-11.4/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/fsai-desktop:@/tmp/.ICE-unix/3476,unix/fsai-desktop:/tmp/.ICE-unix/3476'), ('INVOCATION_ID', 'bfb7f0af8f8e45638330b33c8ae1e5ef'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5f8c8475_84a1_4400_ac0b_4ed8eafe30b1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.103'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/fsai/fs-system-25/build/ros_numpy'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6003')]), 'shell': False}
+[0.202278] (ackermann_msgs) JobProgress: {'identifier': 'ackermann_msgs', 'progress': 'cmake'}
+[0.204664] (ackermann_msgs) JobProgress: {'identifier': 'ackermann_msgs', 'progress': 'build'}
+[0.206136] (ackermann_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/fsai/fs-system-25/build/ackermann_msgs', '--', '-j4', '-l4'], 'cwd': '/home/fsai/fs-system-25/build/ackermann_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'fsai'), ('LC_TIME', 'en_GB.UTF-8'), ('SSH_AGENT_PID', '3441'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64:'), ('HOME', '/home/fsai'), ('OLDPWD', '/home/fsai'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_GB.UTF-8'), ('MANAGERPID', '3342'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'fsai'), ('JOURNAL_STREAM', '8:67285'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'fsai'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/foxy/bin:/usr/local/cuda-11.4/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/fsai-desktop:@/tmp/.ICE-unix/3476,unix/fsai-desktop:/tmp/.ICE-unix/3476'), ('INVOCATION_ID', 'bfb7f0af8f8e45638330b33c8ae1e5ef'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5f8c8475_84a1_4400_ac0b_4ed8eafe30b1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.103'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/fsai/fs-system-25/build/ackermann_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aa7f36f0e2ee2aafdb63957b386d5343'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/opt/ros/foxy')]), 'shell': False}
+[0.222446] (-) TimerEvent: {}
+[0.324254] (-) TimerEvent: {}
+[0.426320] (-) TimerEvent: {}
+[0.527182] (-) TimerEvent: {}
+[0.628159] (-) TimerEvent: {}
+[0.729040] (-) TimerEvent: {}
+[0.829946] (-) TimerEvent: {}
+[0.930767] (-) TimerEvent: {}
+[1.031617] (-) TimerEvent: {}
+[1.132549] (-) TimerEvent: {}
+[1.233447] (-) TimerEvent: {}
+[1.334272] (-) TimerEvent: {}
+[1.435680] (-) TimerEvent: {}
+[1.538299] (-) TimerEvent: {}
+[1.566086] (asurt_msgs) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[1.567398] (asurt_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target asurt_msgs__cpp\x1b[0m\n'}
+[1.567739] (asurt_msgs) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[1.580347] (ros_numpy) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.581225] (ros_numpy) StdoutLine: {'line': b'See also "/home/fsai/fs-system-25/build/ros_numpy/CMakeFiles/CMakeOutput.log".\n'}
+[1.595941] (ros_numpy) StderrLine: {'line': b'CMake Error at CMakeLists.txt:7 (find_package):\n'}
+[1.596814] (ros_numpy) StderrLine: {'line': b'  By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has\n'}
+[1.597194] (ros_numpy) StderrLine: {'line': b'  asked CMake to find a package configuration file provided by "catkin", but\n'}
+[1.597623] (ros_numpy) StderrLine: {'line': b'  CMake did not find one.\n'}
+[1.597937] (ros_numpy) StderrLine: {'line': b'\n'}
+[1.598233] (ros_numpy) StderrLine: {'line': b'  Could not find a package configuration file provided by "catkin" with any\n'}
+[1.598511] (ros_numpy) StderrLine: {'line': b'  of the following names:\n'}
+[1.598782] (ros_numpy) StderrLine: {'line': b'\n'}
+[1.599062] (ros_numpy) StderrLine: {'line': b'    catkinConfig.cmake\n'}
+[1.599328] (ros_numpy) StderrLine: {'line': b'    catkin-config.cmake\n'}
+[1.599591] (ros_numpy) StderrLine: {'line': b'\n'}
+[1.600034] (ros_numpy) StderrLine: {'line': b'  Add the installation prefix of "catkin" to CMAKE_PREFIX_PATH or set\n'}
+[1.600304] (ros_numpy) StderrLine: {'line': b'  "catkin_DIR" to a directory containing one of the above files.  If "catkin"\n'}
+[1.600543] (ros_numpy) StderrLine: {'line': b'  provides a separate development package or SDK, be sure it has been\n'}
+[1.600774] (ros_numpy) StderrLine: {'line': b'  installed.\n'}
+[1.600997] (ros_numpy) StderrLine: {'line': b'\n'}
+[1.601233] (ros_numpy) StderrLine: {'line': b'\n'}
+[1.601596] (ackermann_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target ackermann_msgs__cpp\x1b[0m\n'}
+[1.602056] (ackermann_msgs) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[1.602364] (ackermann_msgs) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[1.613617] (ros_numpy) CommandEnded: {'returncode': 1}
+[1.638783] (-) TimerEvent: {}
+[1.741169] (-) TimerEvent: {}
+[1.845617] (-) TimerEvent: {}
+[1.857185] (ros_numpy) JobEnded: {'identifier': 'ros_numpy', 'rc': 1}
+[1.945873] (-) TimerEvent: {}
+[2.046731] (-) TimerEvent: {}
+[2.148032] (-) TimerEvent: {}
+[2.249768] (-) TimerEvent: {}
+[2.350869] (-) TimerEvent: {}
+[2.357169] (ackermann_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target ackermann_msgs__rosidl_generator_c\x1b[0m\n'}
+[2.451090] (-) TimerEvent: {}
+[2.522812] (ackermann_msgs) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/ackermann_msgs__rosidl_generator_c.dir/rosidl_generator_c/ackermann_msgs/msg/detail/ackermann_drive__functions.c.o\x1b[0m\n'}
+[2.537855] (ackermann_msgs) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/ackermann_msgs__rosidl_generator_c.dir/rosidl_generator_c/ackermann_msgs/msg/detail/ackermann_drive_stamped__functions.c.o\x1b[0m\n'}
+[2.551304] (-) TimerEvent: {}
+[2.652611] (-) TimerEvent: {}
+[2.754093] (-) TimerEvent: {}
+[2.855035] (-) TimerEvent: {}
+[2.883630] (ackermann_msgs) StdoutLine: {'line': b'[ 10%] Built target ackermann_msgs__cpp\n'}
+[2.955254] (-) TimerEvent: {}
+[2.956085] (ackermann_msgs) StdoutLine: {'line': b'[ 12%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[3.033618] (ackermann_msgs) StdoutLine: {'line': b'[ 15%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[3.037365] (ackermann_msgs) StdoutLine: {'line': b'[ 17%] \x1b[32m\x1b[1mLinking C shared library libackermann_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[3.040222] (ackermann_msgs) StdoutLine: {'line': b'[ 20%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[3.055464] (-) TimerEvent: {}
+[3.156816] (-) TimerEvent: {}
+[3.258539] (-) TimerEvent: {}
+[3.359411] (-) TimerEvent: {}
+[3.460306] (-) TimerEvent: {}
+[3.498778] (ackermann_msgs) StdoutLine: {'line': b'[ 20%] Built target ackermann_msgs__rosidl_generator_c\n'}
+[3.560511] (-) TimerEvent: {}
+[3.632453] (ackermann_msgs) StdoutLine: {'line': b'[ 23%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[3.660723] (-) TimerEvent: {}
+[3.761634] (-) TimerEvent: {}
+[3.862466] (-) TimerEvent: {}
+[3.963352] (-) TimerEvent: {}
+[4.064229] (-) TimerEvent: {}
+[4.165197] (-) TimerEvent: {}
+[4.266101] (-) TimerEvent: {}
+[4.367059] (-) TimerEvent: {}
+[4.468543] (-) TimerEvent: {}
+[4.570170] (-) TimerEvent: {}
+[4.671078] (-) TimerEvent: {}
+[4.762750] (camera_interface) JobEnded: {'identifier': 'camera_interface', 'rc': 'SIGINT'}
+[4.771294] (-) TimerEvent: {}
+[4.872115] (-) TimerEvent: {}
+[4.973048] (-) TimerEvent: {}
+[5.074132] (-) TimerEvent: {}
+[5.175046] (-) TimerEvent: {}
+[5.276090] (-) TimerEvent: {}
+[5.377912] (-) TimerEvent: {}
+[5.479565] (-) TimerEvent: {}
+[5.578701] (ackermann_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target ackermann_msgs__rosidl_typesupport_cpp\x1b[0m\n'}
+[5.579671] (-) TimerEvent: {}
+[5.680449] (-) TimerEvent: {}
+[5.695725] (ackermann_msgs) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/ackermann_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ackermann_msgs/msg/ackermann_drive__type_support.cpp.o\x1b[0m\n'}
+[5.780652] (-) TimerEvent: {}
+[5.881911] (ackermann_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target ackermann_msgs__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[5.882581] (-) TimerEvent: {}
+[5.886431] (ackermann_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target ackermann_msgs__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[5.982850] (-) TimerEvent: {}
+[6.057771] (ackermann_msgs) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/ackermann_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ackermann_msgs/msg/detail/dds_fastrtps/ackermann_drive__type_support.cpp.o\x1b[0m\n'}
+[6.083085] (-) TimerEvent: {}
+[6.087531] (ackermann_msgs) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/ackermann_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ackermann_msgs/msg/detail/ackermann_drive__type_support.cpp.o\x1b[0m\n'}
+[6.120118] (asurt_msgs) StdoutLine: {'line': b'[  1%] Built target asurt_msgs__cpp\n'}
+[6.183362] (-) TimerEvent: {}
+[6.284307] (-) TimerEvent: {}
+[6.385392] (-) TimerEvent: {}
+[6.486417] (-) TimerEvent: {}
+[6.561658] (asurt_msgs) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.572750] (asurt_msgs) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.586664] (-) TimerEvent: {}
+[6.634179] (asurt_msgs) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[6.635097] (asurt_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target asurt_msgs__rosidl_generator_c\x1b[0m\n'}
+[6.686863] (-) TimerEvent: {}
+[6.711400] (ackermann_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target ackermann_msgs__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[6.787102] (-) TimerEvent: {}
+[6.874845] (asurt_msgs) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_generator_c.dir/rosidl_generator_c/asurt_msgs/msg/detail/landmark__functions.c.o\x1b[0m\n'}
+[6.887336] (-) TimerEvent: {}
+[6.919727] (ackermann_msgs) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding C object CMakeFiles/ackermann_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ackermann_msgs/msg/detail/ackermann_drive__type_support.c.o\x1b[0m\n'}
+[6.987568] (-) TimerEvent: {}
+[7.088809] (-) TimerEvent: {}
+[7.189708] (-) TimerEvent: {}
+[7.290678] (-) TimerEvent: {}
+[7.307542] (ackermann_msgs) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding C object CMakeFiles/ackermann_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ackermann_msgs/msg/detail/ackermann_drive_stamped__type_support.c.o\x1b[0m\n'}
+[7.390881] (-) TimerEvent: {}
+[7.485928] (asurt_msgs) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_generator_c.dir/rosidl_generator_c/asurt_msgs/msg/detail/landmark_array__functions.c.o\x1b[0m\n'}
+[7.491077] (-) TimerEvent: {}
+[7.592107] (-) TimerEvent: {}
+[7.693125] (-) TimerEvent: {}
+[7.736971] (ackermann_msgs) StdoutLine: {'line': b'[ 38%] \x1b[32m\x1b[1mLinking C shared library libackermann_msgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[7.793448] (-) TimerEvent: {}
+[7.894355] (-) TimerEvent: {}
+[7.995224] (-) TimerEvent: {}
+[8.092672] (asurt_msgs) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_generator_c.dir/rosidl_generator_c/asurt_msgs/msg/detail/node_status__functions.c.o\x1b[0m\n'}
+[8.095390] (-) TimerEvent: {}
+[8.120416] (ackermann_msgs) StdoutLine: {'line': b'[ 38%] Built target ackermann_msgs__rosidl_typesupport_introspection_c\n'}
+[8.195657] (-) TimerEvent: {}
+[8.252137] (ackermann_msgs) StdoutLine: {'line': b'[ 41%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[8.295902] (-) TimerEvent: {}
+[8.396753] (-) TimerEvent: {}
+[8.466397] (ackermann_msgs) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/ackermann_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ackermann_msgs/msg/ackermann_drive_stamped__type_support.cpp.o\x1b[0m\n'}
+[8.497016] (-) TimerEvent: {}
+[8.549797] (asurt_msgs) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_generator_c.dir/rosidl_generator_c/asurt_msgs/msg/detail/roadstate__functions.c.o\x1b[0m\n'}
+[8.597344] (-) TimerEvent: {}
+[8.698679] (-) TimerEvent: {}
+[8.799471] (-) TimerEvent: {}
+[8.894226] (ackermann_msgs) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/ackermann_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ackermann_msgs/msg/detail/ackermann_drive_stamped__type_support.cpp.o\x1b[0m\n'}
+[8.899677] (-) TimerEvent: {}
+[9.000989] (-) TimerEvent: {}
+[9.101956] (-) TimerEvent: {}
+[9.202858] (-) TimerEvent: {}
+[9.246779] (asurt_msgs) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_generator_c.dir/rosidl_generator_c/asurt_msgs/msg/detail/cloud_info__functions.c.o\x1b[0m\n'}
+[9.303103] (-) TimerEvent: {}
+[9.403989] (-) TimerEvent: {}
+[9.505362] (-) TimerEvent: {}
+[9.606239] (-) TimerEvent: {}
+[9.707119] (-) TimerEvent: {}
+[9.808023] (-) TimerEvent: {}
+[9.908907] (-) TimerEvent: {}
+[10.009867] (-) TimerEvent: {}
+[10.110766] (-) TimerEvent: {}
+[10.211684] (-) TimerEvent: {}
+[10.229549] (asurt_msgs) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_generator_c.dir/rosidl_generator_c/asurt_msgs/msg/detail/bounding_box__functions.c.o\x1b[0m\n'}
+[10.311957] (-) TimerEvent: {}
+[10.412960] (-) TimerEvent: {}
+[10.514008] (-) TimerEvent: {}
+[10.611103] (ackermann_msgs) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/ackermann_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ackermann_msgs/msg/detail/dds_fastrtps/ackermann_drive_stamped__type_support.cpp.o\x1b[0m\n'}
+[10.614208] (-) TimerEvent: {}
+[10.715237] (-) TimerEvent: {}
+[10.816229] (-) TimerEvent: {}
+[10.917342] (-) TimerEvent: {}
+[11.018423] (-) TimerEvent: {}
+[11.067486] (asurt_msgs) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_generator_c.dir/rosidl_generator_c/asurt_msgs/msg/detail/bounding_boxes__functions.c.o\x1b[0m\n'}
+[11.118676] (-) TimerEvent: {}
+[11.220229] (-) TimerEvent: {}
+[11.321843] (-) TimerEvent: {}
+[11.371695] (ackermann_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target ackermann_msgs__rosidl_typesupport_c\x1b[0m\n'}
+[11.410626] (asurt_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target asurt_msgs__rosidl_typesupport_cpp\x1b[0m\n'}
+[11.422058] (-) TimerEvent: {}
+[11.517095] (ackermann_msgs) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/ackermann_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ackermann_msgs/msg/ackermann_drive__type_support.cpp.o\x1b[0m\n'}
+[11.522251] (-) TimerEvent: {}
+[11.594647] (asurt_msgs) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_generator_c.dir/rosidl_generator_c/asurt_msgs/msg/detail/cone_img__functions.c.o\x1b[0m\n'}
+[11.622493] (-) TimerEvent: {}
+[11.623396] (asurt_msgs) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/asurt_msgs/msg/landmark__type_support.cpp.o\x1b[0m\n'}
+[11.722730] (-) TimerEvent: {}
+[11.824968] (-) TimerEvent: {}
+[11.926678] (-) TimerEvent: {}
+[11.929380] (ackermann_msgs) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/ackermann_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ackermann_msgs/msg/ackermann_drive_stamped__type_support.cpp.o\x1b[0m\n'}
+[12.026937] (-) TimerEvent: {}
+[12.128376] (-) TimerEvent: {}
+[12.229724] (-) TimerEvent: {}
+[12.250986] (ackermann_msgs) StdoutLine: {'line': b'[ 56%] \x1b[32m\x1b[1mLinking CXX shared library libackermann_msgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[12.306232] (asurt_msgs) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_generator_c.dir/rosidl_generator_c/asurt_msgs/msg/detail/cone_img_array__functions.c.o\x1b[0m\n'}
+[12.329991] (-) TimerEvent: {}
+[12.430964] (-) TimerEvent: {}
+[12.531954] (-) TimerEvent: {}
+[12.536576] (ackermann_msgs) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking CXX shared library libackermann_msgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[12.541250] (ackermann_msgs) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library libackermann_msgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[12.632205] (-) TimerEvent: {}
+[12.733677] (-) TimerEvent: {}
+[12.835148] (-) TimerEvent: {}
+[12.937363] (-) TimerEvent: {}
+[12.995628] (ackermann_msgs) StdoutLine: {'line': b'[ 61%] Built target ackermann_msgs__rosidl_typesupport_cpp\n'}
+[13.026448] (ackermann_msgs) StdoutLine: {'line': b'[ 61%] Built target ackermann_msgs__rosidl_typesupport_c\n'}
+[13.037601] (-) TimerEvent: {}
+[13.139037] (-) TimerEvent: {}
+[13.178257] (asurt_msgs) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_generator_c.dir/rosidl_generator_c/asurt_msgs/msg/detail/key_points__functions.c.o\x1b[0m\n'}
+[13.239300] (-) TimerEvent: {}
+[13.261577] (asurt_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target asurt_msgs__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[13.339579] (-) TimerEvent: {}
+[13.441981] (-) TimerEvent: {}
+[13.506238] (asurt_msgs) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/asurt_msgs/msg/detail/landmark__type_support.cpp.o\x1b[0m\n'}
+[13.542860] (-) TimerEvent: {}
+[13.552299] (ackermann_msgs) StdoutLine: {'line': b'[ 61%] Built target ackermann_msgs__rosidl_typesupport_introspection_cpp\n'}
+[13.643543] (-) TimerEvent: {}
+[13.748756] (-) TimerEvent: {}
+[13.786510] (asurt_msgs) StdoutLine: {'line': b'[ 17%] \x1b[32m\x1b[1mLinking C shared library libasurt_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[13.849063] (-) TimerEvent: {}
+[13.882085] (asurt_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target asurt_msgs__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[13.952122] (-) TimerEvent: {}
+[14.053913] (-) TimerEvent: {}
+[14.095913] (asurt_msgs) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/asurt_msgs/msg/detail/dds_fastrtps/landmark__type_support.cpp.o\x1b[0m\n'}
+[14.154200] (-) TimerEvent: {}
+[14.236724] (asurt_msgs) StdoutLine: {'line': b'[ 18%] Built target asurt_msgs__rosidl_generator_c\n'}
+[14.254456] (-) TimerEvent: {}
+[14.350843] (asurt_msgs) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/asurt_msgs/msg/landmark_array__type_support.cpp.o\x1b[0m\n'}
+[14.354716] (-) TimerEvent: {}
+[14.456276] (-) TimerEvent: {}
+[14.557769] (-) TimerEvent: {}
+[14.659458] (-) TimerEvent: {}
+[14.716933] (ackermann_msgs) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX shared library libackermann_msgs__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[14.759772] (-) TimerEvent: {}
+[14.796846] (asurt_msgs) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/asurt_msgs/msg/node_status__type_support.cpp.o\x1b[0m\n'}
+[14.860049] (-) TimerEvent: {}
+[14.961619] (-) TimerEvent: {}
+[15.063111] (-) TimerEvent: {}
+[15.165834] (-) TimerEvent: {}
+[15.267977] (-) TimerEvent: {}
+[15.369609] (-) TimerEvent: {}
+[15.471374] (-) TimerEvent: {}
+[15.542629] (ackermann_msgs) StdoutLine: {'line': b'[ 64%] Built target ackermann_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[15.571634] (-) TimerEvent: {}
+[15.673201] (-) TimerEvent: {}
+[15.674288] (ackermann_msgs) StdoutLine: {'line': b'[ 66%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[15.773543] (-) TimerEvent: {}
+[15.790274] (asurt_msgs) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/asurt_msgs/msg/detail/landmark_array__type_support.cpp.o\x1b[0m\n'}
+[15.874913] (-) TimerEvent: {}
+[15.978584] (-) TimerEvent: {}
+[16.080144] (-) TimerEvent: {}
+[16.184133] (-) TimerEvent: {}
+[16.285765] (-) TimerEvent: {}
+[16.388612] (-) TimerEvent: {}
+[16.490360] (-) TimerEvent: {}
+[16.593233] (-) TimerEvent: {}
+[16.695684] (-) TimerEvent: {}
+[16.776602] (asurt_msgs) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/asurt_msgs/msg/roadstate__type_support.cpp.o\x1b[0m\n'}
+[16.796030] (-) TimerEvent: {}
+[16.897954] (-) TimerEvent: {}
+[16.998910] (-) TimerEvent: {}
+[17.099882] (-) TimerEvent: {}
+[17.195957] (asurt_msgs) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/asurt_msgs/msg/cloud_info__type_support.cpp.o\x1b[0m\n'}
+[17.202041] (-) TimerEvent: {}
+[17.260329] (asurt_msgs) StdoutLine: {'line': b'[ 24%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/asurt_msgs/msg/detail/dds_fastrtps/landmark_array__type_support.cpp.o\x1b[0m\n'}
+[17.302329] (-) TimerEvent: {}
+[17.403487] (-) TimerEvent: {}
+[17.504581] (-) TimerEvent: {}
+[17.605734] (-) TimerEvent: {}
+[17.706870] (-) TimerEvent: {}
+[17.808148] (-) TimerEvent: {}
+[17.909409] (-) TimerEvent: {}
+[18.011056] (-) TimerEvent: {}
+[18.113615] (-) TimerEvent: {}
+[18.215037] (-) TimerEvent: {}
+[18.316453] (-) TimerEvent: {}
+[18.418357] (-) TimerEvent: {}
+[18.520135] (-) TimerEvent: {}
+[18.624550] (-) TimerEvent: {}
+[18.683045] (ackermann_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target ackermann_msgs__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[18.724831] (-) TimerEvent: {}
+[18.826396] (-) TimerEvent: {}
+[18.867788] (ackermann_msgs) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/ackermann_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ackermann_msgs/msg/detail/ackermann_drive__type_support_c.cpp.o\x1b[0m\n'}
+[18.883951] (asurt_msgs) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/asurt_msgs/msg/bounding_box__type_support.cpp.o\x1b[0m\n'}
+[18.893349] (ackermann_msgs) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/ackermann_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ackermann_msgs/msg/detail/ackermann_drive_stamped__type_support_c.cpp.o\x1b[0m\n'}
+[18.924890] (asurt_msgs) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/asurt_msgs/msg/detail/node_status__type_support.cpp.o\x1b[0m\n'}
+[18.926584] (-) TimerEvent: {}
+[19.027464] (-) TimerEvent: {}
+[19.128869] (-) TimerEvent: {}
+[19.232877] (-) TimerEvent: {}
+[19.280028] (asurt_msgs) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/asurt_msgs/msg/bounding_boxes__type_support.cpp.o\x1b[0m\n'}
+[19.333059] (-) TimerEvent: {}
+[19.434175] (-) TimerEvent: {}
+[19.535707] (-) TimerEvent: {}
+[19.637322] (-) TimerEvent: {}
+[19.738856] (-) TimerEvent: {}
+[19.840375] (-) TimerEvent: {}
+[19.941924] (-) TimerEvent: {}
+[20.043122] (-) TimerEvent: {}
+[20.144674] (-) TimerEvent: {}
+[20.246432] (-) TimerEvent: {}
+[20.347964] (-) TimerEvent: {}
+[20.449022] (-) TimerEvent: {}
+[20.550400] (-) TimerEvent: {}
+[20.651977] (-) TimerEvent: {}
+[20.753725] (-) TimerEvent: {}
+[20.855777] (-) TimerEvent: {}
+[20.959016] (-) TimerEvent: {}
+[21.013677] (asurt_msgs) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/asurt_msgs/msg/detail/dds_fastrtps/node_status__type_support.cpp.o\x1b[0m\n'}
+[21.059296] (-) TimerEvent: {}
+[21.160858] (-) TimerEvent: {}
+[21.262730] (-) TimerEvent: {}
+[21.364350] (-) TimerEvent: {}
+[21.466044] (-) TimerEvent: {}
+[21.567539] (-) TimerEvent: {}
+[21.669163] (-) TimerEvent: {}
+[21.698076] (asurt_msgs) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/asurt_msgs/msg/detail/roadstate__type_support.cpp.o\x1b[0m\n'}
+[21.769575] (-) TimerEvent: {}
+[21.871117] (-) TimerEvent: {}
+[21.972119] (-) TimerEvent: {}
+[22.073786] (-) TimerEvent: {}
+[22.117658] (asurt_msgs) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/asurt_msgs/msg/cone_img__type_support.cpp.o\x1b[0m\n'}
+[22.174064] (-) TimerEvent: {}
+[22.185691] (ackermann_msgs) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library libackermann_msgs__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[22.274344] (-) TimerEvent: {}
+[22.375399] (-) TimerEvent: {}
+[22.476422] (-) TimerEvent: {}
+[22.577995] (-) TimerEvent: {}
+[22.679567] (-) TimerEvent: {}
+[22.781123] (-) TimerEvent: {}
+[22.816827] (ackermann_msgs) StdoutLine: {'line': b'[ 74%] Built target ackermann_msgs__rosidl_typesupport_fastrtps_c\n'}
+[22.881517] (-) TimerEvent: {}
+[22.899971] (ackermann_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target ackermann_msgs\x1b[0m\n'}
+[22.981762] (-) TimerEvent: {}
+[22.982882] (ackermann_msgs) StdoutLine: {'line': b'[ 74%] Built target ackermann_msgs\n'}
+[23.049535] (ackermann_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target ackermann_msgs__py\x1b[0m\n'}
+[23.082005] (-) TimerEvent: {}
+[23.117055] (ackermann_msgs) StdoutLine: {'line': b'[ 76%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[23.182271] (-) TimerEvent: {}
+[23.283287] (-) TimerEvent: {}
+[23.384319] (-) TimerEvent: {}
+[23.485526] (-) TimerEvent: {}
+[23.586653] (-) TimerEvent: {}
+[23.592981] (asurt_msgs) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/asurt_msgs/msg/detail/dds_fastrtps/roadstate__type_support.cpp.o\x1b[0m\n'}
+[23.686880] (-) TimerEvent: {}
+[23.689713] (asurt_msgs) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/asurt_msgs/msg/detail/cloud_info__type_support.cpp.o\x1b[0m\n'}
+[23.787102] (-) TimerEvent: {}
+[23.815317] (asurt_msgs) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/asurt_msgs/msg/cone_img_array__type_support.cpp.o\x1b[0m\n'}
+[23.887335] (-) TimerEvent: {}
+[23.988450] (-) TimerEvent: {}
+[24.089548] (-) TimerEvent: {}
+[24.190629] (-) TimerEvent: {}
+[24.291717] (-) TimerEvent: {}
+[24.392790] (-) TimerEvent: {}
+[24.494088] (-) TimerEvent: {}
+[24.595674] (-) TimerEvent: {}
+[24.697173] (-) TimerEvent: {}
+[24.798338] (-) TimerEvent: {}
+[24.899346] (-) TimerEvent: {}
+[25.000398] (-) TimerEvent: {}
+[25.101793] (-) TimerEvent: {}
+[25.202784] (-) TimerEvent: {}
+[25.304037] (-) TimerEvent: {}
+[25.405107] (-) TimerEvent: {}
+[25.406731] (asurt_msgs) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/asurt_msgs/msg/key_points__type_support.cpp.o\x1b[0m\n'}
+[25.506118] (-) TimerEvent: {}
+[25.607222] (-) TimerEvent: {}
+[25.708276] (-) TimerEvent: {}
+[25.809559] (-) TimerEvent: {}
+[25.910807] (-) TimerEvent: {}
+[26.011873] (-) TimerEvent: {}
+[26.112898] (-) TimerEvent: {}
+[26.214892] (-) TimerEvent: {}
+[26.239823] (asurt_msgs) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/asurt_msgs/msg/detail/dds_fastrtps/cloud_info__type_support.cpp.o\x1b[0m\n'}
+[26.315139] (-) TimerEvent: {}
+[26.389219] (asurt_msgs) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/asurt_msgs/msg/detail/bounding_box__type_support.cpp.o\x1b[0m\n'}
+[26.415394] (-) TimerEvent: {}
+[26.516443] (-) TimerEvent: {}
+[26.617487] (-) TimerEvent: {}
+[26.718375] (-) TimerEvent: {}
+[26.819422] (-) TimerEvent: {}
+[26.920381] (-) TimerEvent: {}
+[27.021720] (-) TimerEvent: {}
+[27.125106] (-) TimerEvent: {}
+[27.226489] (-) TimerEvent: {}
+[27.230014] (asurt_msgs) StdoutLine: {'line': b'[ 36%] \x1b[32m\x1b[1mLinking CXX shared library libasurt_msgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[27.326742] (-) TimerEvent: {}
+[27.428559] (-) TimerEvent: {}
+[27.522382] (ackermann_msgs) StdoutLine: {'line': b'[ 76%] Built target ackermann_msgs__py\n'}
+[27.529479] (-) TimerEvent: {}
+[27.568242] (asurt_msgs) StdoutLine: {'line': b'[ 36%] Built target asurt_msgs__rosidl_typesupport_cpp\n'}
+[27.603869] (ackermann_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target ackermann_msgs__python\x1b[0m\n'}
+[27.629689] (-) TimerEvent: {}
+[27.730761] (-) TimerEvent: {}
+[27.765576] (ackermann_msgs) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding C object CMakeFiles/ackermann_msgs__python.dir/rosidl_generator_py/ackermann_msgs/msg/_ackermann_drive_s.c.o\x1b[0m\n'}
+[27.831068] (-) TimerEvent: {}
+[27.932331] (-) TimerEvent: {}
+[28.001916] (asurt_msgs) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/asurt_msgs/msg/detail/bounding_boxes__type_support.cpp.o\x1b[0m\n'}
+[28.032616] (-) TimerEvent: {}
+[28.133760] (-) TimerEvent: {}
+[28.234854] (-) TimerEvent: {}
+[28.328480] (ackermann_msgs) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/ackermann_msgs__python.dir/rosidl_generator_py/ackermann_msgs/msg/_ackermann_drive_stamped_s.c.o\x1b[0m\n'}
+[28.335132] (-) TimerEvent: {}
+[28.436231] (-) TimerEvent: {}
+[28.539965] (-) TimerEvent: {}
+[28.641076] (-) TimerEvent: {}
+[28.742290] (-) TimerEvent: {}
+[28.843752] (-) TimerEvent: {}
+[28.875299] (ackermann_msgs) StdoutLine: {'line': b'[ 84%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/ackermann_msgs/libackermann_msgs__python.so\x1b[0m\n'}
+[28.944015] (-) TimerEvent: {}
+[29.045133] (-) TimerEvent: {}
+[29.146274] (-) TimerEvent: {}
+[29.157676] (ackermann_msgs) StdoutLine: {'line': b'[ 84%] Built target ackermann_msgs__python\n'}
+[29.229463] (ackermann_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target ackermann_msgs__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[29.247383] (-) TimerEvent: {}
+[29.343684] (ackermann_msgs) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/ackermann_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/ackermann_msgs/_ackermann_msgs_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[29.347998] (-) TimerEvent: {}
+[29.365837] (asurt_msgs) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/asurt_msgs/msg/detail/dds_fastrtps/bounding_box__type_support.cpp.o\x1b[0m\n'}
+[29.448308] (-) TimerEvent: {}
+[29.549472] (-) TimerEvent: {}
+[29.601692] (asurt_msgs) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/asurt_msgs/msg/detail/cone_img__type_support.cpp.o\x1b[0m\n'}
+[29.649727] (-) TimerEvent: {}
+[29.750714] (-) TimerEvent: {}
+[29.814439] (ackermann_msgs) StdoutLine: {'line': b'[ 89%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/ackermann_msgs/ackermann_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so\x1b[0m\n'}
+[29.851023] (-) TimerEvent: {}
+[29.952060] (-) TimerEvent: {}
+[30.004186] (ackermann_msgs) StdoutLine: {'line': b'[ 89%] Built target ackermann_msgs__rosidl_typesupport_c__pyext\n'}
+[30.052349] (-) TimerEvent: {}
+[30.059988] (ackermann_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target ackermann_msgs__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[30.152671] (ackermann_msgs) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/ackermann_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/ackermann_msgs/_ackermann_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[30.153494] (-) TimerEvent: {}
+[30.254469] (-) TimerEvent: {}
+[30.355429] (-) TimerEvent: {}
+[30.456531] (-) TimerEvent: {}
+[30.557597] (-) TimerEvent: {}
+[30.656093] (ackermann_msgs) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/ackermann_msgs/ackermann_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so\x1b[0m\n'}
+[30.659499] (-) TimerEvent: {}
+[30.760635] (-) TimerEvent: {}
+[30.838618] (ackermann_msgs) StdoutLine: {'line': b'[ 94%] Built target ackermann_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[30.860949] (-) TimerEvent: {}
+[30.887754] (ackermann_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target ackermann_msgs__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[30.961197] (-) TimerEvent: {}
+[31.017587] (ackermann_msgs) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding C object CMakeFiles/ackermann_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/ackermann_msgs/_ackermann_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[31.061549] (-) TimerEvent: {}
+[31.148283] (asurt_msgs) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/asurt_msgs/msg/detail/cone_img_array__type_support.cpp.o\x1b[0m\n'}
+[31.161805] (-) TimerEvent: {}
+[31.263334] (-) TimerEvent: {}
+[31.335646] (asurt_msgs) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/asurt_msgs/msg/detail/dds_fastrtps/bounding_boxes__type_support.cpp.o\x1b[0m\n'}
+[31.363639] (-) TimerEvent: {}
+[31.464628] (-) TimerEvent: {}
+[31.558530] (ackermann_msgs) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library rosidl_generator_py/ackermann_msgs/ackermann_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so\x1b[0m\n'}
+[31.564910] (-) TimerEvent: {}
+[31.666066] (-) TimerEvent: {}
+[31.767119] (-) TimerEvent: {}
+[31.868120] (-) TimerEvent: {}
+[31.970053] (-) TimerEvent: {}
+[32.006223] (ackermann_msgs) StdoutLine: {'line': b'[100%] Built target ackermann_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[32.070363] (-) TimerEvent: {}
+[32.074708] (ackermann_msgs) JobEnded: {'identifier': 'ackermann_msgs', 'rc': 'SIGINT'}
+[32.170691] (-) TimerEvent: {}
+[32.271785] (-) TimerEvent: {}
+[32.372786] (-) TimerEvent: {}
+[32.473937] (-) TimerEvent: {}
+[32.575143] (-) TimerEvent: {}
+[32.676309] (-) TimerEvent: {}
+[32.779185] (-) TimerEvent: {}
+[32.811266] (asurt_msgs) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/asurt_msgs/msg/detail/key_points__type_support.cpp.o\x1b[0m\n'}
+[32.879542] (-) TimerEvent: {}
+[32.980586] (-) TimerEvent: {}
+[33.082265] (-) TimerEvent: {}
+[33.183847] (-) TimerEvent: {}
+[33.285207] (-) TimerEvent: {}
+[33.349967] (asurt_msgs) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/asurt_msgs/msg/detail/dds_fastrtps/cone_img__type_support.cpp.o\x1b[0m\n'}
+[33.385551] (-) TimerEvent: {}
+[33.486945] (-) TimerEvent: {}
+[33.587943] (-) TimerEvent: {}
+[33.688962] (-) TimerEvent: {}
+[33.790141] (-) TimerEvent: {}
+[33.891126] (-) TimerEvent: {}
+[33.992167] (-) TimerEvent: {}
+[34.093704] (-) TimerEvent: {}
+[34.195252] (-) TimerEvent: {}
+[34.276557] (asurt_msgs) StdoutLine: {'line': b'[ 44%] \x1b[32m\x1b[1mLinking CXX shared library libasurt_msgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[34.295491] (-) TimerEvent: {}
+[34.396914] (-) TimerEvent: {}
+[34.497916] (-) TimerEvent: {}
+[34.598863] (-) TimerEvent: {}
+[34.651436] (asurt_msgs) StdoutLine: {'line': b'[ 44%] Built target asurt_msgs__rosidl_typesupport_introspection_cpp\n'}
+[34.699141] (-) TimerEvent: {}
+[34.800200] (-) TimerEvent: {}
+[34.901153] (-) TimerEvent: {}
+[35.002281] (-) TimerEvent: {}
+[35.103963] (-) TimerEvent: {}
+[35.205714] (-) TimerEvent: {}
+[35.256252] (asurt_msgs) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/asurt_msgs/msg/detail/dds_fastrtps/cone_img_array__type_support.cpp.o\x1b[0m\n'}
+[35.306004] (-) TimerEvent: {}
+[35.407012] (-) TimerEvent: {}
+[35.508219] (-) TimerEvent: {}
+[35.609500] (-) TimerEvent: {}
+[35.710478] (-) TimerEvent: {}
+[35.811439] (-) TimerEvent: {}
+[35.912563] (-) TimerEvent: {}
+[36.013978] (-) TimerEvent: {}
+[36.115076] (-) TimerEvent: {}
+[36.216231] (-) TimerEvent: {}
+[36.317405] (-) TimerEvent: {}
+[36.418953] (-) TimerEvent: {}
+[36.519974] (-) TimerEvent: {}
+[36.621044] (-) TimerEvent: {}
+[36.722110] (-) TimerEvent: {}
+[36.823182] (-) TimerEvent: {}
+[36.924233] (-) TimerEvent: {}
+[37.025249] (-) TimerEvent: {}
+[37.126436] (-) TimerEvent: {}
+[37.227738] (-) TimerEvent: {}
+[37.263459] (asurt_msgs) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/asurt_msgs/msg/detail/dds_fastrtps/key_points__type_support.cpp.o\x1b[0m\n'}
+[37.327988] (-) TimerEvent: {}
+[37.429134] (-) TimerEvent: {}
+[37.530383] (-) TimerEvent: {}
+[37.631363] (-) TimerEvent: {}
+[37.732388] (-) TimerEvent: {}
+[37.833466] (-) TimerEvent: {}
+[37.934496] (-) TimerEvent: {}
+[38.035587] (-) TimerEvent: {}
+[38.136613] (-) TimerEvent: {}
+[38.237785] (-) TimerEvent: {}
+[38.338795] (-) TimerEvent: {}
+[38.439899] (-) TimerEvent: {}
+[38.540972] (-) TimerEvent: {}
+[38.642214] (-) TimerEvent: {}
+[38.743410] (-) TimerEvent: {}
+[38.844740] (-) TimerEvent: {}
+[38.946199] (-) TimerEvent: {}
+[39.047923] (-) TimerEvent: {}
+[39.149733] (asurt_msgs) StdoutLine: {'line': b'[ 47%] \x1b[32m\x1b[1mLinking CXX shared library libasurt_msgs__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[39.150608] (-) TimerEvent: {}
+[39.251894] (-) TimerEvent: {}
+[39.353410] (-) TimerEvent: {}
+[39.454944] (-) TimerEvent: {}
+[39.556494] (-) TimerEvent: {}
+[39.562456] (asurt_msgs) StdoutLine: {'line': b'[ 47%] Built target asurt_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[39.611914] (asurt_msgs) StdoutLine: {'line': b'[ 48%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[39.656714] (-) TimerEvent: {}
+[39.757639] (-) TimerEvent: {}
+[39.858381] (-) TimerEvent: {}
+[39.959229] (-) TimerEvent: {}
+[40.060068] (-) TimerEvent: {}
+[40.160960] (-) TimerEvent: {}
+[40.261898] (-) TimerEvent: {}
+[40.362764] (-) TimerEvent: {}
+[40.463679] (-) TimerEvent: {}
+[40.564673] (-) TimerEvent: {}
+[40.665654] (-) TimerEvent: {}
+[40.766595] (-) TimerEvent: {}
+[40.867491] (-) TimerEvent: {}
+[40.968526] (-) TimerEvent: {}
+[41.070563] (-) TimerEvent: {}
+[41.172266] (-) TimerEvent: {}
+[41.273950] (-) TimerEvent: {}
+[41.336221] (asurt_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target asurt_msgs__rosidl_typesupport_c\x1b[0m\n'}
+[41.374212] (-) TimerEvent: {}
+[41.417310] (asurt_msgs) StdoutLine: {'line': b'[ 49%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/asurt_msgs/msg/landmark__type_support.cpp.o\x1b[0m\n'}
+[41.474448] (-) TimerEvent: {}
+[41.575444] (-) TimerEvent: {}
+[41.577968] (asurt_msgs) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/asurt_msgs/msg/landmark_array__type_support.cpp.o\x1b[0m\n'}
+[41.675754] (-) TimerEvent: {}
+[41.751959] (asurt_msgs) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/asurt_msgs/msg/node_status__type_support.cpp.o\x1b[0m\n'}
+[41.775954] (-) TimerEvent: {}
+[41.876944] (-) TimerEvent: {}
+[41.911519] (asurt_msgs) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/asurt_msgs/msg/roadstate__type_support.cpp.o\x1b[0m\n'}
+[41.977223] (-) TimerEvent: {}
+[42.078740] (-) TimerEvent: {}
+[42.079701] (asurt_msgs) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/asurt_msgs/msg/cloud_info__type_support.cpp.o\x1b[0m\n'}
+[42.178977] (-) TimerEvent: {}
+[42.240260] (asurt_msgs) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/asurt_msgs/msg/bounding_box__type_support.cpp.o\x1b[0m\n'}
+[42.279238] (-) TimerEvent: {}
+[42.380234] (-) TimerEvent: {}
+[42.395943] (asurt_msgs) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/asurt_msgs/msg/bounding_boxes__type_support.cpp.o\x1b[0m\n'}
+[42.480528] (-) TimerEvent: {}
+[42.553923] (asurt_msgs) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/asurt_msgs/msg/cone_img__type_support.cpp.o\x1b[0m\n'}
+[42.580758] (-) TimerEvent: {}
+[42.682248] (-) TimerEvent: {}
+[42.715171] (asurt_msgs) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/asurt_msgs/msg/cone_img_array__type_support.cpp.o\x1b[0m\n'}
+[42.782510] (-) TimerEvent: {}
+[42.873182] (asurt_msgs) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/asurt_msgs/msg/key_points__type_support.cpp.o\x1b[0m\n'}
+[42.882791] (-) TimerEvent: {}
+[42.983734] (-) TimerEvent: {}
+[43.037236] (asurt_msgs) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking CXX shared library libasurt_msgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[43.083990] (-) TimerEvent: {}
+[43.185497] (-) TimerEvent: {}
+[43.221661] (asurt_msgs) StdoutLine: {'line': b'[ 58%] Built target asurt_msgs__rosidl_typesupport_c\n'}
+[43.269729] (asurt_msgs) StdoutLine: {'line': b'[ 59%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[43.285688] (-) TimerEvent: {}
+[43.386597] (-) TimerEvent: {}
+[43.487528] (-) TimerEvent: {}
+[43.588509] (-) TimerEvent: {}
+[43.689598] (-) TimerEvent: {}
+[43.790993] (-) TimerEvent: {}
+[43.891969] (-) TimerEvent: {}
+[43.992817] (-) TimerEvent: {}
+[44.093754] (-) TimerEvent: {}
+[44.194649] (-) TimerEvent: {}
+[44.295484] (-) TimerEvent: {}
+[44.396322] (-) TimerEvent: {}
+[44.497328] (-) TimerEvent: {}
+[44.598261] (-) TimerEvent: {}
+[44.699159] (-) TimerEvent: {}
+[44.800094] (-) TimerEvent: {}
+[44.901014] (-) TimerEvent: {}
+[45.001998] (-) TimerEvent: {}
+[45.102977] (-) TimerEvent: {}
+[45.204403] (-) TimerEvent: {}
+[45.306101] (-) TimerEvent: {}
+[45.407698] (-) TimerEvent: {}
+[45.508695] (-) TimerEvent: {}
+[45.610191] (-) TimerEvent: {}
+[45.711261] (-) TimerEvent: {}
+[45.812222] (-) TimerEvent: {}
+[45.874582] (asurt_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target asurt_msgs__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[45.912463] (-) TimerEvent: {}
+[46.009571] (asurt_msgs) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/asurt_msgs/msg/detail/landmark__type_support_c.cpp.o\x1b[0m\n'}
+[46.012653] (-) TimerEvent: {}
+[46.113802] (-) TimerEvent: {}
+[46.215325] (-) TimerEvent: {}
+[46.316363] (-) TimerEvent: {}
+[46.417637] (-) TimerEvent: {}
+[46.518880] (-) TimerEvent: {}
+[46.619927] (-) TimerEvent: {}
+[46.721098] (-) TimerEvent: {}
+[46.822297] (-) TimerEvent: {}
+[46.923988] (-) TimerEvent: {}
+[47.025560] (-) TimerEvent: {}
+[47.126733] (-) TimerEvent: {}
+[47.228701] (-) TimerEvent: {}
+[47.330101] (-) TimerEvent: {}
+[47.431090] (-) TimerEvent: {}
+[47.446410] (asurt_msgs) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/asurt_msgs/msg/detail/node_status__type_support_c.cpp.o\x1b[0m\n'}
+[47.531308] (-) TimerEvent: {}
+[47.632214] (-) TimerEvent: {}
+[47.733224] (-) TimerEvent: {}
+[47.834362] (-) TimerEvent: {}
+[47.935674] (-) TimerEvent: {}
+[48.036674] (-) TimerEvent: {}
+[48.137947] (-) TimerEvent: {}
+[48.239008] (-) TimerEvent: {}
+[48.340032] (-) TimerEvent: {}
+[48.441059] (-) TimerEvent: {}
+[48.542767] (-) TimerEvent: {}
+[48.643846] (-) TimerEvent: {}
+[48.744836] (-) TimerEvent: {}
+[48.845861] (-) TimerEvent: {}
+[48.863489] (asurt_msgs) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/asurt_msgs/msg/detail/roadstate__type_support_c.cpp.o\x1b[0m\n'}
+[48.946115] (-) TimerEvent: {}
+[49.047229] (-) TimerEvent: {}
+[49.148334] (-) TimerEvent: {}
+[49.249474] (-) TimerEvent: {}
+[49.350529] (-) TimerEvent: {}
+[49.451561] (-) TimerEvent: {}
+[49.552543] (-) TimerEvent: {}
+[49.653574] (-) TimerEvent: {}
+[49.754516] (-) TimerEvent: {}
+[49.855647] (-) TimerEvent: {}
+[49.956643] (-) TimerEvent: {}
+[50.057995] (-) TimerEvent: {}
+[50.158979] (-) TimerEvent: {}
+[50.252734] (asurt_msgs) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/asurt_msgs/msg/detail/cloud_info__type_support_c.cpp.o\x1b[0m\n'}
+[50.259270] (-) TimerEvent: {}
+[50.361540] (-) TimerEvent: {}
+[50.462537] (-) TimerEvent: {}
+[50.563539] (-) TimerEvent: {}
+[50.664483] (-) TimerEvent: {}
+[50.765462] (-) TimerEvent: {}
+[50.866480] (-) TimerEvent: {}
+[50.967415] (-) TimerEvent: {}
+[51.068430] (-) TimerEvent: {}
+[51.169632] (-) TimerEvent: {}
+[51.270584] (-) TimerEvent: {}
+[51.371619] (-) TimerEvent: {}
+[51.472587] (-) TimerEvent: {}
+[51.573643] (-) TimerEvent: {}
+[51.674682] (-) TimerEvent: {}
+[51.698125] (asurt_msgs) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/asurt_msgs/msg/detail/bounding_box__type_support_c.cpp.o\x1b[0m\n'}
+[51.774944] (-) TimerEvent: {}
+[51.876344] (-) TimerEvent: {}
+[51.977343] (-) TimerEvent: {}
+[52.078276] (-) TimerEvent: {}
+[52.179194] (-) TimerEvent: {}
+[52.280353] (-) TimerEvent: {}
+[52.381385] (-) TimerEvent: {}
+[52.482454] (-) TimerEvent: {}
+[52.583676] (-) TimerEvent: {}
+[52.684620] (-) TimerEvent: {}
+[52.785618] (-) TimerEvent: {}
+[52.886530] (-) TimerEvent: {}
+[52.987925] (-) TimerEvent: {}
+[53.088863] (-) TimerEvent: {}
+[53.189928] (-) TimerEvent: {}
+[53.195298] (asurt_msgs) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/asurt_msgs/msg/detail/bounding_boxes__type_support_c.cpp.o\x1b[0m\n'}
+[53.290211] (-) TimerEvent: {}
+[53.391290] (-) TimerEvent: {}
+[53.492439] (-) TimerEvent: {}
+[53.593519] (-) TimerEvent: {}
+[53.694585] (-) TimerEvent: {}
+[53.795684] (-) TimerEvent: {}
+[53.896726] (-) TimerEvent: {}
+[53.998673] (-) TimerEvent: {}
+[54.099669] (-) TimerEvent: {}
+[54.200949] (-) TimerEvent: {}
+[54.303484] (-) TimerEvent: {}
+[54.404448] (-) TimerEvent: {}
+[54.505477] (-) TimerEvent: {}
+[54.606405] (-) TimerEvent: {}
+[54.667353] (asurt_msgs) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/asurt_msgs/msg/detail/cone_img__type_support_c.cpp.o\x1b[0m\n'}
+[54.706680] (-) TimerEvent: {}
+[54.807680] (-) TimerEvent: {}
+[54.909025] (-) TimerEvent: {}
+[55.010658] (-) TimerEvent: {}
+[55.112165] (-) TimerEvent: {}
+[55.213857] (-) TimerEvent: {}
+[55.315043] (-) TimerEvent: {}
+[55.416062] (-) TimerEvent: {}
+[55.517125] (-) TimerEvent: {}
+[55.618303] (-) TimerEvent: {}
+[55.719348] (-) TimerEvent: {}
+[55.820401] (-) TimerEvent: {}
+[55.921484] (-) TimerEvent: {}
+[56.022458] (-) TimerEvent: {}
+[56.090222] (asurt_msgs) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/asurt_msgs/msg/detail/cone_img_array__type_support_c.cpp.o\x1b[0m\n'}
+[56.122683] (-) TimerEvent: {}
+[56.223650] (-) TimerEvent: {}
+[56.324629] (-) TimerEvent: {}
+[56.425728] (-) TimerEvent: {}
+[56.526799] (-) TimerEvent: {}
+[56.627720] (-) TimerEvent: {}
+[56.728742] (-) TimerEvent: {}
+[56.830100] (-) TimerEvent: {}
+[56.931205] (-) TimerEvent: {}
+[57.032360] (-) TimerEvent: {}
+[57.133765] (-) TimerEvent: {}
+[57.234937] (-) TimerEvent: {}
+[57.336146] (-) TimerEvent: {}
+[57.437887] (-) TimerEvent: {}
+[57.539401] (-) TimerEvent: {}
+[57.566638] (asurt_msgs) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/asurt_msgs/msg/detail/key_points__type_support_c.cpp.o\x1b[0m\n'}
+[57.639687] (-) TimerEvent: {}
+[57.741159] (-) TimerEvent: {}
+[57.842730] (-) TimerEvent: {}
+[57.944389] (-) TimerEvent: {}
+[58.046155] (-) TimerEvent: {}
+[58.149242] (-) TimerEvent: {}
+[58.250925] (-) TimerEvent: {}
+[58.352430] (-) TimerEvent: {}
+[58.454236] (-) TimerEvent: {}
+[58.555428] (-) TimerEvent: {}
+[58.656595] (-) TimerEvent: {}
+[58.757902] (-) TimerEvent: {}
+[58.859057] (-) TimerEvent: {}
+[58.960122] (-) TimerEvent: {}
+[59.038586] (asurt_msgs) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/asurt_msgs/msg/detail/landmark_array__type_support_c.cpp.o\x1b[0m\n'}
+[59.060386] (-) TimerEvent: {}
+[59.161494] (-) TimerEvent: {}
+[59.262559] (-) TimerEvent: {}
+[59.363821] (-) TimerEvent: {}
+[59.464934] (-) TimerEvent: {}
+[59.566229] (-) TimerEvent: {}
+[59.667400] (-) TimerEvent: {}
+[59.768586] (-) TimerEvent: {}
+[59.869933] (-) TimerEvent: {}
+[59.971142] (-) TimerEvent: {}
+[60.072508] (-) TimerEvent: {}
+[60.173747] (-) TimerEvent: {}
+[60.275428] (-) TimerEvent: {}
+[60.377075] (-) TimerEvent: {}
+[60.478594] (-) TimerEvent: {}
+[60.516577] (asurt_msgs) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libasurt_msgs__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[60.578890] (-) TimerEvent: {}
+[60.679873] (-) TimerEvent: {}
+[60.781486] (-) TimerEvent: {}
+[60.871246] (asurt_msgs) StdoutLine: {'line': b'[ 70%] Built target asurt_msgs__rosidl_typesupport_fastrtps_c\n'}
+[60.881731] (-) TimerEvent: {}
+[60.928612] (asurt_msgs) StdoutLine: {'line': b'[ 71%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[60.982220] (-) TimerEvent: {}
+[61.083134] (-) TimerEvent: {}
+[61.184512] (-) TimerEvent: {}
+[61.286034] (-) TimerEvent: {}
+[61.387293] (-) TimerEvent: {}
+[61.488722] (-) TimerEvent: {}
+[61.591063] (-) TimerEvent: {}
+[61.692447] (-) TimerEvent: {}
+[61.793786] (-) TimerEvent: {}
+[61.895111] (-) TimerEvent: {}
+[61.996064] (-) TimerEvent: {}
+[62.097496] (-) TimerEvent: {}
+[62.198404] (-) TimerEvent: {}
+[62.299377] (-) TimerEvent: {}
+[62.400228] (-) TimerEvent: {}
+[62.501142] (-) TimerEvent: {}
+[62.602626] (-) TimerEvent: {}
+[62.703698] (-) TimerEvent: {}
+[62.806612] (-) TimerEvent: {}
+[62.910791] (-) TimerEvent: {}
+[63.011735] (-) TimerEvent: {}
+[63.112865] (-) TimerEvent: {}
+[63.213900] (-) TimerEvent: {}
+[63.315105] (-) TimerEvent: {}
+[63.416366] (-) TimerEvent: {}
+[63.493814] (asurt_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target asurt_msgs__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[63.516604] (-) TimerEvent: {}
+[63.593220] (asurt_msgs) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asurt_msgs/msg/detail/landmark__type_support.c.o\x1b[0m\n'}
+[63.616878] (-) TimerEvent: {}
+[63.718022] (-) TimerEvent: {}
+[63.763079] (asurt_msgs) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asurt_msgs/msg/detail/roadstate__type_support.c.o\x1b[0m\n'}
+[63.818261] (-) TimerEvent: {}
+[63.919159] (-) TimerEvent: {}
+[63.932481] (asurt_msgs) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asurt_msgs/msg/detail/cloud_info__type_support.c.o\x1b[0m\n'}
+[64.019407] (-) TimerEvent: {}
+[64.116218] (asurt_msgs) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asurt_msgs/msg/detail/bounding_box__type_support.c.o\x1b[0m\n'}
+[64.119547] (-) TimerEvent: {}
+[64.220600] (-) TimerEvent: {}
+[64.304163] (asurt_msgs) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asurt_msgs/msg/detail/bounding_boxes__type_support.c.o\x1b[0m\n'}
+[64.320994] (-) TimerEvent: {}
+[64.422467] (-) TimerEvent: {}
+[64.517761] (asurt_msgs) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asurt_msgs/msg/detail/cone_img__type_support.c.o\x1b[0m\n'}
+[64.522694] (-) TimerEvent: {}
+[64.623718] (-) TimerEvent: {}
+[64.694188] (asurt_msgs) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asurt_msgs/msg/detail/cone_img_array__type_support.c.o\x1b[0m\n'}
+[64.723979] (-) TimerEvent: {}
+[64.825003] (-) TimerEvent: {}
+[64.880468] (asurt_msgs) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asurt_msgs/msg/detail/key_points__type_support.c.o\x1b[0m\n'}
+[64.925241] (-) TimerEvent: {}
+[65.026299] (-) TimerEvent: {}
+[65.061016] (asurt_msgs) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asurt_msgs/msg/detail/node_status__type_support.c.o\x1b[0m\n'}
+[65.126520] (-) TimerEvent: {}
+[65.227523] (-) TimerEvent: {}
+[65.240571] (asurt_msgs) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asurt_msgs/msg/detail/landmark_array__type_support.c.o\x1b[0m\n'}
+[65.327758] (-) TimerEvent: {}
+[65.419434] (asurt_msgs) StdoutLine: {'line': b'[ 82%] \x1b[32m\x1b[1mLinking C shared library libasurt_msgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[65.427941] (-) TimerEvent: {}
+[65.528966] (-) TimerEvent: {}
+[65.580381] (asurt_msgs) StdoutLine: {'line': b'[ 82%] Built target asurt_msgs__rosidl_typesupport_introspection_c\n'}
+[65.627090] (asurt_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target asurt_msgs\x1b[0m\n'}
+[65.629110] (-) TimerEvent: {}
+[65.678848] (asurt_msgs) StdoutLine: {'line': b'[ 82%] Built target asurt_msgs\n'}
+[65.724777] (asurt_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target asurt_msgs__py\x1b[0m\n'}
+[65.729376] (-) TimerEvent: {}
+[65.776097] (asurt_msgs) StdoutLine: {'line': b'[ 83%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[65.829584] (-) TimerEvent: {}
+[65.930494] (-) TimerEvent: {}
+[66.031448] (-) TimerEvent: {}
+[66.132317] (-) TimerEvent: {}
+[66.233221] (-) TimerEvent: {}
+[66.334293] (-) TimerEvent: {}
+[66.435213] (-) TimerEvent: {}
+[66.536149] (-) TimerEvent: {}
+[66.637182] (-) TimerEvent: {}
+[66.738270] (-) TimerEvent: {}
+[66.839231] (-) TimerEvent: {}
+[66.940152] (-) TimerEvent: {}
+[67.041204] (-) TimerEvent: {}
+[67.142343] (-) TimerEvent: {}
+[67.243307] (-) TimerEvent: {}
+[67.344320] (-) TimerEvent: {}
+[67.445341] (-) TimerEvent: {}
+[67.546319] (-) TimerEvent: {}
+[67.647303] (-) TimerEvent: {}
+[67.748331] (-) TimerEvent: {}
+[67.849401] (-) TimerEvent: {}
+[67.950417] (-) TimerEvent: {}
+[68.051411] (-) TimerEvent: {}
+[68.152511] (-) TimerEvent: {}
+[68.253644] (-) TimerEvent: {}
+[68.354594] (-) TimerEvent: {}
+[68.455571] (-) TimerEvent: {}
+[68.556549] (-) TimerEvent: {}
+[68.657649] (-) TimerEvent: {}
+[68.758665] (-) TimerEvent: {}
+[68.859820] (-) TimerEvent: {}
+[68.960911] (-) TimerEvent: {}
+[69.062079] (-) TimerEvent: {}
+[69.163058] (-) TimerEvent: {}
+[69.264113] (-) TimerEvent: {}
+[69.365129] (-) TimerEvent: {}
+[69.466093] (-) TimerEvent: {}
+[69.567112] (-) TimerEvent: {}
+[69.668210] (-) TimerEvent: {}
+[69.769429] (-) TimerEvent: {}
+[69.870578] (-) TimerEvent: {}
+[69.971661] (-) TimerEvent: {}
+[70.072728] (-) TimerEvent: {}
+[70.173998] (-) TimerEvent: {}
+[70.275052] (-) TimerEvent: {}
+[70.376108] (-) TimerEvent: {}
+[70.464352] (asurt_msgs) StdoutLine: {'line': b'[ 83%] Built target asurt_msgs__py\n'}
+[70.476352] (-) TimerEvent: {}
+[70.507497] (asurt_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target asurt_msgs__python\x1b[0m\n'}
+[70.576621] (-) TimerEvent: {}
+[70.677597] (-) TimerEvent: {}
+[70.697883] (asurt_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__python.dir/rosidl_generator_py/asurt_msgs/msg/_landmark_s.c.o\x1b[0m\n'}
+[70.698654] (asurt_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__python.dir/rosidl_generator_py/asurt_msgs/msg/_landmark_array_s.c.o\x1b[0m\n'}
+[70.777927] (-) TimerEvent: {}
+[70.879096] (-) TimerEvent: {}
+[70.980380] (-) TimerEvent: {}
+[71.081451] (-) TimerEvent: {}
+[71.139425] (asurt_msgs) StdoutLine: {'line': b'[ 86%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__python.dir/rosidl_generator_py/asurt_msgs/msg/_roadstate_s.c.o\x1b[0m\n'}
+[71.151562] (asurt_msgs) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__python.dir/rosidl_generator_py/asurt_msgs/msg/_cloud_info_s.c.o\x1b[0m\n'}
+[71.181691] (-) TimerEvent: {}
+[71.283157] (-) TimerEvent: {}
+[71.384308] (-) TimerEvent: {}
+[71.485250] (-) TimerEvent: {}
+[71.554405] (asurt_msgs) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__python.dir/rosidl_generator_py/asurt_msgs/msg/_bounding_box_s.c.o\x1b[0m\n'}
+[71.585666] (-) TimerEvent: {}
+[71.686842] (-) TimerEvent: {}
+[71.739161] (asurt_msgs) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__python.dir/rosidl_generator_py/asurt_msgs/msg/_bounding_boxes_s.c.o\x1b[0m\n'}
+[71.787157] (-) TimerEvent: {}
+[71.888824] (-) TimerEvent: {}
+[71.990523] (-) TimerEvent: {}
+[71.991960] (asurt_msgs) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__python.dir/rosidl_generator_py/asurt_msgs/msg/_cone_img_s.c.o\x1b[0m\n'}
+[72.090790] (-) TimerEvent: {}
+[72.152073] (asurt_msgs) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__python.dir/rosidl_generator_py/asurt_msgs/msg/_cone_img_array_s.c.o\x1b[0m\n'}
+[72.191075] (-) TimerEvent: {}
+[72.292706] (-) TimerEvent: {}
+[72.393959] (-) TimerEvent: {}
+[72.424563] (asurt_msgs) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__python.dir/rosidl_generator_py/asurt_msgs/msg/_key_points_s.c.o\x1b[0m\n'}
+[72.494227] (-) TimerEvent: {}
+[72.556767] (asurt_msgs) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__python.dir/rosidl_generator_py/asurt_msgs/msg/_node_status_s.c.o\x1b[0m\n'}
+[72.594487] (-) TimerEvent: {}
+[72.695659] (-) TimerEvent: {}
+[72.796870] (-) TimerEvent: {}
+[72.897996] (-) TimerEvent: {}
+[72.952005] (asurt_msgs) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/asurt_msgs/libasurt_msgs__python.so\x1b[0m\n'}
+[72.998244] (-) TimerEvent: {}
+[73.099224] (-) TimerEvent: {}
+[73.158661] (asurt_msgs) StdoutLine: {'line': b'[ 94%] Built target asurt_msgs__python\n'}
+[73.199490] (-) TimerEvent: {}
+[73.201741] (asurt_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target asurt_msgs__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[73.202537] (asurt_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target asurt_msgs__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[73.293769] (asurt_msgs) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/asurt_msgs/_asurt_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[73.299697] (-) TimerEvent: {}
+[73.308994] (asurt_msgs) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/asurt_msgs/_asurt_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[73.399953] (-) TimerEvent: {}
+[73.500918] (-) TimerEvent: {}
+[73.602051] (-) TimerEvent: {}
+[73.702940] (-) TimerEvent: {}
+[73.780311] (asurt_msgs) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/asurt_msgs/asurt_msgs_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so\x1b[0m\n'}
+[73.794472] (asurt_msgs) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking CXX shared library rosidl_generator_py/asurt_msgs/asurt_msgs_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so\x1b[0m\n'}
+[73.803174] (-) TimerEvent: {}
+[73.904267] (-) TimerEvent: {}
+[73.950777] (asurt_msgs) StdoutLine: {'line': b'[ 98%] Built target asurt_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[73.993453] (asurt_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target asurt_msgs__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[74.004511] (-) TimerEvent: {}
+[74.079805] (asurt_msgs) StdoutLine: {'line': b'[ 98%] Built target asurt_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[74.083232] (asurt_msgs) StdoutLine: {'line': b'[ 99%] \x1b[32mBuilding C object CMakeFiles/asurt_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/asurt_msgs/_asurt_msgs_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[74.104779] (-) TimerEvent: {}
+[74.206342] (-) TimerEvent: {}
+[74.307885] (-) TimerEvent: {}
+[74.409150] (-) TimerEvent: {}
+[74.510297] (-) TimerEvent: {}
+[74.548702] (asurt_msgs) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/asurt_msgs/asurt_msgs_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so\x1b[0m\n'}
+[74.610677] (-) TimerEvent: {}
+[74.711733] (-) TimerEvent: {}
+[74.714367] (asurt_msgs) StdoutLine: {'line': b'[100%] Built target asurt_msgs__rosidl_typesupport_c__pyext\n'}
+[74.770381] (asurt_msgs) JobEnded: {'identifier': 'asurt_msgs', 'rc': 'SIGINT'}
+[74.777610] (aloam_velodyne) JobSkipped: {'identifier': 'aloam_velodyne'}
+[74.777746] (common_params) JobSkipped: {'identifier': 'common_params'}
+[74.777819] (cones_to_marker) JobSkipped: {'identifier': 'cones_to_marker'}
+[74.777888] (eufs_msgs) JobSkipped: {'identifier': 'eufs_msgs'}
+[74.777954] (fast_gicp) JobSkipped: {'identifier': 'fast_gicp'}
+[74.778021] (hdl_global_localization) JobSkipped: {'identifier': 'hdl_global_localization'}
+[74.778123] (interfaces) JobSkipped: {'identifier': 'interfaces'}
+[74.778217] (kp_reg) JobSkipped: {'identifier': 'kp_reg'}
+[74.778301] (ndt_omp) JobSkipped: {'identifier': 'ndt_omp'}
+[74.778365] (planning_apf) JobSkipped: {'identifier': 'planning_apf'}
+[74.778428] (planning_trees) JobSkipped: {'identifier': 'planning_trees'}
+[74.778491] (slam_manager) JobSkipped: {'identifier': 'slam_manager'}
+[74.778553] (spinnaker_sdk_camera_driver) JobSkipped: {'identifier': 'spinnaker_sdk_camera_driver'}
+[74.778616] (video_processor) JobSkipped: {'identifier': 'video_processor'}
+[74.778715] (waypoint_cleaner) JobSkipped: {'identifier': 'waypoint_cleaner'}
+[74.778905] (zed_opencv) JobSkipped: {'identifier': 'zed_opencv'}
+[74.778986] (centerline_calc) JobSkipped: {'identifier': 'centerline_calc'}
+[74.779058] (hdl_localization) JobSkipped: {'identifier': 'hdl_localization'}
+[74.779120] (lqr) JobSkipped: {'identifier': 'lqr'}
+[74.779187] (moreo) JobSkipped: {'identifier': 'moreo'}
+[74.779252] (mrpython_pcl) JobSkipped: {'identifier': 'mrpython_pcl'}
+[74.779314] (pnp) JobSkipped: {'identifier': 'pnp'}
+[74.779424] (pure_pursuit) JobSkipped: {'identifier': 'pure_pursuit'}
+[74.779511] (simple_pure_pursuit) JobSkipped: {'identifier': 'simple_pure_pursuit'}
+[74.779576] (smoreo) JobSkipped: {'identifier': 'smoreo'}
+[74.779637] (smornn) JobSkipped: {'identifier': 'smornn'}
+[74.779699] (supervisor) JobSkipped: {'identifier': 'supervisor'}
+[74.779759] (trapper) JobSkipped: {'identifier': 'trapper'}
+[74.779819] (visualizer) JobSkipped: {'identifier': 'visualizer'}
+[74.779879] (yolov8) JobSkipped: {'identifier': 'yolov8'}
+[74.779958] (tracker) JobSkipped: {'identifier': 'tracker'}
+[74.780034] (-) EventReactorShutdown: {}

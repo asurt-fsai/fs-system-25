@@ -1,0 +1,6 @@
+Invoking command in '/home/fsai/fs-system-25/build/common_params': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/fsai/fs-system-25/dependencies/common_params -DCMAKE_INSTALL_PREFIX=/home/fsai/fs-system-25/install/common_params
+Invoked command in '/home/fsai/fs-system-25/build/common_params' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/fsai/fs-system-25/dependencies/common_params -DCMAKE_INSTALL_PREFIX=/home/fsai/fs-system-25/install/common_params
+Invoking command in '/home/fsai/fs-system-25/build/common_params': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/fsai/fs-system-25/build/common_params -- -j4 -l4
+Invoked command in '/home/fsai/fs-system-25/build/common_params' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/fsai/fs-system-25/build/common_params -- -j4 -l4
+Invoking command in '/home/fsai/fs-system-25/build/common_params': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/fsai/fs-system-25/build/common_params
+Invoked command in '/home/fsai/fs-system-25/build/common_params' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/fsai/fs-system-25/build/common_params

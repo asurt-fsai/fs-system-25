@@ -1,0 +1,2 @@
+Invoking command in '/home/fsai/fs-system-25/build/ros_numpy': /usr/bin/cmake /home/fsai/fs-system-25/dependencies/ros_numpy -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/fsai/fs-system-25/install/ros_numpy
+Invoked command in '/home/fsai/fs-system-25/build/ros_numpy' returned '1': /usr/bin/cmake /home/fsai/fs-system-25/dependencies/ros_numpy -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/fsai/fs-system-25/install/ros_numpy

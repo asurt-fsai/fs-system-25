@@ -1,0 +1,213 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				},
+				{
+					"build" : "asurt_msgs__py",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/fsai/fs-system-25/build/asurt_msgs/asurt_msgs__py",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "asurt_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "asurt_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-asurt_msgs-d869805c0a3cf7c1615e.json",
+					"name" : "asurt_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "asurt_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-asurt_msgs__cpp-beb93a7626cc87493fd0.json",
+					"name" : "asurt_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "asurt_msgs__py::@250aa13dfa0a75ef36b1",
+					"jsonFile" : "target-asurt_msgs__py-67dc1b1f1e2ae7c53a5f.json",
+					"name" : "asurt_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "asurt_msgs__python::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-asurt_msgs__python-17c5db96fb3d237dca8b.json",
+					"name" : "asurt_msgs__python",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "asurt_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-asurt_msgs__rosidl_generator_c-5157da09c120210c997c.json",
+					"name" : "asurt_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "asurt_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-asurt_msgs__rosidl_typesupport_c-bddb7da270f736358161.json",
+					"name" : "asurt_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "asurt_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-asurt_msgs__rosidl_typesupport_c__pyext-1093603cd3f5209a9baa.json",
+					"name" : "asurt_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "asurt_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-asurt_msgs__rosidl_typesupport_cpp-f715882f271f6337df6d.json",
+					"name" : "asurt_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "asurt_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-asurt_msgs__rosidl_typesupport_fastrtps_c-f5dd984b47c6c2ef7bf5.json",
+					"name" : "asurt_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "asurt_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-asurt_msgs__rosidl_typesupport_fastrtps_c__pyext-a4e7cec5389cdc66d516.json",
+					"name" : "asurt_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "asurt_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-asurt_msgs__rosidl_typesupport_fastrtps_cpp-9aac756ab33e6681c400.json",
+					"name" : "asurt_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "asurt_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-asurt_msgs__rosidl_typesupport_introspection_c-e0cad9ff350385484d25.json",
+					"name" : "asurt_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "asurt_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-asurt_msgs__rosidl_typesupport_introspection_c__pyext-4f021d95e790ea34ed5c.json",
+					"name" : "asurt_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "asurt_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-asurt_msgs__rosidl_typesupport_introspection_cpp-55804ee090300cc5f4ab.json",
+					"name" : "asurt_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "asurt_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-asurt_msgs_uninstall-6583d7d986b9bb705d42.json",
+					"name" : "asurt_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-4771cf00365e298e0c78.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/fsai/fs-system-25/build/asurt_msgs",
+		"source" : "/home/fsai/fs-system-25/dependencies/asurt_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 0
+	}
+}

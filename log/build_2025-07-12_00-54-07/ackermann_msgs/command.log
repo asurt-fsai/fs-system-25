@@ -1,0 +1,1 @@
+Invoking command in '/home/fsai/fs-system-25/build/ackermann_msgs': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/fsai/fs-system-25/dependencies/ackermann_msgs -DCMAKE_INSTALL_PREFIX=/home/fsai/fs-system-25/install/ackermann_msgs

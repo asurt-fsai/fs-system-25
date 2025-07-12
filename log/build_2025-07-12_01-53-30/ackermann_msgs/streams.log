@@ -1,0 +1,15 @@
+[0.147s] Invoking command in '/home/fsai/fs-system-25/build/ackermann_msgs': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/fsai/fs-system-25/build/ackermann_msgs -- -j4 -l4
+[1.373s] [  2%] Built target ackermann_msgs__cpp
+[1.374s] [ 12%] Built target ackermann_msgs__rosidl_generator_c
+[1.374s] [ 23%] Built target ackermann_msgs__rosidl_typesupport_cpp
+[1.375s] [ 33%] Built target ackermann_msgs__rosidl_typesupport_introspection_c
+[1.375s] [ 43%] Built target ackermann_msgs__rosidl_typesupport_introspection_cpp
+[1.375s] [ 53%] Built target ackermann_msgs__rosidl_typesupport_fastrtps_cpp
+[1.376s] [ 64%] Built target ackermann_msgs__rosidl_typesupport_c
+[1.376s] [ 74%] Built target ackermann_msgs__rosidl_typesupport_fastrtps_c
+[1.376s] [ 74%] Built target ackermann_msgs
+[1.377s] [ 76%] Built target ackermann_msgs__py
+[1.377s] [ 84%] Built target ackermann_msgs__python
+[1.424s] [ 89%] Built target ackermann_msgs__rosidl_typesupport_c__pyext
+[1.441s] [ 94%] Built target ackermann_msgs__rosidl_typesupport_fastrtps_c__pyext
+[1.454s] [100%] Built target ackermann_msgs__rosidl_typesupport_introspection_c__pyext

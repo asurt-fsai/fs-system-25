@@ -1,0 +1,53 @@
+[2.369s] Invoking command in '/home/fsai/fs-system-25/perception/smoreo': AMENT_PREFIX_PATH=/home/fsai/fs-system-25/install/asurt_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fsai/fs-system-25/install/asurt_msgs LD_LIBRARY_PATH=/home/fsai/fs-system-25/install/asurt_msgs/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/fsai/fs-system-25/build/smoreo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages:/home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/smoreo build --build-base /home/fsai/fs-system-25/build/smoreo/build install --record /home/fsai/fs-system-25/build/smoreo/install.log --single-version-externally-managed install_data
+[3.136s] running egg_info
+[3.138s] creating ../../build/smoreo/smoreo.egg-info
+[3.139s] writing ../../build/smoreo/smoreo.egg-info/PKG-INFO
+[3.140s] writing dependency_links to ../../build/smoreo/smoreo.egg-info/dependency_links.txt
+[3.140s] writing entry points to ../../build/smoreo/smoreo.egg-info/entry_points.txt
+[3.141s] writing requirements to ../../build/smoreo/smoreo.egg-info/requires.txt
+[3.141s] writing top-level names to ../../build/smoreo/smoreo.egg-info/top_level.txt
+[3.156s] writing manifest file '../../build/smoreo/smoreo.egg-info/SOURCES.txt'
+[3.269s] reading manifest file '../../build/smoreo/smoreo.egg-info/SOURCES.txt'
+[3.272s] writing manifest file '../../build/smoreo/smoreo.egg-info/SOURCES.txt'
+[3.272s] running build
+[3.273s] running build_py
+[3.273s] creating /home/fsai/fs-system-25/build/smoreo/build
+[3.274s] creating /home/fsai/fs-system-25/build/smoreo/build/lib
+[3.274s] creating /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo
+[3.275s] copying smoreo/smoreo.py -> /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo
+[3.275s] copying smoreo/__init__.py -> /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo
+[3.275s] copying smoreo/smoreo_system.py -> /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo
+[3.276s] copying smoreo/tuner.py -> /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo
+[3.277s] copying smoreo/utils.py -> /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo
+[3.278s] running install
+[3.281s] running install_lib
+[3.285s] creating /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo
+[3.285s] copying /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo/smoreo.py -> /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo
+[3.286s] copying /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo/__init__.py -> /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo
+[3.286s] copying /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo/smoreo_system.py -> /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo
+[3.287s] copying /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo/tuner.py -> /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo
+[3.287s] copying /home/fsai/fs-system-25/build/smoreo/build/lib/smoreo/utils.py -> /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo
+[3.289s] byte-compiling /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo/smoreo.py to smoreo.cpython-38.pyc
+[3.297s] byte-compiling /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo/__init__.py to __init__.cpython-38.pyc
+[3.298s] byte-compiling /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo/smoreo_system.py to smoreo_system.cpython-38.pyc
+[3.303s] byte-compiling /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo/tuner.py to tuner.cpython-38.pyc
+[3.306s] byte-compiling /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo/utils.py to utils.cpython-38.pyc
+[3.307s] running install_data
+[3.307s] creating /home/fsai/fs-system-25/install/smoreo/share/ament_index
+[3.308s] creating /home/fsai/fs-system-25/install/smoreo/share/ament_index/resource_index
+[3.308s] creating /home/fsai/fs-system-25/install/smoreo/share/ament_index/resource_index/packages
+[3.309s] copying resource/smoreo -> /home/fsai/fs-system-25/install/smoreo/share/ament_index/resource_index/packages
+[3.309s] copying package.xml -> /home/fsai/fs-system-25/install/smoreo/share/smoreo
+[3.309s] creating /home/fsai/fs-system-25/install/smoreo/share/smoreo/launch
+[3.310s] copying launch/smoreo.launch.xml -> /home/fsai/fs-system-25/install/smoreo/share/smoreo/launch
+[3.310s] creating /home/fsai/fs-system-25/install/smoreo/share/smoreo/config
+[3.311s] copying config/zedWrapperRectParams.yaml -> /home/fsai/fs-system-25/install/smoreo/share/smoreo/config
+[3.311s] copying config/zedParams.yaml -> /home/fsai/fs-system-25/install/smoreo/share/smoreo/config
+[3.311s] copying config/flirParams.yaml -> /home/fsai/fs-system-25/install/smoreo/share/smoreo/config
+[3.312s] copying config/ipgParams.yaml -> /home/fsai/fs-system-25/install/smoreo/share/smoreo/config
+[3.312s] running install_egg_info
+[3.318s] Copying ../../build/smoreo/smoreo.egg-info to /home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages/smoreo-0.0.0-py3.8.egg-info
+[3.322s] running install_scripts
+[3.376s] Installing smoreo script to /home/fsai/fs-system-25/install/smoreo/lib/smoreo
+[3.377s] writing list of installed files to '/home/fsai/fs-system-25/build/smoreo/install.log'
+[3.464s] Invoked command in '/home/fsai/fs-system-25/perception/smoreo' returned '0': AMENT_PREFIX_PATH=/home/fsai/fs-system-25/install/asurt_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fsai/fs-system-25/install/asurt_msgs LD_LIBRARY_PATH=/home/fsai/fs-system-25/install/asurt_msgs/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/fsai/fs-system-25/build/smoreo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages:/home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/smoreo build --build-base /home/fsai/fs-system-25/build/smoreo/build install --record /home/fsai/fs-system-25/build/smoreo/install.log --single-version-externally-managed install_data

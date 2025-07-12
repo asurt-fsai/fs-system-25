@@ -1,0 +1,21 @@
+[0.150s] Invoking command in '/home/fsai/fs-system-25/build/ros_numpy': /usr/bin/cmake /home/fsai/fs-system-25/dependencies/ros_numpy -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/fsai/fs-system-25/install/ros_numpy
+[1.537s] -- Configuring incomplete, errors occurred!
+[1.538s] See also "/home/fsai/fs-system-25/build/ros_numpy/CMakeFiles/CMakeOutput.log".
+[1.553s] CMake Error at CMakeLists.txt:7 (find_package):
+[1.553s]   By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has
+[1.554s]   asked CMake to find a package configuration file provided by "catkin", but
+[1.554s]   CMake did not find one.
+[1.554s] 
+[1.555s]   Could not find a package configuration file provided by "catkin" with any
+[1.555s]   of the following names:
+[1.555s] 
+[1.556s]     catkinConfig.cmake
+[1.556s]     catkin-config.cmake
+[1.556s] 
+[1.557s]   Add the installation prefix of "catkin" to CMAKE_PREFIX_PATH or set
+[1.557s]   "catkin_DIR" to a directory containing one of the above files.  If "catkin"
+[1.557s]   provides a separate development package or SDK, be sure it has been
+[1.557s]   installed.
+[1.557s] 
+[1.558s] 
+[1.571s] Invoked command in '/home/fsai/fs-system-25/build/ros_numpy' returned '1': /usr/bin/cmake /home/fsai/fs-system-25/dependencies/ros_numpy -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/fsai/fs-system-25/install/ros_numpy

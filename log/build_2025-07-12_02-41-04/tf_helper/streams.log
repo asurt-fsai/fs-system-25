@@ -1,0 +1,22 @@
+[2.443s] Invoking command in '/home/fsai/fs-system-25/dependencies/tf_helper': CMAKE_PREFIX_PATH=/home/fsai/fs-system-25/install/asurt_msgs:/home/fsai/fs-system-25/install/common_params LD_LIBRARY_PATH=/home/fsai/fs-system-25/install/asurt_msgs/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/fsai/fs-system-25/build/tf_helper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fsai/fs-system-25/install/tf_helper/lib/python3.8/site-packages:/home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages:/home/fsai/fs-system-25/install/tf_helper/lib/python3.8/site-packages:/home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages:/home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages:/home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tf_helper build --build-base /home/fsai/fs-system-25/build/tf_helper/build install --record /home/fsai/fs-system-25/build/tf_helper/install.log --single-version-externally-managed install_data
+[3.228s] running egg_info
+[3.231s] writing ../../build/tf_helper/tf_helper.egg-info/PKG-INFO
+[3.232s] writing dependency_links to ../../build/tf_helper/tf_helper.egg-info/dependency_links.txt
+[3.232s] writing entry points to ../../build/tf_helper/tf_helper.egg-info/entry_points.txt
+[3.233s] writing requirements to ../../build/tf_helper/tf_helper.egg-info/requires.txt
+[3.233s] writing top-level names to ../../build/tf_helper/tf_helper.egg-info/top_level.txt
+[3.345s] reading manifest file '../../build/tf_helper/tf_helper.egg-info/SOURCES.txt'
+[3.348s] writing manifest file '../../build/tf_helper/tf_helper.egg-info/SOURCES.txt'
+[3.349s] running build
+[3.349s] running build_py
+[3.351s] running install
+[3.354s] running install_lib
+[3.361s] running install_data
+[3.361s] running install_egg_info
+[3.367s] removing '/home/fsai/fs-system-25/install/tf_helper/lib/python3.8/site-packages/tf_helper-0.0.0-py3.8.egg-info' (and everything under it)
+[3.368s] Copying ../../build/tf_helper/tf_helper.egg-info to /home/fsai/fs-system-25/install/tf_helper/lib/python3.8/site-packages/tf_helper-0.0.0-py3.8.egg-info
+[3.372s] running install_scripts
+[3.430s] Installing testing script to /home/fsai/fs-system-25/install/tf_helper/lib/tf_helper
+[3.431s] Installing testing2 script to /home/fsai/fs-system-25/install/tf_helper/lib/tf_helper
+[3.433s] writing list of installed files to '/home/fsai/fs-system-25/build/tf_helper/install.log'
+[3.515s] Invoked command in '/home/fsai/fs-system-25/dependencies/tf_helper' returned '0': CMAKE_PREFIX_PATH=/home/fsai/fs-system-25/install/asurt_msgs:/home/fsai/fs-system-25/install/common_params LD_LIBRARY_PATH=/home/fsai/fs-system-25/install/asurt_msgs/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib:/usr/local/cuda-11.4/lib64 PYTHONPATH=/home/fsai/fs-system-25/build/tf_helper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fsai/fs-system-25/install/tf_helper/lib/python3.8/site-packages:/home/fsai/fs-system-25/install/asurt_msgs/lib/python3.8/site-packages:/home/fsai/fs-system-25/install/tf_helper/lib/python3.8/site-packages:/home/fsai/fs-system-25/install/smornn/lib/python3.8/site-packages:/home/fsai/fs-system-25/install/smoreo/lib/python3.8/site-packages:/home/fsai/fs-system-25/install/mrpython_pcl/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tf_helper build --build-base /home/fsai/fs-system-25/build/tf_helper/build install --record /home/fsai/fs-system-25/build/tf_helper/install.log --single-version-externally-managed install_data

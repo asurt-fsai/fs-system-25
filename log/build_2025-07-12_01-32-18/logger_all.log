@@ -1,0 +1,950 @@
+[0.669s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.670s] DEBUG:colcon:Parsed command line arguments: Namespace(allow_overriding=[], ament_cmake_args=None, base_paths=['.'], build_base='build', catkin_cmake_args=None, catkin_skip_building_tests=False, cmake_args=None, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, cmake_target=None, cmake_target_skip_unavailable=False, continue_on_error=False, event_handlers=None, executor='parallel', ignore_user_meta=False, install_base='install', log_base=None, log_level=None, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffaa2481f0>>, merge_install=False, metas=['./colcon.meta'], mixin=None, mixin_files=None, mixin_verb=('build',), packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_end=None, packages_ignore=None, packages_ignore_regex=None, packages_select=None, packages_select_build_failed=False, packages_select_by_dep=None, packages_select_regex=None, packages_select_test_failures=False, packages_skip=None, packages_skip_build_finished=False, packages_skip_by_dep=None, packages_skip_regex=None, packages_skip_test_passed=False, packages_skip_up_to=None, packages_start=None, packages_up_to=None, packages_up_to_regex=None, parallel_workers=4, paths=None, symlink_install=False, test_result_base=None, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffaa2481f0>, verb_name='build', verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffffaa2486d0>)
+[1.224s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.224s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.224s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.225s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.225s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.225s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.225s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/fsai/fs-system-25'
+[1.226s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.226s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.227s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.227s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.227s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.227s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.227s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.227s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.268s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.268s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.268s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.268s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.269s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.269s] Level 1:colcon.colcon_core.package_identification:_identify(bag_converter) by extensions ['ignore', 'ignore_ament_install']
+[1.269s] Level 1:colcon.colcon_core.package_identification:_identify(bag_converter) by extension 'ignore'
+[1.269s] Level 1:colcon.colcon_core.package_identification:_identify(bag_converter) by extension 'ignore_ament_install'
+[1.270s] Level 1:colcon.colcon_core.package_identification:_identify(bag_converter) by extensions ['colcon_pkg']
+[1.270s] Level 1:colcon.colcon_core.package_identification:_identify(bag_converter) by extension 'colcon_pkg'
+[1.270s] Level 1:colcon.colcon_core.package_identification:_identify(bag_converter) by extensions ['colcon_meta']
+[1.270s] Level 1:colcon.colcon_core.package_identification:_identify(bag_converter) by extension 'colcon_meta'
+[1.270s] Level 1:colcon.colcon_core.package_identification:_identify(bag_converter) by extensions ['ros']
+[1.270s] Level 1:colcon.colcon_core.package_identification:_identify(bag_converter) by extension 'ros'
+[1.271s] Level 1:colcon.colcon_core.package_identification:_identify(bag_converter) by extensions ['cmake', 'python']
+[1.271s] Level 1:colcon.colcon_core.package_identification:_identify(bag_converter) by extension 'cmake'
+[1.271s] Level 1:colcon.colcon_core.package_identification:_identify(bag_converter) by extension 'python'
+[1.271s] Level 1:colcon.colcon_core.package_identification:_identify(bag_converter) by extensions ['python_setup_py']
+[1.271s] Level 1:colcon.colcon_core.package_identification:_identify(bag_converter) by extension 'python_setup_py'
+[1.271s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.272s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.272s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.273s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies) by extensions ['ignore', 'ignore_ament_install']
+[1.273s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies) by extension 'ignore'
+[1.273s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies) by extension 'ignore_ament_install'
+[1.273s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies) by extensions ['colcon_pkg']
+[1.273s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies) by extension 'colcon_pkg'
+[1.273s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies) by extensions ['colcon_meta']
+[1.274s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies) by extension 'colcon_meta'
+[1.274s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies) by extensions ['ros']
+[1.274s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies) by extension 'ros'
+[1.274s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies) by extensions ['cmake', 'python']
+[1.274s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies) by extension 'cmake'
+[1.274s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies) by extension 'python'
+[1.274s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies) by extensions ['python_setup_py']
+[1.275s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies) by extension 'python_setup_py'
+[1.275s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ackermann_msgs) by extensions ['ignore', 'ignore_ament_install']
+[1.275s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ackermann_msgs) by extension 'ignore'
+[1.275s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ackermann_msgs) by extension 'ignore_ament_install'
+[1.275s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ackermann_msgs) by extensions ['colcon_pkg']
+[1.276s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ackermann_msgs) by extension 'colcon_pkg'
+[1.276s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ackermann_msgs) by extensions ['colcon_meta']
+[1.276s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ackermann_msgs) by extension 'colcon_meta'
+[1.276s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ackermann_msgs) by extensions ['ros']
+[1.276s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ackermann_msgs) by extension 'ros'
+[1.284s] DEBUG:colcon.colcon_core.package_identification:Package 'dependencies/ackermann_msgs' with type 'ros.ament_cmake' and name 'ackermann_msgs'
+[1.285s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/asurt_msgs) by extensions ['ignore', 'ignore_ament_install']
+[1.285s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/asurt_msgs) by extension 'ignore'
+[1.285s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/asurt_msgs) by extension 'ignore_ament_install'
+[1.286s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/asurt_msgs) by extensions ['colcon_pkg']
+[1.286s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/asurt_msgs) by extension 'colcon_pkg'
+[1.286s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/asurt_msgs) by extensions ['colcon_meta']
+[1.286s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/asurt_msgs) by extension 'colcon_meta'
+[1.286s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/asurt_msgs) by extensions ['ros']
+[1.286s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/asurt_msgs) by extension 'ros'
+[1.289s] DEBUG:colcon.colcon_core.package_identification:Package 'dependencies/asurt_msgs' with type 'ros.ament_cmake' and name 'asurt_msgs'
+[1.289s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/common_params) by extensions ['ignore', 'ignore_ament_install']
+[1.290s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/common_params) by extension 'ignore'
+[1.290s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/common_params) by extension 'ignore_ament_install'
+[1.290s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/common_params) by extensions ['colcon_pkg']
+[1.290s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/common_params) by extension 'colcon_pkg'
+[1.290s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/common_params) by extensions ['colcon_meta']
+[1.290s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/common_params) by extension 'colcon_meta'
+[1.291s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/common_params) by extensions ['ros']
+[1.291s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/common_params) by extension 'ros'
+[1.292s] DEBUG:colcon.colcon_core.package_identification:Package 'dependencies/common_params' with type 'ros.ament_cmake' and name 'common_params'
+[1.293s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker) by extensions ['ignore', 'ignore_ament_install']
+[1.293s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker) by extension 'ignore'
+[1.293s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker) by extension 'ignore_ament_install'
+[1.293s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker) by extensions ['colcon_pkg']
+[1.294s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker) by extension 'colcon_pkg'
+[1.294s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker) by extensions ['colcon_meta']
+[1.294s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker) by extension 'colcon_meta'
+[1.294s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker) by extensions ['ros']
+[1.294s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker) by extension 'ros'
+[1.296s] DEBUG:colcon.colcon_core.package_identification:Package 'dependencies/cones_to_marker' with type 'ros.ament_cmake' and name 'cones_to_marker'
+[1.296s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker22) by extensions ['ignore', 'ignore_ament_install']
+[1.297s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker22) by extension 'ignore'
+[1.297s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker22) by extension 'ignore_ament_install'
+[1.297s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker22) by extensions ['colcon_pkg']
+[1.297s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker22) by extension 'colcon_pkg'
+[1.297s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker22) by extensions ['colcon_meta']
+[1.297s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker22) by extension 'colcon_meta'
+[1.298s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker22) by extensions ['ros']
+[1.298s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker22) by extension 'ros'
+[1.298s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker22) by extensions ['cmake', 'python']
+[1.298s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker22) by extension 'cmake'
+[1.298s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker22) by extension 'python'
+[1.298s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker22) by extensions ['python_setup_py']
+[1.299s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/cones_to_marker22) by extension 'python_setup_py'
+[1.299s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/eufs_msgs) by extensions ['ignore', 'ignore_ament_install']
+[1.299s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/eufs_msgs) by extension 'ignore'
+[1.299s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/eufs_msgs) by extension 'ignore_ament_install'
+[1.299s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/eufs_msgs) by extensions ['colcon_pkg']
+[1.300s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/eufs_msgs) by extension 'colcon_pkg'
+[1.300s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/eufs_msgs) by extensions ['colcon_meta']
+[1.300s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/eufs_msgs) by extension 'colcon_meta'
+[1.300s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/eufs_msgs) by extensions ['ros']
+[1.300s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/eufs_msgs) by extension 'ros'
+[1.302s] DEBUG:colcon.colcon_core.package_identification:Package 'dependencies/eufs_msgs' with type 'ros.ament_cmake' and name 'eufs_msgs'
+[1.303s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/interfaces) by extensions ['ignore', 'ignore_ament_install']
+[1.303s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/interfaces) by extension 'ignore'
+[1.303s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/interfaces) by extension 'ignore_ament_install'
+[1.303s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/interfaces) by extensions ['colcon_pkg']
+[1.303s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/interfaces) by extension 'colcon_pkg'
+[1.303s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/interfaces) by extensions ['colcon_meta']
+[1.303s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/interfaces) by extension 'colcon_meta'
+[1.304s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/interfaces) by extensions ['ros']
+[1.304s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/interfaces) by extension 'ros'
+[1.306s] DEBUG:colcon.colcon_core.package_identification:Package 'dependencies/interfaces' with type 'ros.ament_cmake' and name 'interfaces'
+[1.306s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ros2_numpy) by extensions ['ignore', 'ignore_ament_install']
+[1.306s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ros2_numpy) by extension 'ignore'
+[1.307s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ros2_numpy) by extension 'ignore_ament_install'
+[1.307s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ros2_numpy) by extensions ['colcon_pkg']
+[1.307s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ros2_numpy) by extension 'colcon_pkg'
+[1.307s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ros2_numpy) by extensions ['colcon_meta']
+[1.307s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ros2_numpy) by extension 'colcon_meta'
+[1.307s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ros2_numpy) by extensions ['ros']
+[1.307s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/ros2_numpy) by extension 'ros'
+[1.316s] DEBUG:colcon.colcon_core.package_identification:Package 'dependencies/ros2_numpy' with type 'ros.catkin' and name 'ros_numpy'
+[1.316s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/spinnaker_sdk_camera_driver) by extensions ['ignore', 'ignore_ament_install']
+[1.316s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/spinnaker_sdk_camera_driver) by extension 'ignore'
+[1.317s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/spinnaker_sdk_camera_driver) by extension 'ignore_ament_install'
+[1.317s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/spinnaker_sdk_camera_driver) by extensions ['colcon_pkg']
+[1.317s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/spinnaker_sdk_camera_driver) by extension 'colcon_pkg'
+[1.317s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/spinnaker_sdk_camera_driver) by extensions ['colcon_meta']
+[1.317s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/spinnaker_sdk_camera_driver) by extension 'colcon_meta'
+[1.317s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/spinnaker_sdk_camera_driver) by extensions ['ros']
+[1.317s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/spinnaker_sdk_camera_driver) by extension 'ros'
+[1.321s] DEBUG:colcon.colcon_core.package_identification:Package 'dependencies/spinnaker_sdk_camera_driver' with type 'ros.catkin' and name 'spinnaker_sdk_camera_driver'
+[1.321s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/tf_helper) by extensions ['ignore', 'ignore_ament_install']
+[1.321s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/tf_helper) by extension 'ignore'
+[1.322s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/tf_helper) by extension 'ignore_ament_install'
+[1.322s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/tf_helper) by extensions ['colcon_pkg']
+[1.322s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/tf_helper) by extension 'colcon_pkg'
+[1.322s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/tf_helper) by extensions ['colcon_meta']
+[1.322s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/tf_helper) by extension 'colcon_meta'
+[1.322s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/tf_helper) by extensions ['ros']
+[1.323s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/tf_helper) by extension 'ros'
+[1.323s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/tf_helper) by extensions ['cmake', 'python']
+[1.323s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/tf_helper) by extension 'cmake'
+[1.323s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/tf_helper) by extension 'python'
+[1.323s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/tf_helper) by extensions ['python_setup_py']
+[1.323s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/tf_helper) by extension 'python_setup_py'
+[1.324s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/zed_opencv) by extensions ['ignore', 'ignore_ament_install']
+[1.324s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/zed_opencv) by extension 'ignore'
+[1.324s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/zed_opencv) by extension 'ignore_ament_install'
+[1.324s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/zed_opencv) by extensions ['colcon_pkg']
+[1.325s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/zed_opencv) by extension 'colcon_pkg'
+[1.325s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/zed_opencv) by extensions ['colcon_meta']
+[1.325s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/zed_opencv) by extension 'colcon_meta'
+[1.325s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/zed_opencv) by extensions ['ros']
+[1.325s] Level 1:colcon.colcon_core.package_identification:_identify(dependencies/zed_opencv) by extension 'ros'
+[1.327s] DEBUG:colcon.colcon_core.package_identification:Package 'dependencies/zed_opencv' with type 'ros.catkin' and name 'zed_opencv'
+[1.328s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.328s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.328s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.329s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.329s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.329s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.329s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extensions ['ignore', 'ignore_ament_install']
+[1.330s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extension 'ignore'
+[1.330s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extension 'ignore_ament_install'
+[1.330s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extensions ['colcon_pkg']
+[1.330s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extension 'colcon_pkg'
+[1.330s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extensions ['colcon_meta']
+[1.330s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extension 'colcon_meta'
+[1.331s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extensions ['ros']
+[1.331s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extension 'ros'
+[1.331s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extensions ['cmake', 'python']
+[1.331s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extension 'cmake'
+[1.331s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extension 'python'
+[1.331s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extensions ['python_setup_py']
+[1.331s] Level 1:colcon.colcon_core.package_identification:_identify(navigation) by extension 'python_setup_py'
+[1.332s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/centerline_calc) by extensions ['ignore', 'ignore_ament_install']
+[1.332s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/centerline_calc) by extension 'ignore'
+[1.332s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/centerline_calc) by extension 'ignore_ament_install'
+[1.332s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/centerline_calc) by extensions ['colcon_pkg']
+[1.333s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/centerline_calc) by extension 'colcon_pkg'
+[1.333s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/centerline_calc) by extensions ['colcon_meta']
+[1.333s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/centerline_calc) by extension 'colcon_meta'
+[1.333s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/centerline_calc) by extensions ['ros']
+[1.333s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/centerline_calc) by extension 'ros'
+[1.335s] DEBUG:colcon.colcon_core.package_identification:Package 'navigation/centerline_calc' with type 'ros.catkin' and name 'centerline_calc'
+[1.336s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/lqr) by extensions ['ignore', 'ignore_ament_install']
+[1.336s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/lqr) by extension 'ignore'
+[1.336s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/lqr) by extension 'ignore_ament_install'
+[1.336s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/lqr) by extensions ['colcon_pkg']
+[1.336s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/lqr) by extension 'colcon_pkg'
+[1.337s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/lqr) by extensions ['colcon_meta']
+[1.337s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/lqr) by extension 'colcon_meta'
+[1.337s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/lqr) by extensions ['ros']
+[1.337s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/lqr) by extension 'ros'
+[1.339s] DEBUG:colcon.colcon_core.package_identification:Package 'navigation/lqr' with type 'ros.catkin' and name 'lqr'
+[1.339s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/pure_pursuit) by extensions ['ignore', 'ignore_ament_install']
+[1.340s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/pure_pursuit) by extension 'ignore'
+[1.340s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/pure_pursuit) by extension 'ignore_ament_install'
+[1.340s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/pure_pursuit) by extensions ['colcon_pkg']
+[1.340s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/pure_pursuit) by extension 'colcon_pkg'
+[1.340s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/pure_pursuit) by extensions ['colcon_meta']
+[1.340s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/pure_pursuit) by extension 'colcon_meta'
+[1.341s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/pure_pursuit) by extensions ['ros']
+[1.341s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/pure_pursuit) by extension 'ros'
+[1.343s] DEBUG:colcon.colcon_core.package_identification:Package 'navigation/pure_pursuit' with type 'ros.catkin' and name 'pure_pursuit'
+[1.343s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/simple_pure_pursuit) by extensions ['ignore', 'ignore_ament_install']
+[1.343s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/simple_pure_pursuit) by extension 'ignore'
+[1.344s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/simple_pure_pursuit) by extension 'ignore_ament_install'
+[1.344s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/simple_pure_pursuit) by extensions ['colcon_pkg']
+[1.344s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/simple_pure_pursuit) by extension 'colcon_pkg'
+[1.344s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/simple_pure_pursuit) by extensions ['colcon_meta']
+[1.344s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/simple_pure_pursuit) by extension 'colcon_meta'
+[1.344s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/simple_pure_pursuit) by extensions ['ros']
+[1.345s] Level 1:colcon.colcon_core.package_identification:_identify(navigation/simple_pure_pursuit) by extension 'ros'
+[1.347s] DEBUG:colcon.colcon_core.package_identification:Package 'navigation/simple_pure_pursuit' with type 'ros.catkin' and name 'simple_pure_pursuit'
+[1.347s] Level 1:colcon.colcon_core.package_identification:_identify(perception) by extensions ['ignore', 'ignore_ament_install']
+[1.347s] Level 1:colcon.colcon_core.package_identification:_identify(perception) by extension 'ignore'
+[1.348s] Level 1:colcon.colcon_core.package_identification:_identify(perception) by extension 'ignore_ament_install'
+[1.348s] Level 1:colcon.colcon_core.package_identification:_identify(perception) by extensions ['colcon_pkg']
+[1.348s] Level 1:colcon.colcon_core.package_identification:_identify(perception) by extension 'colcon_pkg'
+[1.348s] Level 1:colcon.colcon_core.package_identification:_identify(perception) by extensions ['colcon_meta']
+[1.348s] Level 1:colcon.colcon_core.package_identification:_identify(perception) by extension 'colcon_meta'
+[1.348s] Level 1:colcon.colcon_core.package_identification:_identify(perception) by extensions ['ros']
+[1.348s] Level 1:colcon.colcon_core.package_identification:_identify(perception) by extension 'ros'
+[1.349s] Level 1:colcon.colcon_core.package_identification:_identify(perception) by extensions ['cmake', 'python']
+[1.349s] Level 1:colcon.colcon_core.package_identification:_identify(perception) by extension 'cmake'
+[1.349s] Level 1:colcon.colcon_core.package_identification:_identify(perception) by extension 'python'
+[1.349s] Level 1:colcon.colcon_core.package_identification:_identify(perception) by extensions ['python_setup_py']
+[1.349s] Level 1:colcon.colcon_core.package_identification:_identify(perception) by extension 'python_setup_py'
+[1.350s] Level 1:colcon.colcon_core.package_identification:_identify(perception/ZED_tests) by extensions ['ignore', 'ignore_ament_install']
+[1.350s] Level 1:colcon.colcon_core.package_identification:_identify(perception/ZED_tests) by extension 'ignore'
+[1.350s] Level 1:colcon.colcon_core.package_identification:_identify(perception/ZED_tests) by extension 'ignore_ament_install'
+[1.351s] Level 1:colcon.colcon_core.package_identification:_identify(perception/ZED_tests) by extensions ['colcon_pkg']
+[1.351s] Level 1:colcon.colcon_core.package_identification:_identify(perception/ZED_tests) by extension 'colcon_pkg'
+[1.351s] Level 1:colcon.colcon_core.package_identification:_identify(perception/ZED_tests) by extensions ['colcon_meta']
+[1.351s] Level 1:colcon.colcon_core.package_identification:_identify(perception/ZED_tests) by extension 'colcon_meta'
+[1.351s] Level 1:colcon.colcon_core.package_identification:_identify(perception/ZED_tests) by extensions ['ros']
+[1.351s] Level 1:colcon.colcon_core.package_identification:_identify(perception/ZED_tests) by extension 'ros'
+[1.351s] Level 1:colcon.colcon_core.package_identification:_identify(perception/ZED_tests) by extensions ['cmake', 'python']
+[1.351s] Level 1:colcon.colcon_core.package_identification:_identify(perception/ZED_tests) by extension 'cmake'
+[1.352s] Level 1:colcon.colcon_core.package_identification:_identify(perception/ZED_tests) by extension 'python'
+[1.352s] Level 1:colcon.colcon_core.package_identification:_identify(perception/ZED_tests) by extensions ['python_setup_py']
+[1.352s] Level 1:colcon.colcon_core.package_identification:_identify(perception/ZED_tests) by extension 'python_setup_py'
+[1.352s] Level 1:colcon.colcon_core.package_identification:_identify(perception/build) by extensions ['ignore', 'ignore_ament_install']
+[1.353s] Level 1:colcon.colcon_core.package_identification:_identify(perception/build) by extension 'ignore'
+[1.353s] Level 1:colcon.colcon_core.package_identification:_identify(perception/build) ignored
+[1.353s] Level 1:colcon.colcon_core.package_identification:_identify(perception/camera_interface) by extensions ['ignore', 'ignore_ament_install']
+[1.353s] Level 1:colcon.colcon_core.package_identification:_identify(perception/camera_interface) by extension 'ignore'
+[1.353s] Level 1:colcon.colcon_core.package_identification:_identify(perception/camera_interface) by extension 'ignore_ament_install'
+[1.354s] Level 1:colcon.colcon_core.package_identification:_identify(perception/camera_interface) by extensions ['colcon_pkg']
+[1.354s] Level 1:colcon.colcon_core.package_identification:_identify(perception/camera_interface) by extension 'colcon_pkg'
+[1.354s] Level 1:colcon.colcon_core.package_identification:_identify(perception/camera_interface) by extensions ['colcon_meta']
+[1.354s] Level 1:colcon.colcon_core.package_identification:_identify(perception/camera_interface) by extension 'colcon_meta'
+[1.354s] Level 1:colcon.colcon_core.package_identification:_identify(perception/camera_interface) by extensions ['ros']
+[1.354s] Level 1:colcon.colcon_core.package_identification:_identify(perception/camera_interface) by extension 'ros'
+[1.357s] DEBUG:colcon.colcon_core.package_identification:Package 'perception/camera_interface' with type 'ros.ament_python' and name 'camera_interface'
+[1.358s] Level 1:colcon.colcon_core.package_identification:_identify(perception/install) by extensions ['ignore', 'ignore_ament_install']
+[1.358s] Level 1:colcon.colcon_core.package_identification:_identify(perception/install) by extension 'ignore'
+[1.358s] Level 1:colcon.colcon_core.package_identification:_identify(perception/install) ignored
+[1.358s] Level 1:colcon.colcon_core.package_identification:_identify(perception/kp_reg) by extensions ['ignore', 'ignore_ament_install']
+[1.359s] Level 1:colcon.colcon_core.package_identification:_identify(perception/kp_reg) by extension 'ignore'
+[1.359s] Level 1:colcon.colcon_core.package_identification:_identify(perception/kp_reg) by extension 'ignore_ament_install'
+[1.359s] Level 1:colcon.colcon_core.package_identification:_identify(perception/kp_reg) by extensions ['colcon_pkg']
+[1.359s] Level 1:colcon.colcon_core.package_identification:_identify(perception/kp_reg) by extension 'colcon_pkg'
+[1.359s] Level 1:colcon.colcon_core.package_identification:_identify(perception/kp_reg) by extensions ['colcon_meta']
+[1.359s] Level 1:colcon.colcon_core.package_identification:_identify(perception/kp_reg) by extension 'colcon_meta'
+[1.359s] Level 1:colcon.colcon_core.package_identification:_identify(perception/kp_reg) by extensions ['ros']
+[1.359s] Level 1:colcon.colcon_core.package_identification:_identify(perception/kp_reg) by extension 'ros'
+[1.361s] DEBUG:colcon.colcon_core.package_identification:Package 'perception/kp_reg' with type 'ros.ament_python' and name 'kp_reg'
+[1.362s] Level 1:colcon.colcon_core.package_identification:_identify(perception/log) by extensions ['ignore', 'ignore_ament_install']
+[1.362s] Level 1:colcon.colcon_core.package_identification:_identify(perception/log) by extension 'ignore'
+[1.362s] Level 1:colcon.colcon_core.package_identification:_identify(perception/log) ignored
+[1.362s] Level 1:colcon.colcon_core.package_identification:_identify(perception/moreo) by extensions ['ignore', 'ignore_ament_install']
+[1.363s] Level 1:colcon.colcon_core.package_identification:_identify(perception/moreo) by extension 'ignore'
+[1.363s] Level 1:colcon.colcon_core.package_identification:_identify(perception/moreo) by extension 'ignore_ament_install'
+[1.363s] Level 1:colcon.colcon_core.package_identification:_identify(perception/moreo) by extensions ['colcon_pkg']
+[1.363s] Level 1:colcon.colcon_core.package_identification:_identify(perception/moreo) by extension 'colcon_pkg'
+[1.363s] Level 1:colcon.colcon_core.package_identification:_identify(perception/moreo) by extensions ['colcon_meta']
+[1.363s] Level 1:colcon.colcon_core.package_identification:_identify(perception/moreo) by extension 'colcon_meta'
+[1.364s] Level 1:colcon.colcon_core.package_identification:_identify(perception/moreo) by extensions ['ros']
+[1.364s] Level 1:colcon.colcon_core.package_identification:_identify(perception/moreo) by extension 'ros'
+[1.366s] DEBUG:colcon.colcon_core.package_identification:Package 'perception/moreo' with type 'ros.ament_python' and name 'moreo'
+[1.367s] Level 1:colcon.colcon_core.package_identification:_identify(perception/mrpython_pcl) by extensions ['ignore', 'ignore_ament_install']
+[1.367s] Level 1:colcon.colcon_core.package_identification:_identify(perception/mrpython_pcl) by extension 'ignore'
+[1.367s] Level 1:colcon.colcon_core.package_identification:_identify(perception/mrpython_pcl) by extension 'ignore_ament_install'
+[1.367s] Level 1:colcon.colcon_core.package_identification:_identify(perception/mrpython_pcl) by extensions ['colcon_pkg']
+[1.367s] Level 1:colcon.colcon_core.package_identification:_identify(perception/mrpython_pcl) by extension 'colcon_pkg'
+[1.367s] Level 1:colcon.colcon_core.package_identification:_identify(perception/mrpython_pcl) by extensions ['colcon_meta']
+[1.368s] Level 1:colcon.colcon_core.package_identification:_identify(perception/mrpython_pcl) by extension 'colcon_meta'
+[1.368s] Level 1:colcon.colcon_core.package_identification:_identify(perception/mrpython_pcl) by extensions ['ros']
+[1.368s] Level 1:colcon.colcon_core.package_identification:_identify(perception/mrpython_pcl) by extension 'ros'
+[1.370s] DEBUG:colcon.colcon_core.package_identification:Package 'perception/mrpython_pcl' with type 'ros.ament_python' and name 'mrpython_pcl'
+[1.370s] Level 1:colcon.colcon_core.package_identification:_identify(perception/pnp) by extensions ['ignore', 'ignore_ament_install']
+[1.371s] Level 1:colcon.colcon_core.package_identification:_identify(perception/pnp) by extension 'ignore'
+[1.371s] Level 1:colcon.colcon_core.package_identification:_identify(perception/pnp) by extension 'ignore_ament_install'
+[1.371s] Level 1:colcon.colcon_core.package_identification:_identify(perception/pnp) by extensions ['colcon_pkg']
+[1.371s] Level 1:colcon.colcon_core.package_identification:_identify(perception/pnp) by extension 'colcon_pkg'
+[1.371s] Level 1:colcon.colcon_core.package_identification:_identify(perception/pnp) by extensions ['colcon_meta']
+[1.371s] Level 1:colcon.colcon_core.package_identification:_identify(perception/pnp) by extension 'colcon_meta'
+[1.372s] Level 1:colcon.colcon_core.package_identification:_identify(perception/pnp) by extensions ['ros']
+[1.372s] Level 1:colcon.colcon_core.package_identification:_identify(perception/pnp) by extension 'ros'
+[1.375s] DEBUG:colcon.colcon_core.package_identification:Package 'perception/pnp' with type 'ros.ament_python' and name 'pnp'
+[1.375s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smoreo) by extensions ['ignore', 'ignore_ament_install']
+[1.376s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smoreo) by extension 'ignore'
+[1.376s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smoreo) by extension 'ignore_ament_install'
+[1.376s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smoreo) by extensions ['colcon_pkg']
+[1.376s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smoreo) by extension 'colcon_pkg'
+[1.376s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smoreo) by extensions ['colcon_meta']
+[1.376s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smoreo) by extension 'colcon_meta'
+[1.377s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smoreo) by extensions ['ros']
+[1.377s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smoreo) by extension 'ros'
+[1.379s] DEBUG:colcon.colcon_core.package_identification:Package 'perception/smoreo' with type 'ros.ament_python' and name 'smoreo'
+[1.379s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smornn) by extensions ['ignore', 'ignore_ament_install']
+[1.379s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smornn) by extension 'ignore'
+[1.379s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smornn) by extension 'ignore_ament_install'
+[1.380s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smornn) by extensions ['colcon_pkg']
+[1.380s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smornn) by extension 'colcon_pkg'
+[1.380s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smornn) by extensions ['colcon_meta']
+[1.380s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smornn) by extension 'colcon_meta'
+[1.380s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smornn) by extensions ['ros']
+[1.380s] Level 1:colcon.colcon_core.package_identification:_identify(perception/smornn) by extension 'ros'
+[1.382s] DEBUG:colcon.colcon_core.package_identification:Package 'perception/smornn' with type 'ros.ament_python' and name 'smornn'
+[1.383s] Level 1:colcon.colcon_core.package_identification:_identify(perception/tracker) by extensions ['ignore', 'ignore_ament_install']
+[1.383s] Level 1:colcon.colcon_core.package_identification:_identify(perception/tracker) by extension 'ignore'
+[1.383s] Level 1:colcon.colcon_core.package_identification:_identify(perception/tracker) by extension 'ignore_ament_install'
+[1.383s] Level 1:colcon.colcon_core.package_identification:_identify(perception/tracker) by extensions ['colcon_pkg']
+[1.383s] Level 1:colcon.colcon_core.package_identification:_identify(perception/tracker) by extension 'colcon_pkg'
+[1.384s] Level 1:colcon.colcon_core.package_identification:_identify(perception/tracker) by extensions ['colcon_meta']
+[1.384s] Level 1:colcon.colcon_core.package_identification:_identify(perception/tracker) by extension 'colcon_meta'
+[1.384s] Level 1:colcon.colcon_core.package_identification:_identify(perception/tracker) by extensions ['ros']
+[1.384s] Level 1:colcon.colcon_core.package_identification:_identify(perception/tracker) by extension 'ros'
+[1.387s] DEBUG:colcon.colcon_core.package_identification:Package 'perception/tracker' with type 'ros.ament_python' and name 'tracker'
+[1.388s] Level 1:colcon.colcon_core.package_identification:_identify(perception/video_processor) by extensions ['ignore', 'ignore_ament_install']
+[1.388s] Level 1:colcon.colcon_core.package_identification:_identify(perception/video_processor) by extension 'ignore'
+[1.388s] Level 1:colcon.colcon_core.package_identification:_identify(perception/video_processor) by extension 'ignore_ament_install'
+[1.388s] Level 1:colcon.colcon_core.package_identification:_identify(perception/video_processor) by extensions ['colcon_pkg']
+[1.388s] Level 1:colcon.colcon_core.package_identification:_identify(perception/video_processor) by extension 'colcon_pkg'
+[1.388s] Level 1:colcon.colcon_core.package_identification:_identify(perception/video_processor) by extensions ['colcon_meta']
+[1.389s] Level 1:colcon.colcon_core.package_identification:_identify(perception/video_processor) by extension 'colcon_meta'
+[1.389s] Level 1:colcon.colcon_core.package_identification:_identify(perception/video_processor) by extensions ['ros']
+[1.389s] Level 1:colcon.colcon_core.package_identification:_identify(perception/video_processor) by extension 'ros'
+[1.390s] DEBUG:colcon.colcon_core.package_identification:Package 'perception/video_processor' with type 'ros.ament_python' and name 'video_processor'
+[1.391s] Level 1:colcon.colcon_core.package_identification:_identify(perception/visualizer) by extensions ['ignore', 'ignore_ament_install']
+[1.391s] Level 1:colcon.colcon_core.package_identification:_identify(perception/visualizer) by extension 'ignore'
+[1.391s] Level 1:colcon.colcon_core.package_identification:_identify(perception/visualizer) by extension 'ignore_ament_install'
+[1.391s] Level 1:colcon.colcon_core.package_identification:_identify(perception/visualizer) by extensions ['colcon_pkg']
+[1.392s] Level 1:colcon.colcon_core.package_identification:_identify(perception/visualizer) by extension 'colcon_pkg'
+[1.392s] Level 1:colcon.colcon_core.package_identification:_identify(perception/visualizer) by extensions ['colcon_meta']
+[1.392s] Level 1:colcon.colcon_core.package_identification:_identify(perception/visualizer) by extension 'colcon_meta'
+[1.392s] Level 1:colcon.colcon_core.package_identification:_identify(perception/visualizer) by extensions ['ros']
+[1.392s] Level 1:colcon.colcon_core.package_identification:_identify(perception/visualizer) by extension 'ros'
+[1.395s] DEBUG:colcon.colcon_core.package_identification:Package 'perception/visualizer' with type 'ros.ament_python' and name 'visualizer'
+[1.395s] Level 1:colcon.colcon_core.package_identification:_identify(perception/yolov8) by extensions ['ignore', 'ignore_ament_install']
+[1.396s] Level 1:colcon.colcon_core.package_identification:_identify(perception/yolov8) by extension 'ignore'
+[1.396s] Level 1:colcon.colcon_core.package_identification:_identify(perception/yolov8) by extension 'ignore_ament_install'
+[1.396s] Level 1:colcon.colcon_core.package_identification:_identify(perception/yolov8) by extensions ['colcon_pkg']
+[1.396s] Level 1:colcon.colcon_core.package_identification:_identify(perception/yolov8) by extension 'colcon_pkg'
+[1.396s] Level 1:colcon.colcon_core.package_identification:_identify(perception/yolov8) by extensions ['colcon_meta']
+[1.397s] Level 1:colcon.colcon_core.package_identification:_identify(perception/yolov8) by extension 'colcon_meta'
+[1.397s] Level 1:colcon.colcon_core.package_identification:_identify(perception/yolov8) by extensions ['ros']
+[1.397s] Level 1:colcon.colcon_core.package_identification:_identify(perception/yolov8) by extension 'ros'
+[1.400s] DEBUG:colcon.colcon_core.package_identification:Package 'perception/yolov8' with type 'ros.ament_python' and name 'yolov8'
+[1.400s] Level 1:colcon.colcon_core.package_identification:_identify(planning) by extensions ['ignore', 'ignore_ament_install']
+[1.401s] Level 1:colcon.colcon_core.package_identification:_identify(planning) by extension 'ignore'
+[1.401s] Level 1:colcon.colcon_core.package_identification:_identify(planning) by extension 'ignore_ament_install'
+[1.401s] Level 1:colcon.colcon_core.package_identification:_identify(planning) by extensions ['colcon_pkg']
+[1.401s] Level 1:colcon.colcon_core.package_identification:_identify(planning) by extension 'colcon_pkg'
+[1.401s] Level 1:colcon.colcon_core.package_identification:_identify(planning) by extensions ['colcon_meta']
+[1.401s] Level 1:colcon.colcon_core.package_identification:_identify(planning) by extension 'colcon_meta'
+[1.401s] Level 1:colcon.colcon_core.package_identification:_identify(planning) by extensions ['ros']
+[1.401s] Level 1:colcon.colcon_core.package_identification:_identify(planning) by extension 'ros'
+[1.402s] Level 1:colcon.colcon_core.package_identification:_identify(planning) by extensions ['cmake', 'python']
+[1.402s] Level 1:colcon.colcon_core.package_identification:_identify(planning) by extension 'cmake'
+[1.402s] Level 1:colcon.colcon_core.package_identification:_identify(planning) by extension 'python'
+[1.402s] Level 1:colcon.colcon_core.package_identification:_identify(planning) by extensions ['python_setup_py']
+[1.402s] Level 1:colcon.colcon_core.package_identification:_identify(planning) by extension 'python_setup_py'
+[1.403s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_apf) by extensions ['ignore', 'ignore_ament_install']
+[1.403s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_apf) by extension 'ignore'
+[1.403s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_apf) by extension 'ignore_ament_install'
+[1.403s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_apf) by extensions ['colcon_pkg']
+[1.403s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_apf) by extension 'colcon_pkg'
+[1.403s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_apf) by extensions ['colcon_meta']
+[1.404s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_apf) by extension 'colcon_meta'
+[1.404s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_apf) by extensions ['ros']
+[1.404s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_apf) by extension 'ros'
+[1.406s] DEBUG:colcon.colcon_core.package_identification:Package 'planning/planning_apf' with type 'ros.catkin' and name 'planning_apf'
+[1.407s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_trees) by extensions ['ignore', 'ignore_ament_install']
+[1.407s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_trees) by extension 'ignore'
+[1.407s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_trees) by extension 'ignore_ament_install'
+[1.407s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_trees) by extensions ['colcon_pkg']
+[1.408s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_trees) by extension 'colcon_pkg'
+[1.408s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_trees) by extensions ['colcon_meta']
+[1.408s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_trees) by extension 'colcon_meta'
+[1.408s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_trees) by extensions ['ros']
+[1.408s] Level 1:colcon.colcon_core.package_identification:_identify(planning/planning_trees) by extension 'ros'
+[1.410s] DEBUG:colcon.colcon_core.package_identification:Package 'planning/planning_trees' with type 'ros.catkin' and name 'planning_trees'
+[1.410s] Level 1:colcon.colcon_core.package_identification:_identify(planning/waypoint_cleaner) by extensions ['ignore', 'ignore_ament_install']
+[1.411s] Level 1:colcon.colcon_core.package_identification:_identify(planning/waypoint_cleaner) by extension 'ignore'
+[1.411s] Level 1:colcon.colcon_core.package_identification:_identify(planning/waypoint_cleaner) by extension 'ignore_ament_install'
+[1.411s] Level 1:colcon.colcon_core.package_identification:_identify(planning/waypoint_cleaner) by extensions ['colcon_pkg']
+[1.411s] Level 1:colcon.colcon_core.package_identification:_identify(planning/waypoint_cleaner) by extension 'colcon_pkg'
+[1.411s] Level 1:colcon.colcon_core.package_identification:_identify(planning/waypoint_cleaner) by extensions ['colcon_meta']
+[1.412s] Level 1:colcon.colcon_core.package_identification:_identify(planning/waypoint_cleaner) by extension 'colcon_meta'
+[1.412s] Level 1:colcon.colcon_core.package_identification:_identify(planning/waypoint_cleaner) by extensions ['ros']
+[1.412s] Level 1:colcon.colcon_core.package_identification:_identify(planning/waypoint_cleaner) by extension 'ros'
+[1.414s] DEBUG:colcon.colcon_core.package_identification:Package 'planning/waypoint_cleaner' with type 'ros.catkin' and name 'waypoint_cleaner'
+[1.414s] Level 1:colcon.colcon_core.package_identification:_identify(slam) by extensions ['ignore', 'ignore_ament_install']
+[1.415s] Level 1:colcon.colcon_core.package_identification:_identify(slam) by extension 'ignore'
+[1.415s] Level 1:colcon.colcon_core.package_identification:_identify(slam) by extension 'ignore_ament_install'
+[1.415s] Level 1:colcon.colcon_core.package_identification:_identify(slam) by extensions ['colcon_pkg']
+[1.415s] Level 1:colcon.colcon_core.package_identification:_identify(slam) by extension 'colcon_pkg'
+[1.415s] Level 1:colcon.colcon_core.package_identification:_identify(slam) by extensions ['colcon_meta']
+[1.415s] Level 1:colcon.colcon_core.package_identification:_identify(slam) by extension 'colcon_meta'
+[1.415s] Level 1:colcon.colcon_core.package_identification:_identify(slam) by extensions ['ros']
+[1.416s] Level 1:colcon.colcon_core.package_identification:_identify(slam) by extension 'ros'
+[1.416s] Level 1:colcon.colcon_core.package_identification:_identify(slam) by extensions ['cmake', 'python']
+[1.416s] Level 1:colcon.colcon_core.package_identification:_identify(slam) by extension 'cmake'
+[1.416s] Level 1:colcon.colcon_core.package_identification:_identify(slam) by extension 'python'
+[1.416s] Level 1:colcon.colcon_core.package_identification:_identify(slam) by extensions ['python_setup_py']
+[1.416s] Level 1:colcon.colcon_core.package_identification:_identify(slam) by extension 'python_setup_py'
+[1.417s] Level 1:colcon.colcon_core.package_identification:_identify(slam/aloam) by extensions ['ignore', 'ignore_ament_install']
+[1.417s] Level 1:colcon.colcon_core.package_identification:_identify(slam/aloam) by extension 'ignore'
+[1.417s] Level 1:colcon.colcon_core.package_identification:_identify(slam/aloam) by extension 'ignore_ament_install'
+[1.417s] Level 1:colcon.colcon_core.package_identification:_identify(slam/aloam) by extensions ['colcon_pkg']
+[1.417s] Level 1:colcon.colcon_core.package_identification:_identify(slam/aloam) by extension 'colcon_pkg'
+[1.418s] Level 1:colcon.colcon_core.package_identification:_identify(slam/aloam) by extensions ['colcon_meta']
+[1.418s] Level 1:colcon.colcon_core.package_identification:_identify(slam/aloam) by extension 'colcon_meta'
+[1.418s] Level 1:colcon.colcon_core.package_identification:_identify(slam/aloam) by extensions ['ros']
+[1.418s] Level 1:colcon.colcon_core.package_identification:_identify(slam/aloam) by extension 'ros'
+[1.421s] DEBUG:colcon.colcon_core.package_identification:Package 'slam/aloam' with type 'ros.catkin' and name 'aloam_velodyne'
+[1.422s] Level 1:colcon.colcon_core.package_identification:_identify(slam/fast_gicp) by extensions ['ignore', 'ignore_ament_install']
+[1.422s] Level 1:colcon.colcon_core.package_identification:_identify(slam/fast_gicp) by extension 'ignore'
+[1.422s] Level 1:colcon.colcon_core.package_identification:_identify(slam/fast_gicp) by extension 'ignore_ament_install'
+[1.422s] Level 1:colcon.colcon_core.package_identification:_identify(slam/fast_gicp) by extensions ['colcon_pkg']
+[1.422s] Level 1:colcon.colcon_core.package_identification:_identify(slam/fast_gicp) by extension 'colcon_pkg'
+[1.423s] Level 1:colcon.colcon_core.package_identification:_identify(slam/fast_gicp) by extensions ['colcon_meta']
+[1.423s] Level 1:colcon.colcon_core.package_identification:_identify(slam/fast_gicp) by extension 'colcon_meta'
+[1.423s] Level 1:colcon.colcon_core.package_identification:_identify(slam/fast_gicp) by extensions ['ros']
+[1.423s] Level 1:colcon.colcon_core.package_identification:_identify(slam/fast_gicp) by extension 'ros'
+[1.431s] DEBUG:colcon.colcon_core.package_identification:Package 'slam/fast_gicp' with type 'ros.ament_cmake' and name 'fast_gicp'
+[1.432s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_global_localization) by extensions ['ignore', 'ignore_ament_install']
+[1.432s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_global_localization) by extension 'ignore'
+[1.432s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_global_localization) by extension 'ignore_ament_install'
+[1.432s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_global_localization) by extensions ['colcon_pkg']
+[1.433s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_global_localization) by extension 'colcon_pkg'
+[1.433s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_global_localization) by extensions ['colcon_meta']
+[1.433s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_global_localization) by extension 'colcon_meta'
+[1.433s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_global_localization) by extensions ['ros']
+[1.433s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_global_localization) by extension 'ros'
+[1.436s] DEBUG:colcon.colcon_core.package_identification:Package 'slam/hdl_global_localization' with type 'ros.catkin' and name 'hdl_global_localization'
+[1.437s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_localization) by extensions ['ignore', 'ignore_ament_install']
+[1.437s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_localization) by extension 'ignore'
+[1.437s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_localization) by extension 'ignore_ament_install'
+[1.437s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_localization) by extensions ['colcon_pkg']
+[1.437s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_localization) by extension 'colcon_pkg'
+[1.437s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_localization) by extensions ['colcon_meta']
+[1.438s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_localization) by extension 'colcon_meta'
+[1.438s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_localization) by extensions ['ros']
+[1.438s] Level 1:colcon.colcon_core.package_identification:_identify(slam/hdl_localization) by extension 'ros'
+[1.442s] DEBUG:colcon.colcon_core.package_identification:Package 'slam/hdl_localization' with type 'ros.catkin' and name 'hdl_localization'
+[1.442s] Level 1:colcon.colcon_core.package_identification:_identify(slam/ndt_omp) by extensions ['ignore', 'ignore_ament_install']
+[1.443s] Level 1:colcon.colcon_core.package_identification:_identify(slam/ndt_omp) by extension 'ignore'
+[1.443s] Level 1:colcon.colcon_core.package_identification:_identify(slam/ndt_omp) by extension 'ignore_ament_install'
+[1.443s] Level 1:colcon.colcon_core.package_identification:_identify(slam/ndt_omp) by extensions ['colcon_pkg']
+[1.443s] Level 1:colcon.colcon_core.package_identification:_identify(slam/ndt_omp) by extension 'colcon_pkg'
+[1.443s] Level 1:colcon.colcon_core.package_identification:_identify(slam/ndt_omp) by extensions ['colcon_meta']
+[1.443s] Level 1:colcon.colcon_core.package_identification:_identify(slam/ndt_omp) by extension 'colcon_meta'
+[1.443s] Level 1:colcon.colcon_core.package_identification:_identify(slam/ndt_omp) by extensions ['ros']
+[1.444s] Level 1:colcon.colcon_core.package_identification:_identify(slam/ndt_omp) by extension 'ros'
+[1.490s] DEBUG:colcon.colcon_core.package_identification:Package 'slam/ndt_omp' with type 'ros.ament_cmake' and name 'ndt_omp'
+[1.491s] Level 1:colcon.colcon_core.package_identification:_identify(slam/slam_manager) by extensions ['ignore', 'ignore_ament_install']
+[1.491s] Level 1:colcon.colcon_core.package_identification:_identify(slam/slam_manager) by extension 'ignore'
+[1.491s] Level 1:colcon.colcon_core.package_identification:_identify(slam/slam_manager) by extension 'ignore_ament_install'
+[1.491s] Level 1:colcon.colcon_core.package_identification:_identify(slam/slam_manager) by extensions ['colcon_pkg']
+[1.492s] Level 1:colcon.colcon_core.package_identification:_identify(slam/slam_manager) by extension 'colcon_pkg'
+[1.492s] Level 1:colcon.colcon_core.package_identification:_identify(slam/slam_manager) by extensions ['colcon_meta']
+[1.492s] Level 1:colcon.colcon_core.package_identification:_identify(slam/slam_manager) by extension 'colcon_meta'
+[1.492s] Level 1:colcon.colcon_core.package_identification:_identify(slam/slam_manager) by extensions ['ros']
+[1.492s] Level 1:colcon.colcon_core.package_identification:_identify(slam/slam_manager) by extension 'ros'
+[1.494s] DEBUG:colcon.colcon_core.package_identification:Package 'slam/slam_manager' with type 'ros.catkin' and name 'slam_manager'
+[1.495s] Level 1:colcon.colcon_core.package_identification:_identify(slam/trapper) by extensions ['ignore', 'ignore_ament_install']
+[1.495s] Level 1:colcon.colcon_core.package_identification:_identify(slam/trapper) by extension 'ignore'
+[1.495s] Level 1:colcon.colcon_core.package_identification:_identify(slam/trapper) by extension 'ignore_ament_install'
+[1.496s] Level 1:colcon.colcon_core.package_identification:_identify(slam/trapper) by extensions ['colcon_pkg']
+[1.496s] Level 1:colcon.colcon_core.package_identification:_identify(slam/trapper) by extension 'colcon_pkg'
+[1.496s] Level 1:colcon.colcon_core.package_identification:_identify(slam/trapper) by extensions ['colcon_meta']
+[1.496s] Level 1:colcon.colcon_core.package_identification:_identify(slam/trapper) by extension 'colcon_meta'
+[1.496s] Level 1:colcon.colcon_core.package_identification:_identify(slam/trapper) by extensions ['ros']
+[1.496s] Level 1:colcon.colcon_core.package_identification:_identify(slam/trapper) by extension 'ros'
+[1.498s] DEBUG:colcon.colcon_core.package_identification:Package 'slam/trapper' with type 'ros.catkin' and name 'trapper'
+[1.498s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.499s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.499s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.499s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.499s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.499s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.499s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.499s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.500s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.500s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.500s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.500s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.500s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.500s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.501s] Level 1:colcon.colcon_core.package_identification:_identify(supervisor) by extensions ['ignore', 'ignore_ament_install']
+[1.501s] Level 1:colcon.colcon_core.package_identification:_identify(supervisor) by extension 'ignore'
+[1.501s] Level 1:colcon.colcon_core.package_identification:_identify(supervisor) by extension 'ignore_ament_install'
+[1.501s] Level 1:colcon.colcon_core.package_identification:_identify(supervisor) by extensions ['colcon_pkg']
+[1.501s] Level 1:colcon.colcon_core.package_identification:_identify(supervisor) by extension 'colcon_pkg'
+[1.502s] Level 1:colcon.colcon_core.package_identification:_identify(supervisor) by extensions ['colcon_meta']
+[1.502s] Level 1:colcon.colcon_core.package_identification:_identify(supervisor) by extension 'colcon_meta'
+[1.502s] Level 1:colcon.colcon_core.package_identification:_identify(supervisor) by extensions ['ros']
+[1.502s] Level 1:colcon.colcon_core.package_identification:_identify(supervisor) by extension 'ros'
+[1.504s] DEBUG:colcon.colcon_core.package_identification:Package 'supervisor' with type 'ros.catkin' and name 'supervisor'
+[1.504s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.505s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.505s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.505s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.505s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.582s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.582s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.592s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 256 installed packages in /opt/ros/foxy
+[1.597s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.804s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'cmake_args' from command line to 'None'
+[1.804s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'cmake_target' from command line to 'None'
+[1.804s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.805s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[1.805s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[1.805s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[1.805s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[1.805s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[1.805s] Level 5:colcon.colcon_core.verb:set package 'ackermann_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.805s] DEBUG:colcon.colcon_core.verb:Building package 'ackermann_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/ackermann_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/ackermann_msgs', 'merge_install': False, 'path': '/home/fsai/fs-system-25/dependencies/ackermann_msgs', 'symlink_install': False, 'test_result_base': None}
+[1.807s] Level 5:colcon.colcon_core.verb:set package 'aloam_velodyne' build argument 'cmake_args' from command line to 'None'
+[1.807s] Level 5:colcon.colcon_core.verb:set package 'aloam_velodyne' build argument 'cmake_target' from command line to 'None'
+[1.807s] Level 5:colcon.colcon_core.verb:set package 'aloam_velodyne' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.807s] Level 5:colcon.colcon_core.verb:set package 'aloam_velodyne' build argument 'cmake_clean_cache' from command line to 'False'
+[1.807s] Level 5:colcon.colcon_core.verb:set package 'aloam_velodyne' build argument 'cmake_clean_first' from command line to 'False'
+[1.807s] Level 5:colcon.colcon_core.verb:set package 'aloam_velodyne' build argument 'cmake_force_configure' from command line to 'False'
+[1.807s] Level 5:colcon.colcon_core.verb:set package 'aloam_velodyne' build argument 'ament_cmake_args' from command line to 'None'
+[1.807s] Level 5:colcon.colcon_core.verb:set package 'aloam_velodyne' build argument 'catkin_cmake_args' from command line to 'None'
+[1.808s] Level 5:colcon.colcon_core.verb:set package 'aloam_velodyne' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.808s] DEBUG:colcon.colcon_core.verb:Building package 'aloam_velodyne' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/aloam_velodyne', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/aloam_velodyne', 'merge_install': False, 'path': '/home/fsai/fs-system-25/slam/aloam', 'symlink_install': False, 'test_result_base': None}
+[1.809s] Level 5:colcon.colcon_core.verb:set package 'asurt_msgs' build argument 'cmake_args' from command line to 'None'
+[1.809s] Level 5:colcon.colcon_core.verb:set package 'asurt_msgs' build argument 'cmake_target' from command line to 'None'
+[1.809s] Level 5:colcon.colcon_core.verb:set package 'asurt_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.809s] Level 5:colcon.colcon_core.verb:set package 'asurt_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[1.809s] Level 5:colcon.colcon_core.verb:set package 'asurt_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[1.810s] Level 5:colcon.colcon_core.verb:set package 'asurt_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[1.810s] Level 5:colcon.colcon_core.verb:set package 'asurt_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[1.810s] Level 5:colcon.colcon_core.verb:set package 'asurt_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[1.810s] Level 5:colcon.colcon_core.verb:set package 'asurt_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.810s] DEBUG:colcon.colcon_core.verb:Building package 'asurt_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/asurt_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/asurt_msgs', 'merge_install': False, 'path': '/home/fsai/fs-system-25/dependencies/asurt_msgs', 'symlink_install': False, 'test_result_base': None}
+[1.811s] Level 5:colcon.colcon_core.verb:set package 'camera_interface' build argument 'cmake_args' from command line to 'None'
+[1.811s] Level 5:colcon.colcon_core.verb:set package 'camera_interface' build argument 'cmake_target' from command line to 'None'
+[1.811s] Level 5:colcon.colcon_core.verb:set package 'camera_interface' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.812s] Level 5:colcon.colcon_core.verb:set package 'camera_interface' build argument 'cmake_clean_cache' from command line to 'False'
+[1.812s] Level 5:colcon.colcon_core.verb:set package 'camera_interface' build argument 'cmake_clean_first' from command line to 'False'
+[1.812s] Level 5:colcon.colcon_core.verb:set package 'camera_interface' build argument 'cmake_force_configure' from command line to 'False'
+[1.812s] Level 5:colcon.colcon_core.verb:set package 'camera_interface' build argument 'ament_cmake_args' from command line to 'None'
+[1.812s] Level 5:colcon.colcon_core.verb:set package 'camera_interface' build argument 'catkin_cmake_args' from command line to 'None'
+[1.812s] Level 5:colcon.colcon_core.verb:set package 'camera_interface' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.812s] DEBUG:colcon.colcon_core.verb:Building package 'camera_interface' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/camera_interface', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/camera_interface', 'merge_install': False, 'path': '/home/fsai/fs-system-25/perception/camera_interface', 'symlink_install': False, 'test_result_base': None}
+[1.814s] Level 5:colcon.colcon_core.verb:set package 'common_params' build argument 'cmake_args' from command line to 'None'
+[1.814s] Level 5:colcon.colcon_core.verb:set package 'common_params' build argument 'cmake_target' from command line to 'None'
+[1.814s] Level 5:colcon.colcon_core.verb:set package 'common_params' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.814s] Level 5:colcon.colcon_core.verb:set package 'common_params' build argument 'cmake_clean_cache' from command line to 'False'
+[1.814s] Level 5:colcon.colcon_core.verb:set package 'common_params' build argument 'cmake_clean_first' from command line to 'False'
+[1.814s] Level 5:colcon.colcon_core.verb:set package 'common_params' build argument 'cmake_force_configure' from command line to 'False'
+[1.814s] Level 5:colcon.colcon_core.verb:set package 'common_params' build argument 'ament_cmake_args' from command line to 'None'
+[1.814s] Level 5:colcon.colcon_core.verb:set package 'common_params' build argument 'catkin_cmake_args' from command line to 'None'
+[1.814s] Level 5:colcon.colcon_core.verb:set package 'common_params' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.814s] DEBUG:colcon.colcon_core.verb:Building package 'common_params' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/common_params', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/common_params', 'merge_install': False, 'path': '/home/fsai/fs-system-25/dependencies/common_params', 'symlink_install': False, 'test_result_base': None}
+[1.816s] Level 5:colcon.colcon_core.verb:set package 'cones_to_marker' build argument 'cmake_args' from command line to 'None'
+[1.816s] Level 5:colcon.colcon_core.verb:set package 'cones_to_marker' build argument 'cmake_target' from command line to 'None'
+[1.816s] Level 5:colcon.colcon_core.verb:set package 'cones_to_marker' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.816s] Level 5:colcon.colcon_core.verb:set package 'cones_to_marker' build argument 'cmake_clean_cache' from command line to 'False'
+[1.816s] Level 5:colcon.colcon_core.verb:set package 'cones_to_marker' build argument 'cmake_clean_first' from command line to 'False'
+[1.816s] Level 5:colcon.colcon_core.verb:set package 'cones_to_marker' build argument 'cmake_force_configure' from command line to 'False'
+[1.816s] Level 5:colcon.colcon_core.verb:set package 'cones_to_marker' build argument 'ament_cmake_args' from command line to 'None'
+[1.816s] Level 5:colcon.colcon_core.verb:set package 'cones_to_marker' build argument 'catkin_cmake_args' from command line to 'None'
+[1.817s] Level 5:colcon.colcon_core.verb:set package 'cones_to_marker' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.817s] DEBUG:colcon.colcon_core.verb:Building package 'cones_to_marker' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/cones_to_marker', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/cones_to_marker', 'merge_install': False, 'path': '/home/fsai/fs-system-25/dependencies/cones_to_marker', 'symlink_install': False, 'test_result_base': None}
+[1.818s] Level 5:colcon.colcon_core.verb:set package 'eufs_msgs' build argument 'cmake_args' from command line to 'None'
+[1.818s] Level 5:colcon.colcon_core.verb:set package 'eufs_msgs' build argument 'cmake_target' from command line to 'None'
+[1.818s] Level 5:colcon.colcon_core.verb:set package 'eufs_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.818s] Level 5:colcon.colcon_core.verb:set package 'eufs_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[1.818s] Level 5:colcon.colcon_core.verb:set package 'eufs_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[1.818s] Level 5:colcon.colcon_core.verb:set package 'eufs_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[1.819s] Level 5:colcon.colcon_core.verb:set package 'eufs_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[1.819s] Level 5:colcon.colcon_core.verb:set package 'eufs_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[1.819s] Level 5:colcon.colcon_core.verb:set package 'eufs_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.819s] DEBUG:colcon.colcon_core.verb:Building package 'eufs_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/eufs_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/eufs_msgs', 'merge_install': False, 'path': '/home/fsai/fs-system-25/dependencies/eufs_msgs', 'symlink_install': False, 'test_result_base': None}
+[1.820s] Level 5:colcon.colcon_core.verb:set package 'fast_gicp' build argument 'cmake_args' from command line to 'None'
+[1.820s] Level 5:colcon.colcon_core.verb:set package 'fast_gicp' build argument 'cmake_target' from command line to 'None'
+[1.820s] Level 5:colcon.colcon_core.verb:set package 'fast_gicp' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.821s] Level 5:colcon.colcon_core.verb:set package 'fast_gicp' build argument 'cmake_clean_cache' from command line to 'False'
+[1.821s] Level 5:colcon.colcon_core.verb:set package 'fast_gicp' build argument 'cmake_clean_first' from command line to 'False'
+[1.821s] Level 5:colcon.colcon_core.verb:set package 'fast_gicp' build argument 'cmake_force_configure' from command line to 'False'
+[1.821s] Level 5:colcon.colcon_core.verb:set package 'fast_gicp' build argument 'ament_cmake_args' from command line to 'None'
+[1.821s] Level 5:colcon.colcon_core.verb:set package 'fast_gicp' build argument 'catkin_cmake_args' from command line to 'None'
+[1.821s] Level 5:colcon.colcon_core.verb:set package 'fast_gicp' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.821s] DEBUG:colcon.colcon_core.verb:Building package 'fast_gicp' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/fast_gicp', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/fast_gicp', 'merge_install': False, 'path': '/home/fsai/fs-system-25/slam/fast_gicp', 'symlink_install': False, 'test_result_base': None}
+[1.822s] Level 5:colcon.colcon_core.verb:set package 'hdl_global_localization' build argument 'cmake_args' from command line to 'None'
+[1.822s] Level 5:colcon.colcon_core.verb:set package 'hdl_global_localization' build argument 'cmake_target' from command line to 'None'
+[1.823s] Level 5:colcon.colcon_core.verb:set package 'hdl_global_localization' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.823s] Level 5:colcon.colcon_core.verb:set package 'hdl_global_localization' build argument 'cmake_clean_cache' from command line to 'False'
+[1.823s] Level 5:colcon.colcon_core.verb:set package 'hdl_global_localization' build argument 'cmake_clean_first' from command line to 'False'
+[1.823s] Level 5:colcon.colcon_core.verb:set package 'hdl_global_localization' build argument 'cmake_force_configure' from command line to 'False'
+[1.823s] Level 5:colcon.colcon_core.verb:set package 'hdl_global_localization' build argument 'ament_cmake_args' from command line to 'None'
+[1.823s] Level 5:colcon.colcon_core.verb:set package 'hdl_global_localization' build argument 'catkin_cmake_args' from command line to 'None'
+[1.823s] Level 5:colcon.colcon_core.verb:set package 'hdl_global_localization' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.823s] DEBUG:colcon.colcon_core.verb:Building package 'hdl_global_localization' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/hdl_global_localization', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/hdl_global_localization', 'merge_install': False, 'path': '/home/fsai/fs-system-25/slam/hdl_global_localization', 'symlink_install': False, 'test_result_base': None}
+[1.825s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_args' from command line to 'None'
+[1.825s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_target' from command line to 'None'
+[1.825s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.825s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[1.825s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[1.825s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[1.825s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[1.825s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[1.825s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.826s] DEBUG:colcon.colcon_core.verb:Building package 'interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/interfaces', 'merge_install': False, 'path': '/home/fsai/fs-system-25/dependencies/interfaces', 'symlink_install': False, 'test_result_base': None}
+[1.827s] Level 5:colcon.colcon_core.verb:set package 'kp_reg' build argument 'cmake_args' from command line to 'None'
+[1.827s] Level 5:colcon.colcon_core.verb:set package 'kp_reg' build argument 'cmake_target' from command line to 'None'
+[1.827s] Level 5:colcon.colcon_core.verb:set package 'kp_reg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.827s] Level 5:colcon.colcon_core.verb:set package 'kp_reg' build argument 'cmake_clean_cache' from command line to 'False'
+[1.827s] Level 5:colcon.colcon_core.verb:set package 'kp_reg' build argument 'cmake_clean_first' from command line to 'False'
+[1.827s] Level 5:colcon.colcon_core.verb:set package 'kp_reg' build argument 'cmake_force_configure' from command line to 'False'
+[1.827s] Level 5:colcon.colcon_core.verb:set package 'kp_reg' build argument 'ament_cmake_args' from command line to 'None'
+[1.827s] Level 5:colcon.colcon_core.verb:set package 'kp_reg' build argument 'catkin_cmake_args' from command line to 'None'
+[1.828s] Level 5:colcon.colcon_core.verb:set package 'kp_reg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.828s] DEBUG:colcon.colcon_core.verb:Building package 'kp_reg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/kp_reg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/kp_reg', 'merge_install': False, 'path': '/home/fsai/fs-system-25/perception/kp_reg', 'symlink_install': False, 'test_result_base': None}
+[1.829s] Level 5:colcon.colcon_core.verb:set package 'ndt_omp' build argument 'cmake_args' from command line to 'None'
+[1.829s] Level 5:colcon.colcon_core.verb:set package 'ndt_omp' build argument 'cmake_target' from command line to 'None'
+[1.829s] Level 5:colcon.colcon_core.verb:set package 'ndt_omp' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.829s] Level 5:colcon.colcon_core.verb:set package 'ndt_omp' build argument 'cmake_clean_cache' from command line to 'False'
+[1.829s] Level 5:colcon.colcon_core.verb:set package 'ndt_omp' build argument 'cmake_clean_first' from command line to 'False'
+[1.829s] Level 5:colcon.colcon_core.verb:set package 'ndt_omp' build argument 'cmake_force_configure' from command line to 'False'
+[1.830s] Level 5:colcon.colcon_core.verb:set package 'ndt_omp' build argument 'ament_cmake_args' from command line to 'None'
+[1.830s] Level 5:colcon.colcon_core.verb:set package 'ndt_omp' build argument 'catkin_cmake_args' from command line to 'None'
+[1.830s] Level 5:colcon.colcon_core.verb:set package 'ndt_omp' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.830s] DEBUG:colcon.colcon_core.verb:Building package 'ndt_omp' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/ndt_omp', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/ndt_omp', 'merge_install': False, 'path': '/home/fsai/fs-system-25/slam/ndt_omp', 'symlink_install': False, 'test_result_base': None}
+[1.831s] Level 5:colcon.colcon_core.verb:set package 'planning_apf' build argument 'cmake_args' from command line to 'None'
+[1.831s] Level 5:colcon.colcon_core.verb:set package 'planning_apf' build argument 'cmake_target' from command line to 'None'
+[1.831s] Level 5:colcon.colcon_core.verb:set package 'planning_apf' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.831s] Level 5:colcon.colcon_core.verb:set package 'planning_apf' build argument 'cmake_clean_cache' from command line to 'False'
+[1.832s] Level 5:colcon.colcon_core.verb:set package 'planning_apf' build argument 'cmake_clean_first' from command line to 'False'
+[1.832s] Level 5:colcon.colcon_core.verb:set package 'planning_apf' build argument 'cmake_force_configure' from command line to 'False'
+[1.832s] Level 5:colcon.colcon_core.verb:set package 'planning_apf' build argument 'ament_cmake_args' from command line to 'None'
+[1.832s] Level 5:colcon.colcon_core.verb:set package 'planning_apf' build argument 'catkin_cmake_args' from command line to 'None'
+[1.832s] Level 5:colcon.colcon_core.verb:set package 'planning_apf' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.832s] DEBUG:colcon.colcon_core.verb:Building package 'planning_apf' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/planning_apf', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/planning_apf', 'merge_install': False, 'path': '/home/fsai/fs-system-25/planning/planning_apf', 'symlink_install': False, 'test_result_base': None}
+[1.833s] Level 5:colcon.colcon_core.verb:set package 'planning_trees' build argument 'cmake_args' from command line to 'None'
+[1.833s] Level 5:colcon.colcon_core.verb:set package 'planning_trees' build argument 'cmake_target' from command line to 'None'
+[1.834s] Level 5:colcon.colcon_core.verb:set package 'planning_trees' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.834s] Level 5:colcon.colcon_core.verb:set package 'planning_trees' build argument 'cmake_clean_cache' from command line to 'False'
+[1.834s] Level 5:colcon.colcon_core.verb:set package 'planning_trees' build argument 'cmake_clean_first' from command line to 'False'
+[1.834s] Level 5:colcon.colcon_core.verb:set package 'planning_trees' build argument 'cmake_force_configure' from command line to 'False'
+[1.834s] Level 5:colcon.colcon_core.verb:set package 'planning_trees' build argument 'ament_cmake_args' from command line to 'None'
+[1.834s] Level 5:colcon.colcon_core.verb:set package 'planning_trees' build argument 'catkin_cmake_args' from command line to 'None'
+[1.834s] Level 5:colcon.colcon_core.verb:set package 'planning_trees' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.834s] DEBUG:colcon.colcon_core.verb:Building package 'planning_trees' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/planning_trees', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/planning_trees', 'merge_install': False, 'path': '/home/fsai/fs-system-25/planning/planning_trees', 'symlink_install': False, 'test_result_base': None}
+[1.835s] Level 5:colcon.colcon_core.verb:set package 'ros_numpy' build argument 'cmake_args' from command line to 'None'
+[1.836s] Level 5:colcon.colcon_core.verb:set package 'ros_numpy' build argument 'cmake_target' from command line to 'None'
+[1.836s] Level 5:colcon.colcon_core.verb:set package 'ros_numpy' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.836s] Level 5:colcon.colcon_core.verb:set package 'ros_numpy' build argument 'cmake_clean_cache' from command line to 'False'
+[1.836s] Level 5:colcon.colcon_core.verb:set package 'ros_numpy' build argument 'cmake_clean_first' from command line to 'False'
+[1.836s] Level 5:colcon.colcon_core.verb:set package 'ros_numpy' build argument 'cmake_force_configure' from command line to 'False'
+[1.836s] Level 5:colcon.colcon_core.verb:set package 'ros_numpy' build argument 'ament_cmake_args' from command line to 'None'
+[1.836s] Level 5:colcon.colcon_core.verb:set package 'ros_numpy' build argument 'catkin_cmake_args' from command line to 'None'
+[1.836s] Level 5:colcon.colcon_core.verb:set package 'ros_numpy' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.836s] DEBUG:colcon.colcon_core.verb:Building package 'ros_numpy' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/ros_numpy', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/ros_numpy', 'merge_install': False, 'path': '/home/fsai/fs-system-25/dependencies/ros2_numpy', 'symlink_install': False, 'test_result_base': None}
+[1.838s] Level 5:colcon.colcon_core.verb:set package 'slam_manager' build argument 'cmake_args' from command line to 'None'
+[1.838s] Level 5:colcon.colcon_core.verb:set package 'slam_manager' build argument 'cmake_target' from command line to 'None'
+[1.838s] Level 5:colcon.colcon_core.verb:set package 'slam_manager' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.838s] Level 5:colcon.colcon_core.verb:set package 'slam_manager' build argument 'cmake_clean_cache' from command line to 'False'
+[1.838s] Level 5:colcon.colcon_core.verb:set package 'slam_manager' build argument 'cmake_clean_first' from command line to 'False'
+[1.838s] Level 5:colcon.colcon_core.verb:set package 'slam_manager' build argument 'cmake_force_configure' from command line to 'False'
+[1.838s] Level 5:colcon.colcon_core.verb:set package 'slam_manager' build argument 'ament_cmake_args' from command line to 'None'
+[1.838s] Level 5:colcon.colcon_core.verb:set package 'slam_manager' build argument 'catkin_cmake_args' from command line to 'None'
+[1.838s] Level 5:colcon.colcon_core.verb:set package 'slam_manager' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.838s] DEBUG:colcon.colcon_core.verb:Building package 'slam_manager' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/slam_manager', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/slam_manager', 'merge_install': False, 'path': '/home/fsai/fs-system-25/slam/slam_manager', 'symlink_install': False, 'test_result_base': None}
+[1.840s] Level 5:colcon.colcon_core.verb:set package 'spinnaker_sdk_camera_driver' build argument 'cmake_args' from command line to 'None'
+[1.840s] Level 5:colcon.colcon_core.verb:set package 'spinnaker_sdk_camera_driver' build argument 'cmake_target' from command line to 'None'
+[1.840s] Level 5:colcon.colcon_core.verb:set package 'spinnaker_sdk_camera_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.840s] Level 5:colcon.colcon_core.verb:set package 'spinnaker_sdk_camera_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[1.840s] Level 5:colcon.colcon_core.verb:set package 'spinnaker_sdk_camera_driver' build argument 'cmake_clean_first' from command line to 'False'
+[1.840s] Level 5:colcon.colcon_core.verb:set package 'spinnaker_sdk_camera_driver' build argument 'cmake_force_configure' from command line to 'False'
+[1.840s] Level 5:colcon.colcon_core.verb:set package 'spinnaker_sdk_camera_driver' build argument 'ament_cmake_args' from command line to 'None'
+[1.840s] Level 5:colcon.colcon_core.verb:set package 'spinnaker_sdk_camera_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[1.841s] Level 5:colcon.colcon_core.verb:set package 'spinnaker_sdk_camera_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.841s] DEBUG:colcon.colcon_core.verb:Building package 'spinnaker_sdk_camera_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/spinnaker_sdk_camera_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/spinnaker_sdk_camera_driver', 'merge_install': False, 'path': '/home/fsai/fs-system-25/dependencies/spinnaker_sdk_camera_driver', 'symlink_install': False, 'test_result_base': None}
+[1.842s] Level 5:colcon.colcon_core.verb:set package 'video_processor' build argument 'cmake_args' from command line to 'None'
+[1.842s] Level 5:colcon.colcon_core.verb:set package 'video_processor' build argument 'cmake_target' from command line to 'None'
+[1.842s] Level 5:colcon.colcon_core.verb:set package 'video_processor' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.842s] Level 5:colcon.colcon_core.verb:set package 'video_processor' build argument 'cmake_clean_cache' from command line to 'False'
+[1.843s] Level 5:colcon.colcon_core.verb:set package 'video_processor' build argument 'cmake_clean_first' from command line to 'False'
+[1.843s] Level 5:colcon.colcon_core.verb:set package 'video_processor' build argument 'cmake_force_configure' from command line to 'False'
+[1.843s] Level 5:colcon.colcon_core.verb:set package 'video_processor' build argument 'ament_cmake_args' from command line to 'None'
+[1.843s] Level 5:colcon.colcon_core.verb:set package 'video_processor' build argument 'catkin_cmake_args' from command line to 'None'
+[1.843s] Level 5:colcon.colcon_core.verb:set package 'video_processor' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.843s] DEBUG:colcon.colcon_core.verb:Building package 'video_processor' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/video_processor', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/video_processor', 'merge_install': False, 'path': '/home/fsai/fs-system-25/perception/video_processor', 'symlink_install': False, 'test_result_base': None}
+[1.844s] Level 5:colcon.colcon_core.verb:set package 'waypoint_cleaner' build argument 'cmake_args' from command line to 'None'
+[1.845s] Level 5:colcon.colcon_core.verb:set package 'waypoint_cleaner' build argument 'cmake_target' from command line to 'None'
+[1.845s] Level 5:colcon.colcon_core.verb:set package 'waypoint_cleaner' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.845s] Level 5:colcon.colcon_core.verb:set package 'waypoint_cleaner' build argument 'cmake_clean_cache' from command line to 'False'
+[1.845s] Level 5:colcon.colcon_core.verb:set package 'waypoint_cleaner' build argument 'cmake_clean_first' from command line to 'False'
+[1.845s] Level 5:colcon.colcon_core.verb:set package 'waypoint_cleaner' build argument 'cmake_force_configure' from command line to 'False'
+[1.845s] Level 5:colcon.colcon_core.verb:set package 'waypoint_cleaner' build argument 'ament_cmake_args' from command line to 'None'
+[1.845s] Level 5:colcon.colcon_core.verb:set package 'waypoint_cleaner' build argument 'catkin_cmake_args' from command line to 'None'
+[1.845s] Level 5:colcon.colcon_core.verb:set package 'waypoint_cleaner' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.845s] DEBUG:colcon.colcon_core.verb:Building package 'waypoint_cleaner' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/waypoint_cleaner', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/waypoint_cleaner', 'merge_install': False, 'path': '/home/fsai/fs-system-25/planning/waypoint_cleaner', 'symlink_install': False, 'test_result_base': None}
+[1.847s] Level 5:colcon.colcon_core.verb:set package 'zed_opencv' build argument 'cmake_args' from command line to 'None'
+[1.847s] Level 5:colcon.colcon_core.verb:set package 'zed_opencv' build argument 'cmake_target' from command line to 'None'
+[1.847s] Level 5:colcon.colcon_core.verb:set package 'zed_opencv' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.847s] Level 5:colcon.colcon_core.verb:set package 'zed_opencv' build argument 'cmake_clean_cache' from command line to 'False'
+[1.847s] Level 5:colcon.colcon_core.verb:set package 'zed_opencv' build argument 'cmake_clean_first' from command line to 'False'
+[1.847s] Level 5:colcon.colcon_core.verb:set package 'zed_opencv' build argument 'cmake_force_configure' from command line to 'False'
+[1.847s] Level 5:colcon.colcon_core.verb:set package 'zed_opencv' build argument 'ament_cmake_args' from command line to 'None'
+[1.847s] Level 5:colcon.colcon_core.verb:set package 'zed_opencv' build argument 'catkin_cmake_args' from command line to 'None'
+[1.847s] Level 5:colcon.colcon_core.verb:set package 'zed_opencv' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.847s] DEBUG:colcon.colcon_core.verb:Building package 'zed_opencv' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/zed_opencv', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/zed_opencv', 'merge_install': False, 'path': '/home/fsai/fs-system-25/dependencies/zed_opencv', 'symlink_install': False, 'test_result_base': None}
+[1.849s] Level 5:colcon.colcon_core.verb:set package 'centerline_calc' build argument 'cmake_args' from command line to 'None'
+[1.849s] Level 5:colcon.colcon_core.verb:set package 'centerline_calc' build argument 'cmake_target' from command line to 'None'
+[1.849s] Level 5:colcon.colcon_core.verb:set package 'centerline_calc' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.849s] Level 5:colcon.colcon_core.verb:set package 'centerline_calc' build argument 'cmake_clean_cache' from command line to 'False'
+[1.849s] Level 5:colcon.colcon_core.verb:set package 'centerline_calc' build argument 'cmake_clean_first' from command line to 'False'
+[1.849s] Level 5:colcon.colcon_core.verb:set package 'centerline_calc' build argument 'cmake_force_configure' from command line to 'False'
+[1.849s] Level 5:colcon.colcon_core.verb:set package 'centerline_calc' build argument 'ament_cmake_args' from command line to 'None'
+[1.849s] Level 5:colcon.colcon_core.verb:set package 'centerline_calc' build argument 'catkin_cmake_args' from command line to 'None'
+[1.850s] Level 5:colcon.colcon_core.verb:set package 'centerline_calc' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.850s] DEBUG:colcon.colcon_core.verb:Building package 'centerline_calc' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/centerline_calc', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/centerline_calc', 'merge_install': False, 'path': '/home/fsai/fs-system-25/navigation/centerline_calc', 'symlink_install': False, 'test_result_base': None}
+[1.851s] Level 5:colcon.colcon_core.verb:set package 'hdl_localization' build argument 'cmake_args' from command line to 'None'
+[1.851s] Level 5:colcon.colcon_core.verb:set package 'hdl_localization' build argument 'cmake_target' from command line to 'None'
+[1.851s] Level 5:colcon.colcon_core.verb:set package 'hdl_localization' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.851s] Level 5:colcon.colcon_core.verb:set package 'hdl_localization' build argument 'cmake_clean_cache' from command line to 'False'
+[1.851s] Level 5:colcon.colcon_core.verb:set package 'hdl_localization' build argument 'cmake_clean_first' from command line to 'False'
+[1.851s] Level 5:colcon.colcon_core.verb:set package 'hdl_localization' build argument 'cmake_force_configure' from command line to 'False'
+[1.851s] Level 5:colcon.colcon_core.verb:set package 'hdl_localization' build argument 'ament_cmake_args' from command line to 'None'
+[1.852s] Level 5:colcon.colcon_core.verb:set package 'hdl_localization' build argument 'catkin_cmake_args' from command line to 'None'
+[1.852s] Level 5:colcon.colcon_core.verb:set package 'hdl_localization' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.852s] DEBUG:colcon.colcon_core.verb:Building package 'hdl_localization' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/hdl_localization', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/hdl_localization', 'merge_install': False, 'path': '/home/fsai/fs-system-25/slam/hdl_localization', 'symlink_install': False, 'test_result_base': None}
+[1.853s] Level 5:colcon.colcon_core.verb:set package 'lqr' build argument 'cmake_args' from command line to 'None'
+[1.853s] Level 5:colcon.colcon_core.verb:set package 'lqr' build argument 'cmake_target' from command line to 'None'
+[1.853s] Level 5:colcon.colcon_core.verb:set package 'lqr' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.853s] Level 5:colcon.colcon_core.verb:set package 'lqr' build argument 'cmake_clean_cache' from command line to 'False'
+[1.853s] Level 5:colcon.colcon_core.verb:set package 'lqr' build argument 'cmake_clean_first' from command line to 'False'
+[1.853s] Level 5:colcon.colcon_core.verb:set package 'lqr' build argument 'cmake_force_configure' from command line to 'False'
+[1.854s] Level 5:colcon.colcon_core.verb:set package 'lqr' build argument 'ament_cmake_args' from command line to 'None'
+[1.854s] Level 5:colcon.colcon_core.verb:set package 'lqr' build argument 'catkin_cmake_args' from command line to 'None'
+[1.854s] Level 5:colcon.colcon_core.verb:set package 'lqr' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.854s] DEBUG:colcon.colcon_core.verb:Building package 'lqr' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/lqr', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/lqr', 'merge_install': False, 'path': '/home/fsai/fs-system-25/navigation/lqr', 'symlink_install': False, 'test_result_base': None}
+[1.855s] Level 5:colcon.colcon_core.verb:set package 'moreo' build argument 'cmake_args' from command line to 'None'
+[1.855s] Level 5:colcon.colcon_core.verb:set package 'moreo' build argument 'cmake_target' from command line to 'None'
+[1.855s] Level 5:colcon.colcon_core.verb:set package 'moreo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.855s] Level 5:colcon.colcon_core.verb:set package 'moreo' build argument 'cmake_clean_cache' from command line to 'False'
+[1.855s] Level 5:colcon.colcon_core.verb:set package 'moreo' build argument 'cmake_clean_first' from command line to 'False'
+[1.856s] Level 5:colcon.colcon_core.verb:set package 'moreo' build argument 'cmake_force_configure' from command line to 'False'
+[1.856s] Level 5:colcon.colcon_core.verb:set package 'moreo' build argument 'ament_cmake_args' from command line to 'None'
+[1.856s] Level 5:colcon.colcon_core.verb:set package 'moreo' build argument 'catkin_cmake_args' from command line to 'None'
+[1.856s] Level 5:colcon.colcon_core.verb:set package 'moreo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.856s] DEBUG:colcon.colcon_core.verb:Building package 'moreo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/moreo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/moreo', 'merge_install': False, 'path': '/home/fsai/fs-system-25/perception/moreo', 'symlink_install': False, 'test_result_base': None}
+[1.857s] Level 5:colcon.colcon_core.verb:set package 'mrpython_pcl' build argument 'cmake_args' from command line to 'None'
+[1.857s] Level 5:colcon.colcon_core.verb:set package 'mrpython_pcl' build argument 'cmake_target' from command line to 'None'
+[1.857s] Level 5:colcon.colcon_core.verb:set package 'mrpython_pcl' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.857s] Level 5:colcon.colcon_core.verb:set package 'mrpython_pcl' build argument 'cmake_clean_cache' from command line to 'False'
+[1.858s] Level 5:colcon.colcon_core.verb:set package 'mrpython_pcl' build argument 'cmake_clean_first' from command line to 'False'
+[1.858s] Level 5:colcon.colcon_core.verb:set package 'mrpython_pcl' build argument 'cmake_force_configure' from command line to 'False'
+[1.858s] Level 5:colcon.colcon_core.verb:set package 'mrpython_pcl' build argument 'ament_cmake_args' from command line to 'None'
+[1.858s] Level 5:colcon.colcon_core.verb:set package 'mrpython_pcl' build argument 'catkin_cmake_args' from command line to 'None'
+[1.858s] Level 5:colcon.colcon_core.verb:set package 'mrpython_pcl' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.858s] DEBUG:colcon.colcon_core.verb:Building package 'mrpython_pcl' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/mrpython_pcl', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/mrpython_pcl', 'merge_install': False, 'path': '/home/fsai/fs-system-25/perception/mrpython_pcl', 'symlink_install': False, 'test_result_base': None}
+[1.859s] Level 5:colcon.colcon_core.verb:set package 'pnp' build argument 'cmake_args' from command line to 'None'
+[1.860s] Level 5:colcon.colcon_core.verb:set package 'pnp' build argument 'cmake_target' from command line to 'None'
+[1.860s] Level 5:colcon.colcon_core.verb:set package 'pnp' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.860s] Level 5:colcon.colcon_core.verb:set package 'pnp' build argument 'cmake_clean_cache' from command line to 'False'
+[1.860s] Level 5:colcon.colcon_core.verb:set package 'pnp' build argument 'cmake_clean_first' from command line to 'False'
+[1.860s] Level 5:colcon.colcon_core.verb:set package 'pnp' build argument 'cmake_force_configure' from command line to 'False'
+[1.860s] Level 5:colcon.colcon_core.verb:set package 'pnp' build argument 'ament_cmake_args' from command line to 'None'
+[1.860s] Level 5:colcon.colcon_core.verb:set package 'pnp' build argument 'catkin_cmake_args' from command line to 'None'
+[1.860s] Level 5:colcon.colcon_core.verb:set package 'pnp' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.860s] DEBUG:colcon.colcon_core.verb:Building package 'pnp' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/pnp', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/pnp', 'merge_install': False, 'path': '/home/fsai/fs-system-25/perception/pnp', 'symlink_install': False, 'test_result_base': None}
+[1.862s] Level 5:colcon.colcon_core.verb:set package 'pure_pursuit' build argument 'cmake_args' from command line to 'None'
+[1.862s] Level 5:colcon.colcon_core.verb:set package 'pure_pursuit' build argument 'cmake_target' from command line to 'None'
+[1.862s] Level 5:colcon.colcon_core.verb:set package 'pure_pursuit' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.862s] Level 5:colcon.colcon_core.verb:set package 'pure_pursuit' build argument 'cmake_clean_cache' from command line to 'False'
+[1.862s] Level 5:colcon.colcon_core.verb:set package 'pure_pursuit' build argument 'cmake_clean_first' from command line to 'False'
+[1.862s] Level 5:colcon.colcon_core.verb:set package 'pure_pursuit' build argument 'cmake_force_configure' from command line to 'False'
+[1.862s] Level 5:colcon.colcon_core.verb:set package 'pure_pursuit' build argument 'ament_cmake_args' from command line to 'None'
+[1.862s] Level 5:colcon.colcon_core.verb:set package 'pure_pursuit' build argument 'catkin_cmake_args' from command line to 'None'
+[1.862s] Level 5:colcon.colcon_core.verb:set package 'pure_pursuit' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.863s] DEBUG:colcon.colcon_core.verb:Building package 'pure_pursuit' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/pure_pursuit', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/pure_pursuit', 'merge_install': False, 'path': '/home/fsai/fs-system-25/navigation/pure_pursuit', 'symlink_install': False, 'test_result_base': None}
+[1.864s] Level 5:colcon.colcon_core.verb:set package 'simple_pure_pursuit' build argument 'cmake_args' from command line to 'None'
+[1.864s] Level 5:colcon.colcon_core.verb:set package 'simple_pure_pursuit' build argument 'cmake_target' from command line to 'None'
+[1.864s] Level 5:colcon.colcon_core.verb:set package 'simple_pure_pursuit' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.864s] Level 5:colcon.colcon_core.verb:set package 'simple_pure_pursuit' build argument 'cmake_clean_cache' from command line to 'False'
+[1.864s] Level 5:colcon.colcon_core.verb:set package 'simple_pure_pursuit' build argument 'cmake_clean_first' from command line to 'False'
+[1.864s] Level 5:colcon.colcon_core.verb:set package 'simple_pure_pursuit' build argument 'cmake_force_configure' from command line to 'False'
+[1.864s] Level 5:colcon.colcon_core.verb:set package 'simple_pure_pursuit' build argument 'ament_cmake_args' from command line to 'None'
+[1.865s] Level 5:colcon.colcon_core.verb:set package 'simple_pure_pursuit' build argument 'catkin_cmake_args' from command line to 'None'
+[1.865s] Level 5:colcon.colcon_core.verb:set package 'simple_pure_pursuit' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.865s] DEBUG:colcon.colcon_core.verb:Building package 'simple_pure_pursuit' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/simple_pure_pursuit', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/simple_pure_pursuit', 'merge_install': False, 'path': '/home/fsai/fs-system-25/navigation/simple_pure_pursuit', 'symlink_install': False, 'test_result_base': None}
+[1.866s] Level 5:colcon.colcon_core.verb:set package 'smoreo' build argument 'cmake_args' from command line to 'None'
+[1.866s] Level 5:colcon.colcon_core.verb:set package 'smoreo' build argument 'cmake_target' from command line to 'None'
+[1.866s] Level 5:colcon.colcon_core.verb:set package 'smoreo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.866s] Level 5:colcon.colcon_core.verb:set package 'smoreo' build argument 'cmake_clean_cache' from command line to 'False'
+[1.866s] Level 5:colcon.colcon_core.verb:set package 'smoreo' build argument 'cmake_clean_first' from command line to 'False'
+[1.866s] Level 5:colcon.colcon_core.verb:set package 'smoreo' build argument 'cmake_force_configure' from command line to 'False'
+[1.866s] Level 5:colcon.colcon_core.verb:set package 'smoreo' build argument 'ament_cmake_args' from command line to 'None'
+[1.867s] Level 5:colcon.colcon_core.verb:set package 'smoreo' build argument 'catkin_cmake_args' from command line to 'None'
+[1.867s] Level 5:colcon.colcon_core.verb:set package 'smoreo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.867s] DEBUG:colcon.colcon_core.verb:Building package 'smoreo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/smoreo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/smoreo', 'merge_install': False, 'path': '/home/fsai/fs-system-25/perception/smoreo', 'symlink_install': False, 'test_result_base': None}
+[1.868s] Level 5:colcon.colcon_core.verb:set package 'smornn' build argument 'cmake_args' from command line to 'None'
+[1.868s] Level 5:colcon.colcon_core.verb:set package 'smornn' build argument 'cmake_target' from command line to 'None'
+[1.868s] Level 5:colcon.colcon_core.verb:set package 'smornn' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.868s] Level 5:colcon.colcon_core.verb:set package 'smornn' build argument 'cmake_clean_cache' from command line to 'False'
+[1.868s] Level 5:colcon.colcon_core.verb:set package 'smornn' build argument 'cmake_clean_first' from command line to 'False'
+[1.868s] Level 5:colcon.colcon_core.verb:set package 'smornn' build argument 'cmake_force_configure' from command line to 'False'
+[1.869s] Level 5:colcon.colcon_core.verb:set package 'smornn' build argument 'ament_cmake_args' from command line to 'None'
+[1.869s] Level 5:colcon.colcon_core.verb:set package 'smornn' build argument 'catkin_cmake_args' from command line to 'None'
+[1.869s] Level 5:colcon.colcon_core.verb:set package 'smornn' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.869s] DEBUG:colcon.colcon_core.verb:Building package 'smornn' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/smornn', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/smornn', 'merge_install': False, 'path': '/home/fsai/fs-system-25/perception/smornn', 'symlink_install': False, 'test_result_base': None}
+[1.870s] Level 5:colcon.colcon_core.verb:set package 'supervisor' build argument 'cmake_args' from command line to 'None'
+[1.870s] Level 5:colcon.colcon_core.verb:set package 'supervisor' build argument 'cmake_target' from command line to 'None'
+[1.870s] Level 5:colcon.colcon_core.verb:set package 'supervisor' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.870s] Level 5:colcon.colcon_core.verb:set package 'supervisor' build argument 'cmake_clean_cache' from command line to 'False'
+[1.870s] Level 5:colcon.colcon_core.verb:set package 'supervisor' build argument 'cmake_clean_first' from command line to 'False'
+[1.871s] Level 5:colcon.colcon_core.verb:set package 'supervisor' build argument 'cmake_force_configure' from command line to 'False'
+[1.871s] Level 5:colcon.colcon_core.verb:set package 'supervisor' build argument 'ament_cmake_args' from command line to 'None'
+[1.871s] Level 5:colcon.colcon_core.verb:set package 'supervisor' build argument 'catkin_cmake_args' from command line to 'None'
+[1.871s] Level 5:colcon.colcon_core.verb:set package 'supervisor' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.871s] DEBUG:colcon.colcon_core.verb:Building package 'supervisor' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/supervisor', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/supervisor', 'merge_install': False, 'path': '/home/fsai/fs-system-25/supervisor', 'symlink_install': False, 'test_result_base': None}
+[1.872s] Level 5:colcon.colcon_core.verb:set package 'trapper' build argument 'cmake_args' from command line to 'None'
+[1.872s] Level 5:colcon.colcon_core.verb:set package 'trapper' build argument 'cmake_target' from command line to 'None'
+[1.872s] Level 5:colcon.colcon_core.verb:set package 'trapper' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.872s] Level 5:colcon.colcon_core.verb:set package 'trapper' build argument 'cmake_clean_cache' from command line to 'False'
+[1.873s] Level 5:colcon.colcon_core.verb:set package 'trapper' build argument 'cmake_clean_first' from command line to 'False'
+[1.873s] Level 5:colcon.colcon_core.verb:set package 'trapper' build argument 'cmake_force_configure' from command line to 'False'
+[1.873s] Level 5:colcon.colcon_core.verb:set package 'trapper' build argument 'ament_cmake_args' from command line to 'None'
+[1.873s] Level 5:colcon.colcon_core.verb:set package 'trapper' build argument 'catkin_cmake_args' from command line to 'None'
+[1.873s] Level 5:colcon.colcon_core.verb:set package 'trapper' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.873s] DEBUG:colcon.colcon_core.verb:Building package 'trapper' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/trapper', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/trapper', 'merge_install': False, 'path': '/home/fsai/fs-system-25/slam/trapper', 'symlink_install': False, 'test_result_base': None}
+[1.874s] Level 5:colcon.colcon_core.verb:set package 'visualizer' build argument 'cmake_args' from command line to 'None'
+[1.874s] Level 5:colcon.colcon_core.verb:set package 'visualizer' build argument 'cmake_target' from command line to 'None'
+[1.875s] Level 5:colcon.colcon_core.verb:set package 'visualizer' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.875s] Level 5:colcon.colcon_core.verb:set package 'visualizer' build argument 'cmake_clean_cache' from command line to 'False'
+[1.875s] Level 5:colcon.colcon_core.verb:set package 'visualizer' build argument 'cmake_clean_first' from command line to 'False'
+[1.875s] Level 5:colcon.colcon_core.verb:set package 'visualizer' build argument 'cmake_force_configure' from command line to 'False'
+[1.875s] Level 5:colcon.colcon_core.verb:set package 'visualizer' build argument 'ament_cmake_args' from command line to 'None'
+[1.875s] Level 5:colcon.colcon_core.verb:set package 'visualizer' build argument 'catkin_cmake_args' from command line to 'None'
+[1.875s] Level 5:colcon.colcon_core.verb:set package 'visualizer' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.875s] DEBUG:colcon.colcon_core.verb:Building package 'visualizer' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/visualizer', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/visualizer', 'merge_install': False, 'path': '/home/fsai/fs-system-25/perception/visualizer', 'symlink_install': False, 'test_result_base': None}
+[1.877s] Level 5:colcon.colcon_core.verb:set package 'yolov8' build argument 'cmake_args' from command line to 'None'
+[1.877s] Level 5:colcon.colcon_core.verb:set package 'yolov8' build argument 'cmake_target' from command line to 'None'
+[1.877s] Level 5:colcon.colcon_core.verb:set package 'yolov8' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.877s] Level 5:colcon.colcon_core.verb:set package 'yolov8' build argument 'cmake_clean_cache' from command line to 'False'
+[1.877s] Level 5:colcon.colcon_core.verb:set package 'yolov8' build argument 'cmake_clean_first' from command line to 'False'
+[1.877s] Level 5:colcon.colcon_core.verb:set package 'yolov8' build argument 'cmake_force_configure' from command line to 'False'
+[1.877s] Level 5:colcon.colcon_core.verb:set package 'yolov8' build argument 'ament_cmake_args' from command line to 'None'
+[1.877s] Level 5:colcon.colcon_core.verb:set package 'yolov8' build argument 'catkin_cmake_args' from command line to 'None'
+[1.877s] Level 5:colcon.colcon_core.verb:set package 'yolov8' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.877s] DEBUG:colcon.colcon_core.verb:Building package 'yolov8' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/yolov8', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/yolov8', 'merge_install': False, 'path': '/home/fsai/fs-system-25/perception/yolov8', 'symlink_install': False, 'test_result_base': None}
+[1.879s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'cmake_args' from command line to 'None'
+[1.879s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'cmake_target' from command line to 'None'
+[1.879s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.879s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'cmake_clean_cache' from command line to 'False'
+[1.879s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'cmake_clean_first' from command line to 'False'
+[1.879s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'cmake_force_configure' from command line to 'False'
+[1.879s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'ament_cmake_args' from command line to 'None'
+[1.879s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'catkin_cmake_args' from command line to 'None'
+[1.879s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.880s] DEBUG:colcon.colcon_core.verb:Building package 'tracker' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fsai/fs-system-25/build/tracker', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fsai/fs-system-25/install/tracker', 'merge_install': False, 'path': '/home/fsai/fs-system-25/perception/tracker', 'symlink_install': False, 'test_result_base': None}
+[1.880s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.885s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.887s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/fsai/fs-system-25/dependencies/asurt_msgs' with build type 'ament_cmake'
+[1.888s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/fsai/fs-system-25/dependencies/asurt_msgs'
+[1.902s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.903s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.903s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.925s] INFO:colcon.colcon_ros.task.catkin.build:Building ROS package in '/home/fsai/fs-system-25/dependencies/ros2_numpy' with build type 'catkin'
+[1.928s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/fsai/fs-system-25/dependencies/ros2_numpy'
+[1.932s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.932s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.953s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/fsai/fs-system-25/dependencies/ackermann_msgs' with build type 'ament_cmake'
+[1.956s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/fsai/fs-system-25/dependencies/ackermann_msgs'
+[1.960s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.961s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.986s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/fsai/fs-system-25/perception/camera_interface' with build type 'ament_python'
+[1.989s] Level 1:colcon.colcon_core.shell:create_environment_hook('camera_interface', 'ament_prefix_path')
+[1.992s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fsai/fs-system-25/install/camera_interface/share/camera_interface/hook/ament_prefix_path.ps1'
+[1.996s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fsai/fs-system-25/install/camera_interface/share/camera_interface/hook/ament_prefix_path.dsv'
+[1.997s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fsai/fs-system-25/install/camera_interface/share/camera_interface/hook/ament_prefix_path.sh'
+[2.000s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.000s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.056s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fsai/fs-system-25/build/asurt_msgs': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/fsai/fs-system-25/build/asurt_msgs -- -j4 -l4
+[2.073s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fsai/fs-system-25/build/ros_numpy': /usr/bin/cmake /home/fsai/fs-system-25/dependencies/ros2_numpy -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/fsai/fs-system-25/install/ros_numpy
+[2.101s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fsai/fs-system-25/build/ackermann_msgs': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/fsai/fs-system-25/build/ackermann_msgs -- -j4 -l4
+[3.268s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/fsai/fs-system-25/perception/camera_interface'
+[3.271s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.271s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.308s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fsai/fs-system-25/build/ros_numpy' returned '1': /usr/bin/cmake /home/fsai/fs-system-25/dependencies/ros2_numpy -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/fsai/fs-system-25/install/ros_numpy
+[3.438s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_numpy)
+[3.469s] Level 1:colcon.colcon_core.environment:checking '/home/fsai/fs-system-25/install/ros_numpy' for CMake module files
+[3.471s] Level 1:colcon.colcon_core.environment:checking '/home/fsai/fs-system-25/install/ros_numpy' for CMake config files
+[3.483s] Level 1:colcon.colcon_core.environment:checking '/home/fsai/fs-system-25/install/ros_numpy/bin'
+[3.484s] Level 1:colcon.colcon_core.environment:checking '/home/fsai/fs-system-25/install/ros_numpy/lib/pkgconfig/ros_numpy.pc'
+[3.485s] Level 1:colcon.colcon_core.environment:checking '/home/fsai/fs-system-25/install/ros_numpy/lib/python3.8/site-packages'
+[3.486s] Level 1:colcon.colcon_core.environment:checking '/home/fsai/fs-system-25/install/ros_numpy/bin'
+[3.487s] INFO:colcon.colcon_core.shell:Creating package script '/home/fsai/fs-system-25/install/ros_numpy/share/ros_numpy/package.ps1'
+[3.491s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fsai/fs-system-25/install/ros_numpy/share/ros_numpy/package.dsv'
+[3.493s] INFO:colcon.colcon_core.shell:Creating package script '/home/fsai/fs-system-25/install/ros_numpy/share/ros_numpy/package.sh'
+[3.509s] INFO:colcon.colcon_core.shell:Creating package script '/home/fsai/fs-system-25/install/ros_numpy/share/ros_numpy/package.bash'
+[3.517s] INFO:colcon.colcon_core.shell:Creating package script '/home/fsai/fs-system-25/install/ros_numpy/share/ros_numpy/package.zsh'
+[3.520s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fsai/fs-system-25/install/ros_numpy/share/colcon-core/packages/ros_numpy)
+[4.871s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.874s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.876s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[4.877s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.920s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.921s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.921s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.992s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.994s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/fsai/fs-system-25/install/local_setup.ps1'
+[4.998s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/fsai/fs-system-25/install/_local_setup_util_ps1.py'
+[5.002s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/fsai/fs-system-25/install/setup.ps1'
+[5.006s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/fsai/fs-system-25/install/local_setup.sh'
+[5.008s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/fsai/fs-system-25/install/_local_setup_util_sh.py'
+[5.011s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/fsai/fs-system-25/install/setup.sh'
+[5.014s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/fsai/fs-system-25/install/local_setup.bash'
+[5.016s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/fsai/fs-system-25/install/setup.bash'
+[5.019s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/fsai/fs-system-25/install/local_setup.zsh'
+[5.021s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/fsai/fs-system-25/install/setup.zsh'
