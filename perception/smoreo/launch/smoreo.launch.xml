@@ -22,7 +22,8 @@
 		<!-- Published topics -->
 		<param name="/smoreo/predicted_landmarks" value="/perception/smoreo/detected"/>
 		<param name="/smoreo/predicted_markers" value="/perception/smoreo/detected_markers"/>
-
+		<param name="/smoreo/orange_cone_detected" value= "perception/smoreo/orange_cone_detected"/>
+		<param name="/smoreo/large_cone_detected" value= "perception/smoreo/large_cone_detected"/>
 		<!-- Subscribed topics -->
 		<param name="/smoreo/bounding_boxes" value="/yolov8/detections"/>
 		<param name = "/smoreo/camera_info" value = "/zed/zed_node/left/camera_info" />
@@ -32,20 +33,20 @@
 		<!-- <param from="$(find-pkg-share smoreo)/config/$(var setup_name)Params.yaml" /> -->
 		
 		<!-- ######### zed 2i params ###############-->
-		<param name="/smoreo/cut_off_y" value="1000" />
+		<!--<param name="/smoreo/cut_off_y" value="1000" />
 		<param name="/smoreo/cx" value="307.6748046875"/>
 		<param name="/smoreo/cy" value="179.45352172851562"/>
-		<param name="/smoreo/f" value="260.8817443847656"/>
+		<param name="/smoreo/f" value="260.8817443847656"/>-->
 		<!-- ######### zed 1 params ###############-->
 		<!--<param name="/smoreo/cut_off_y" value="1000" />
 		<param name="/smoreo/cx" value="336.0" /> 
 		<param name="/smoreo/cy" value="188.0" />
 		<param name="/smoreo/f" value="336.0" />-->
 		<!-- ######### Airsim params ###############-->
-		<!--<param name="/smoreo/cut_off_y" value="1000" />
+		<param name="/smoreo/cut_off_y" value="1000" />
 		<param name="/smoreo/cx" value="392.5" />
 		<param name="/smoreo/cy" value="392.5" />
-		<param name="/smoreo/f" value="392.5" />-->
+		<param name="/smoreo/f" value="392.5" />
 		
 
 

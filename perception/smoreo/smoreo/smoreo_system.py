@@ -2,6 +2,7 @@
 """
 Main ROS node for the smoreo pipeline used to detect cones.
 """
+import rclpy.parameter
 from tf_helper.StatusPublisher import StatusPublisher
 import rclpy
 from rclpy.node import Node
@@ -15,6 +16,7 @@ from smoreo.utils import processBboxes
 from asurt_msgs.msg import BoundingBoxes
 from tf_helper.MarkerViz import MarkerViz
 from smoreo.smoreo import Smoreo
+from std_msgs.msg import Bool
 
 
 class SmoreoSystem(Node):
@@ -43,6 +45,8 @@ parameters=[
                 ('/smoreo/f', rclpy.Parameter.Type.DOUBLE),
                 ('/smoreo/predicted_landmarks', rclpy.Parameter.Type.STRING),
                 ('/smoreo/predicted_markers', rclpy.Parameter.Type.STRING),
+                ('/smoreo/orange_cone_detected',rclpy.Parameter.Type.STRING),
+                ('/smoreo/large_cone_detected',rclpy.Parameter.Type.STRING),
                 ('/smoreo/bounding_boxes', rclpy.Parameter.Type.STRING),
                 ('/physical/cone_radius', rclpy.Parameter.Type.DOUBLE),
                 ('/physical/lidar_height', rclpy.Parameter.Type.DOUBLE),
@@ -147,10 +151,12 @@ parameters=[
         try:
             assert self.has_parameter("/smoreo/predicted_landmarks")
             assert self.has_parameter("/smoreo/predicted_markers")
+            assert self.has_parameter("/smoreo/orange_cone_detected")
         except Exception as exp:
             errMsg = "smoreo: ensure all the required topics for publishing are provided in ros server\n \
                         - predicted_landmarks\n \
-                        - predicted_markers"
+                        - predicted_markers\n \
+                        - orange_cone_detected"
             raise ValueError(errMsg) from exp
 
         self._publishers_landmarkPub = self.create_publisher(
@@ -164,6 +170,17 @@ parameters=[
             self.get_parameter("/smoreo/predicted_markers").get_parameter_value().string_value,
             10
         )
+        self._publishers_orangeConeDetectedPub = self.create_publisher(
+            Bool,
+            self.get_parameter("/smoreo/orange_cone_detected").get_parameter_value().string_value,
+            10
+            )
+        self._publishers_largeConeDetectedPub = self.create_publisher(
+            Bool,
+            self.get_parameter("/smoreo/large_cone_detected").get_parameter_value().string_value,
+            10
+            )
+
 
     def run(self) -> Union[LandmarkArray, None]:
         """
@@ -174,7 +191,7 @@ parameters=[
             if self.inTuning:
                 newParams = self.getParams()
                 self.smoreo.updateParams(newParams)
-            predictedLandmarks = self.smoreo.predictLandmarks(self, self.boundingBoxes)
+            predictedLandmarks, orange_flag, large_flag= self.smoreo.predictLandmarks(self, self.boundingBoxes)
             self.boundingBoxes = None
 
             try:
@@ -185,6 +202,10 @@ parameters=[
             self._publishers_landmarkPub.publish(predictedLandmarks)
             self.get_logger().info(f'Published predicted landmarks, length is {len(predictedLandmarks.landmarks)}')
             self._publishers_markersPub.publish(self.markerViz.conesToMarkers(predictedLandmarks))
+            if orange_flag == True :
+               self._publishers_orangeConeDetectedPub.publish(Bool(data=orange_flag))
+            if large_flag == True :
+               self._publishers_largeConeDetectedPub.publish(Bool(data=large_flag))
             return predictedLandmarks
         return None
 

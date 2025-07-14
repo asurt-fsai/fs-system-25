@@ -7,6 +7,7 @@ import numpy as np
 import numpy.typing as npt
 from asurt_msgs.msg import LandmarkArray, Landmark
 import logging
+import math
 logging.basicConfig(
     level=logging.DEBUG,
     format="%(asctime)s - %(name)s - %(levelname)s - %(message)s"
@@ -164,6 +165,8 @@ class Smoreo:
         poses = []
         self.allLandMarks.landmarks = []
         cameraHeight = self.params["camera_height_from_ground"]
+        orange_flag=False
+        large_flag = False
         for box in bboxes:
             # bboxH, _, bboxCy, bboxCx, _, _, _ = box
             bboxH,bboxCy,bboxCx,_,_,_,_,_,_ ,_,_,_ = box
@@ -197,8 +200,19 @@ class Smoreo:
                 pose = pose.reshape(1, 3)
                 self.addToLandmarkArray(pose, box,node)
                 poses.append(pose)
+                if box[5] == 2 and self.calculate_distance(pose)<=1.1:
+                    orange_flag = True
+                if box[5] == 3 and self.calculate_distance(pose)<=1.1:
+                    large_flag = True
         logger.info("Landmarks prediction completed")
-        return self.allLandMarks
+        return self.allLandMarks,orange_flag, large_flag
+    
+    
+    def calculate_distance(self, pose)-> float : 
+        x=pose[0][0]
+        y=pose[0][1]
+        distance = math.sqrt(math.pow(x,2)+math.pow(y,2))
+        return distance
 
     '''def predictWithBase(self, bboxes: npt.NDArray[np.float64]) -> LandmarkArray:
         """

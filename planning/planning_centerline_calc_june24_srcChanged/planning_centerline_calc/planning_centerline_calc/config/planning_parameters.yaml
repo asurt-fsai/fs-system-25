@@ -6,7 +6,7 @@ planning_node:
 
         pathTopic: "/path"
         odometryTopic: "/carmaker/Odometry"
-        conesTopic: "/perception/smornn/detected_markers"
+        conesTopic: "/perception/smoreo/detected_markers"
 
       sorting:
         thresholdDirectionalAngle: 40.0

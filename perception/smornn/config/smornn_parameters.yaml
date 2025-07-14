@@ -6,7 +6,7 @@ smornnNode:
         frame_id: "kit"
         detected_markers: "/perception/smornn/detected_markers"
         detected: "perception/smornn/detected"
-
+        
       smoreo:
         detected: "/perception/smoreo/detected"
 

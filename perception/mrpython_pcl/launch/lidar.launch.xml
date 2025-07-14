@@ -34,8 +34,8 @@
 	<param name="/perception/lidar/car_bounds/ymax"  value="1.0"/>
 
 	<!-- Ground Removal Threshold-->
-	<param name="/perception/lidar/ransac_threshold"  value="0.005"/>
-	<param name="/perception/lidar/reconst_radius"  value="0.1"/>
+	<param name="/perception/lidar/ransac_threshold"  value="0.03"/>
+	<param name="/perception/lidar/reconst_radius"  value="0.15"/>
 
 	<!-- Cone Filter -->
 	<param name="/perception/lidar/cone_filter/min_points"  value="5"/>
