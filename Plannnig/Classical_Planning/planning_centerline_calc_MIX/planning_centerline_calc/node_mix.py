@@ -325,11 +325,9 @@ class PlanningNode(Node): # pylint: disable=too-many-instance-attributes
             r, g, b = marker.color.r, marker.color.g, marker.color.b
             x, y = marker.pose.position.x, marker.pose.position.y
 
-            # Skip white markers (possibly artifacts or ignored markers)
+            # Include white markers as unknown cones.
             if r > 0.95 and g > 0.95 and b > 0.95:
-                #self.get_logger().info("\nSkipping white marker...\n")
-                continue
-            
+                cone_type = ConeTypes.UNKNOWN
             # Determine cone type based on color
             elif g > 0.8:  # Yellow Cone
                 # self.get_logger().info("\Yellow Cone\n")

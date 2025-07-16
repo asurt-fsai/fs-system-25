@@ -39,6 +39,13 @@ def calcFinalConfigsForLeftAndRight(
                                    left and right sides.
 
     """
+    left_score_is_none = leftScores is None
+    left_config_is_none = leftConfigs is None
+    assert left_score_is_none == left_config_is_none
+
+    right_score_is_none = rightScores is None
+    right_config_is_none = rightConfigs is None
+    assert right_score_is_none == right_config_is_none
 
     nNonNone = sum(x is not None for x in (leftScores, rightScores))
 

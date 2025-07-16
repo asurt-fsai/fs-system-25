@@ -25,6 +25,7 @@ class ConeSorting:
         maxLength: int,
         thresholdDirectionalAngle: float,
         thresholdAbsoluteAngle: float,
+        useUnknownCones: bool = True
     ):
         """
         Init method.
@@ -51,6 +52,7 @@ class ConeSorting:
             maxLength=maxLength,
             thresholdDirectionalAngle=thresholdDirectionalAngle,
             thresholdAbsoluteAngle=thresholdAbsoluteAngle,
+            useUnknownCones=useUnknownCones
         )
         self.state = ConeSortingState()
 
@@ -66,7 +68,8 @@ class ConeSorting:
         )
 
         self.state.conesByTypeArray = self.newInput.perceptionCones.copy()
-        self.state.conesByTypeArray[ConeTypes.UNKNOWN] = np.zeros((0, 2))
+        if not self.const.useUnknownCones:
+            self.state.conesByTypeArray[ConeTypes.UNKNOWN] = np.zeros((0, 2))
 
     def runConeSorting(
         self,
@@ -121,6 +124,7 @@ class ConeSortingConstants:
     maxDist: float
     maxDistToFirst: float
     maxLength: int
+    useUnknownCones: bool
 
 
 @dataclass
