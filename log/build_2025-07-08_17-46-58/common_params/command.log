@@ -1,0 +1,2 @@
+Invoking command in '/home/marwan/fs-system-25/build/common_params': /usr/bin/cmake /home/marwan/fs-system-25/dependencies/common_params -DCMAKE_INSTALL_PREFIX=/home/marwan/fs-system-25/install/common_params
+Invoked command in '/home/marwan/fs-system-25/build/common_params' returned '1': /usr/bin/cmake /home/marwan/fs-system-25/dependencies/common_params -DCMAKE_INSTALL_PREFIX=/home/marwan/fs-system-25/install/common_params

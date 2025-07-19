@@ -1,0 +1,33 @@
+[0.028s] Invoking command in '/home/marwan/fs-system-25/build/common_params': /usr/bin/cmake /home/marwan/fs-system-25/dependencies/common_params -DCMAKE_INSTALL_PREFIX=/home/marwan/fs-system-25/install/common_params
+[0.753s] -- The C compiler identification is GNU 11.4.0
+[1.118s] -- The CXX compiler identification is GNU 11.4.0
+[1.160s] -- Detecting C compiler ABI info
+[1.356s] -- Detecting C compiler ABI info - done
+[1.379s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.379s] -- Detecting C compile features
+[1.382s] -- Detecting C compile features - done
+[1.390s] -- Detecting CXX compiler ABI info
+[1.635s] -- Detecting CXX compiler ABI info - done
+[1.657s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.658s] -- Detecting CXX compile features
+[1.658s] -- Detecting CXX compile features - done
+[1.684s] [31mCMake Error at CMakeLists.txt:9 (find_package):
+[1.684s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[1.684s]   has asked CMake to find a package configuration file provided by
+[1.685s]   "ament_cmake", but CMake did not find one.
+[1.685s] 
+[1.685s]   Could not find a package configuration file provided by "ament_cmake" with
+[1.685s]   any of the following names:
+[1.685s] 
+[1.686s]     ament_cmakeConfig.cmake
+[1.686s]     ament_cmake-config.cmake
+[1.686s] 
+[1.687s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[1.687s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[1.687s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[1.687s]   has been installed.
+[1.687s] 
+[1.687s] [0m
+[1.691s] -- Configuring incomplete, errors occurred!
+[1.692s] See also "/home/marwan/fs-system-25/build/common_params/CMakeFiles/CMakeOutput.log".
+[1.694s] Invoked command in '/home/marwan/fs-system-25/build/common_params' returned '1': /usr/bin/cmake /home/marwan/fs-system-25/dependencies/common_params -DCMAKE_INSTALL_PREFIX=/home/marwan/fs-system-25/install/common_params
