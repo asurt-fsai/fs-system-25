@@ -2,7 +2,7 @@
 Class MarkerViz for visualizing cones using ROS markers
 """
 from typing import List
-
+from rclpy.time import Time, Duration
 
 from rclpy.node import Node
 
@@ -92,9 +92,11 @@ class MarkerViz:
         Marker
             The created Marker message for the cone
         """
+
         msg = Marker()
         msg.header.frame_id = frameId
-        msg.header.stamp = self.nodeObject.get_clock().now().to_msg()
+        msg.header.stamp = (self.nodeObject.get_clock().now() - Duration(seconds=0.5)).to_msg()
+
         msg.ns = str(self.counter)
         msg.id = idx
         msg.type = Marker.CUBE
@@ -104,10 +106,10 @@ class MarkerViz:
         msg.pose.position.x = landmark.position.x
         msg.pose.position.y = landmark.position.y
         msg.pose.position.z = self.zShift
-        msg.pose.orientation.x = 0
-        msg.pose.orientation.y = 0
-        msg.pose.orientation.z = 0
-        msg.pose.orientation.w = 1
+        msg.pose.orientation.x = 0.0
+        msg.pose.orientation.y = 0.0
+        msg.pose.orientation.z = 0.0
+        msg.pose.orientation.w = 1.0
 
         # Cone size
         msg.scale.x = self.coneRadius * 2
@@ -116,9 +118,9 @@ class MarkerViz:
 
         # Set marker color
         color = self.getConeColor(landmark.type)
-        msg.color.r = color[0]
-        msg.color.g = color[1]
-        msg.color.b = color[2]
+        msg.color.r = float(color[0])
+        msg.color.g = float(color[1])
+        msg.color.b = float(color[2])
         msg.color.a = 0.75
         return msg
 

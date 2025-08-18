@@ -78,7 +78,7 @@ class Utils:
             coneMsg.position.x = cone[0]
             coneMsg.position.y = cone[1]
             coneMsg.type = int(typ)
-            coneMsg.probability = prob
+            coneMsg.probability = float(prob)
             landmarks.append(coneMsg)
 
         msg = LandmarkArray()

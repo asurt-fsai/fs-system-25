@@ -229,7 +229,8 @@ class TFHelper:
             # Modify original message
             for idx, marker in enumerate(rosMsg.markers):
                 marker.pose.position.x = transformedCones[idx][0]
-                marker.pose.posdxtion.y = transformedCones[idx][1]
+                # marker.pose.posdxtion.y = transformedCones[idx][1]
+                marker.pose.position.y = transformedCones[idx][1]
                 marker.header.frame_id = toId
 
         return rosMsg
