@@ -1,0 +1,2 @@
+Invoking command in '/home/marwan/fs-system-25/build/ackermann_msgs': /usr/bin/cmake /home/marwan/fs-system-25/dependencies/ackermann_msgs -DCMAKE_INSTALL_PREFIX=/home/marwan/fs-system-25/install/ackermann_msgs
+Invoked command in '/home/marwan/fs-system-25/build/ackermann_msgs' returned '1': /usr/bin/cmake /home/marwan/fs-system-25/dependencies/ackermann_msgs -DCMAKE_INSTALL_PREFIX=/home/marwan/fs-system-25/install/ackermann_msgs

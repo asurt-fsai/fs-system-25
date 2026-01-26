@@ -1,0 +1,11 @@
+[0.000000] (-) TimerEvent: {}
+[0.000822] (-) JobUnselected: {'identifier': 'ackermann_msgs'}
+[0.000890] (-) JobUnselected: {'identifier': 'asurt_msgs'}
+[0.000929] (-) JobUnselected: {'identifier': 'common_params'}
+[0.000966] (-) JobUnselected: {'identifier': 'eufs_msgs'}
+[0.001017] (-) JobUnselected: {'identifier': 'tf_helper'}
+[0.001234] (-) JobUnselected: {'identifier': 'zed_opencv'}
+[0.001273] (planning_centerline_calc) JobQueued: {'identifier': 'planning_centerline_calc', 'dependencies': OrderedDict([('asurt_msgs', '/home/marwan/fs-system-25/install/asurt_msgs'), ('tf_helper', '/home/marwan/fs-system-25/install/tf_helper')])}
+[0.001313] (planning_centerline_calc) JobStarted: {'identifier': 'planning_centerline_calc'}
+[0.021688] (planning_centerline_calc) JobEnded: {'identifier': 'planning_centerline_calc', 'rc': 1}
+[0.033487] (-) EventReactorShutdown: {}

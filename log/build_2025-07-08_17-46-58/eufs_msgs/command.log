@@ -1,0 +1,2 @@
+Invoking command in '/home/marwan/fs-system-25/build/eufs_msgs': /usr/bin/cmake /home/marwan/fs-system-25/dependencies/eufs_msgs -DCMAKE_INSTALL_PREFIX=/home/marwan/fs-system-25/install/eufs_msgs
+Invoked command in '/home/marwan/fs-system-25/build/eufs_msgs' returned '1': /usr/bin/cmake /home/marwan/fs-system-25/dependencies/eufs_msgs -DCMAKE_INSTALL_PREFIX=/home/marwan/fs-system-25/install/eufs_msgs

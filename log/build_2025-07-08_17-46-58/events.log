@@ -1,0 +1,174 @@
+[0.000000] (-) TimerEvent: {}
+[0.001128] (ackermann_msgs) JobQueued: {'identifier': 'ackermann_msgs', 'dependencies': OrderedDict()}
+[0.001201] (asurt_msgs) JobQueued: {'identifier': 'asurt_msgs', 'dependencies': OrderedDict()}
+[0.001234] (common_params) JobQueued: {'identifier': 'common_params', 'dependencies': OrderedDict()}
+[0.001258] (eufs_msgs) JobQueued: {'identifier': 'eufs_msgs', 'dependencies': OrderedDict()}
+[0.001281] (zed_opencv) JobQueued: {'identifier': 'zed_opencv', 'dependencies': OrderedDict()}
+[0.001309] (tf_helper) JobQueued: {'identifier': 'tf_helper', 'dependencies': OrderedDict([('asurt_msgs', '/home/marwan/fs-system-25/install/asurt_msgs')])}
+[0.001337] (planning_centerline_calc) JobQueued: {'identifier': 'planning_centerline_calc', 'dependencies': OrderedDict([('asurt_msgs', '/home/marwan/fs-system-25/install/asurt_msgs'), ('tf_helper', '/home/marwan/fs-system-25/install/tf_helper')])}
+[0.001364] (asurt_msgs) JobStarted: {'identifier': 'asurt_msgs'}
+[0.014054] (ackermann_msgs) JobStarted: {'identifier': 'ackermann_msgs'}
+[0.017553] (common_params) JobStarted: {'identifier': 'common_params'}
+[0.020297] (eufs_msgs) JobStarted: {'identifier': 'eufs_msgs'}
+[0.026023] (asurt_msgs) JobProgress: {'identifier': 'asurt_msgs', 'progress': 'cmake'}
+[0.026664] (asurt_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/marwan/fs-system-25/dependencies/asurt_msgs', '-DCMAKE_INSTALL_PREFIX=/home/marwan/fs-system-25/install/asurt_msgs'], 'cwd': '/home/marwan/fs-system-25/build/asurt_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'marwan'), ('LC_TIME', 'ar_EG.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('HOME', '/home/marwan'), ('DESKTOP_SESSION', 'ubuntu'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ar_EG.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1689'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=6a0ac010bf0831c81c89669c686bde20'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/marwan/ros2_ws/install'), ('LOGNAME', 'marwan'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'marwan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/marwan-Lenovo-Flex-2-14:@/tmp/.ICE-unix/1689,unix/marwan-Lenovo-Flex-2-14:/tmp/.ICE-unix/1689'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ar_EG.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/b90dac9f_5f32_42f8_ac78_48fb5bedc80a'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ar_EG.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.ZT3182'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.118'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ar_EG.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ar_EG.UTF-8'), ('LC_IDENTIFICATION', 'ar_EG.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/marwan/fs-system-25/build/asurt_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=6a0ac010bf0831c81c89669c686bde20'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('LC_NUMERIC', 'ar_EG.UTF-8'), ('LC_PAPER', 'ar_EG.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800')]), 'shell': False}
+[0.035375] (ackermann_msgs) JobProgress: {'identifier': 'ackermann_msgs', 'progress': 'cmake'}
+[0.036339] (ackermann_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/marwan/fs-system-25/dependencies/ackermann_msgs', '-DCMAKE_INSTALL_PREFIX=/home/marwan/fs-system-25/install/ackermann_msgs'], 'cwd': '/home/marwan/fs-system-25/build/ackermann_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'marwan'), ('LC_TIME', 'ar_EG.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('HOME', '/home/marwan'), ('DESKTOP_SESSION', 'ubuntu'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ar_EG.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1689'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=6a0ac010bf0831c81c89669c686bde20'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/marwan/ros2_ws/install'), ('LOGNAME', 'marwan'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'marwan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/marwan-Lenovo-Flex-2-14:@/tmp/.ICE-unix/1689,unix/marwan-Lenovo-Flex-2-14:/tmp/.ICE-unix/1689'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ar_EG.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/b90dac9f_5f32_42f8_ac78_48fb5bedc80a'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ar_EG.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.ZT3182'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.118'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ar_EG.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ar_EG.UTF-8'), ('LC_IDENTIFICATION', 'ar_EG.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/marwan/fs-system-25/build/ackermann_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=6a0ac010bf0831c81c89669c686bde20'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('LC_NUMERIC', 'ar_EG.UTF-8'), ('LC_PAPER', 'ar_EG.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800')]), 'shell': False}
+[0.041866] (common_params) JobProgress: {'identifier': 'common_params', 'progress': 'cmake'}
+[0.043035] (common_params) Command: {'cmd': ['/usr/bin/cmake', '/home/marwan/fs-system-25/dependencies/common_params', '-DCMAKE_INSTALL_PREFIX=/home/marwan/fs-system-25/install/common_params'], 'cwd': '/home/marwan/fs-system-25/build/common_params', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'marwan'), ('LC_TIME', 'ar_EG.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('HOME', '/home/marwan'), ('DESKTOP_SESSION', 'ubuntu'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ar_EG.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1689'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=6a0ac010bf0831c81c89669c686bde20'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/marwan/ros2_ws/install'), ('LOGNAME', 'marwan'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'marwan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/marwan-Lenovo-Flex-2-14:@/tmp/.ICE-unix/1689,unix/marwan-Lenovo-Flex-2-14:/tmp/.ICE-unix/1689'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ar_EG.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/b90dac9f_5f32_42f8_ac78_48fb5bedc80a'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ar_EG.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.ZT3182'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.118'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ar_EG.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ar_EG.UTF-8'), ('LC_IDENTIFICATION', 'ar_EG.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/marwan/fs-system-25/build/common_params'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=6a0ac010bf0831c81c89669c686bde20'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('LC_NUMERIC', 'ar_EG.UTF-8'), ('LC_PAPER', 'ar_EG.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800')]), 'shell': False}
+[0.050954] (eufs_msgs) JobProgress: {'identifier': 'eufs_msgs', 'progress': 'cmake'}
+[0.059113] (eufs_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/marwan/fs-system-25/dependencies/eufs_msgs', '-DCMAKE_INSTALL_PREFIX=/home/marwan/fs-system-25/install/eufs_msgs'], 'cwd': '/home/marwan/fs-system-25/build/eufs_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'marwan'), ('LC_TIME', 'ar_EG.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('HOME', '/home/marwan'), ('DESKTOP_SESSION', 'ubuntu'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ar_EG.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1689'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=6a0ac010bf0831c81c89669c686bde20'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/marwan/ros2_ws/install'), ('LOGNAME', 'marwan'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'marwan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/marwan-Lenovo-Flex-2-14:@/tmp/.ICE-unix/1689,unix/marwan-Lenovo-Flex-2-14:/tmp/.ICE-unix/1689'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ar_EG.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/b90dac9f_5f32_42f8_ac78_48fb5bedc80a'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ar_EG.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.ZT3182'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.118'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ar_EG.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ar_EG.UTF-8'), ('LC_IDENTIFICATION', 'ar_EG.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/marwan/fs-system-25/build/eufs_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=6a0ac010bf0831c81c89669c686bde20'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('LC_NUMERIC', 'ar_EG.UTF-8'), ('LC_PAPER', 'ar_EG.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800')]), 'shell': False}
+[0.099683] (-) TimerEvent: {}
+[0.200108] (-) TimerEvent: {}
+[0.300553] (-) TimerEvent: {}
+[0.401038] (-) TimerEvent: {}
+[0.504607] (-) TimerEvent: {}
+[0.605313] (-) TimerEvent: {}
+[0.707676] (-) TimerEvent: {}
+[0.770664] (asurt_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.771071] (ackermann_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.771327] (common_params) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.775767] (eufs_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.807818] (-) TimerEvent: {}
+[0.908302] (-) TimerEvent: {}
+[1.009093] (-) TimerEvent: {}
+[1.110624] (-) TimerEvent: {}
+[1.133204] (eufs_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.135581] (ackermann_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.135869] (asurt_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.136100] (common_params) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.178258] (eufs_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.178635] (common_params) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.183583] (ackermann_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.183864] (asurt_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.210719] (-) TimerEvent: {}
+[1.311657] (-) TimerEvent: {}
+[1.374127] (eufs_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.374444] (common_params) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.374646] (ackermann_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.383169] (asurt_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.395882] (eufs_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.396223] (ackermann_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.396981] (eufs_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.397307] (common_params) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.397507] (ackermann_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.397691] (common_params) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.398974] (ackermann_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.399268] (common_params) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.400350] (eufs_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.407430] (eufs_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.407772] (ackermann_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.407968] (common_params) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.410503] (asurt_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.410815] (asurt_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.410994] (asurt_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.411728] (-) TimerEvent: {}
+[1.415501] (asurt_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.511888] (-) TimerEvent: {}
+[1.613656] (-) TimerEvent: {}
+[1.641018] (asurt_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.641925] (eufs_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.653541] (common_params) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.653802] (ackermann_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.664532] (asurt_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.665492] (asurt_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.666909] (asurt_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.668407] (eufs_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.669357] (eufs_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.670265] (eufs_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.673811] (ackermann_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.674288] (ackermann_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.675076] (ackermann_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.675772] (common_params) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.676199] (common_params) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.676884] (common_params) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.702314] (common_params) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:9 (find_package):\n'}
+[1.702740] (common_params) StderrLine: {'line': b'  By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project\n'}
+[1.702934] (common_params) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[1.703112] (common_params) StderrLine: {'line': b'  "ament_cmake", but CMake did not find one.\n'}
+[1.703292] (common_params) StderrLine: {'line': b'\n'}
+[1.703464] (common_params) StderrLine: {'line': b'  Could not find a package configuration file provided by "ament_cmake" with\n'}
+[1.703669] (common_params) StderrLine: {'line': b'  any of the following names:\n'}
+[1.703835] (common_params) StderrLine: {'line': b'\n'}
+[1.703991] (common_params) StderrLine: {'line': b'    ament_cmakeConfig.cmake\n'}
+[1.704148] (common_params) StderrLine: {'line': b'    ament_cmake-config.cmake\n'}
+[1.704816] (common_params) StderrLine: {'line': b'\n'}
+[1.705006] (common_params) StderrLine: {'line': b'  Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set\n'}
+[1.705155] (common_params) StderrLine: {'line': b'  "ament_cmake_DIR" to a directory containing one of the above files.  If\n'}
+[1.705292] (common_params) StderrLine: {'line': b'  "ament_cmake" provides a separate development package or SDK, be sure it\n'}
+[1.705440] (common_params) StderrLine: {'line': b'  has been installed.\n'}
+[1.705595] (common_params) StderrLine: {'line': b'\n'}
+[1.705738] (common_params) StderrLine: {'line': b'\x1b[0m\n'}
+[1.705867] (eufs_msgs) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.706036] (eufs_msgs) StdoutLine: {'line': b'See also "/home/marwan/fs-system-25/build/eufs_msgs/CMakeFiles/CMakeOutput.log".\n'}
+[1.706178] (eufs_msgs) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:19 (find_package):\n'}
+[1.706352] (eufs_msgs) StderrLine: {'line': b'  By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project\n'}
+[1.706479] (eufs_msgs) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[1.706633] (eufs_msgs) StderrLine: {'line': b'  "ament_cmake", but CMake did not find one.\n'}
+[1.706764] (eufs_msgs) StderrLine: {'line': b'\n'}
+[1.706901] (eufs_msgs) StderrLine: {'line': b'  Could not find a package configuration file provided by "ament_cmake" with\n'}
+[1.707037] (eufs_msgs) StderrLine: {'line': b'  any of the following names:\n'}
+[1.707168] (eufs_msgs) StderrLine: {'line': b'\n'}
+[1.707289] (eufs_msgs) StderrLine: {'line': b'    ament_cmakeConfig.cmake\n'}
+[1.707418] (eufs_msgs) StderrLine: {'line': b'    ament_cmake-config.cmake\n'}
+[1.707563] (eufs_msgs) StderrLine: {'line': b'\n'}
+[1.707705] (eufs_msgs) StderrLine: {'line': b'  Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set\n'}
+[1.707838] (eufs_msgs) StderrLine: {'line': b'  "ament_cmake_DIR" to a directory containing one of the above files.  If\n'}
+[1.707972] (eufs_msgs) StderrLine: {'line': b'  "ament_cmake" provides a separate development package or SDK, be sure it\n'}
+[1.708103] (eufs_msgs) StderrLine: {'line': b'  has been installed.\n'}
+[1.708232] (eufs_msgs) StderrLine: {'line': b'\n'}
+[1.708359] (eufs_msgs) StderrLine: {'line': b'\x1b[0m\n'}
+[1.708497] (asurt_msgs) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.708761] (asurt_msgs) StdoutLine: {'line': b'See also "/home/marwan/fs-system-25/build/asurt_msgs/CMakeFiles/CMakeOutput.log".\n'}
+[1.708916] (common_params) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.709494] (common_params) StdoutLine: {'line': b'See also "/home/marwan/fs-system-25/build/common_params/CMakeFiles/CMakeOutput.log".\n'}
+[1.710613] (asurt_msgs) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:8 (find_package):\n'}
+[1.710875] (asurt_msgs) StderrLine: {'line': b'  By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project\n'}
+[1.710978] (asurt_msgs) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[1.711069] (asurt_msgs) StderrLine: {'line': b'  "ament_cmake", but CMake did not find one.\n'}
+[1.711153] (asurt_msgs) StderrLine: {'line': b'\n'}
+[1.711235] (asurt_msgs) StderrLine: {'line': b'  Could not find a package configuration file provided by "ament_cmake" with\n'}
+[1.711317] (asurt_msgs) StderrLine: {'line': b'  any of the following names:\n'}
+[1.711396] (asurt_msgs) StderrLine: {'line': b'\n'}
+[1.711476] (asurt_msgs) StderrLine: {'line': b'    ament_cmakeConfig.cmake\n'}
+[1.711583] (asurt_msgs) StderrLine: {'line': b'    ament_cmake-config.cmake\n'}
+[1.711663] (asurt_msgs) StderrLine: {'line': b'\n'}
+[1.711742] (asurt_msgs) StderrLine: {'line': b'  Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set\n'}
+[1.711822] (asurt_msgs) StderrLine: {'line': b'  "ament_cmake_DIR" to a directory containing one of the above files.  If\n'}
+[1.711902] (asurt_msgs) StderrLine: {'line': b'  "ament_cmake" provides a separate development package or SDK, be sure it\n'}
+[1.711981] (asurt_msgs) StderrLine: {'line': b'  has been installed.\n'}
+[1.712059] (asurt_msgs) StderrLine: {'line': b'\n'}
+[1.712139] (asurt_msgs) StderrLine: {'line': b'\x1b[0m\n'}
+[1.712452] (common_params) CommandEnded: {'returncode': 1}
+[1.713743] (-) TimerEvent: {}
+[1.715934] (eufs_msgs) CommandEnded: {'returncode': 1}
+[1.718507] (asurt_msgs) CommandEnded: {'returncode': 1}
+[1.725884] (ackermann_msgs) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:14 (find_package):\n'}
+[1.726343] (ackermann_msgs) StderrLine: {'line': b'  By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project\n'}
+[1.726668] (ackermann_msgs) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[1.726891] (ackermann_msgs) StderrLine: {'line': b'  "ament_cmake", but CMake did not find one.\n'}
+[1.727083] (ackermann_msgs) StderrLine: {'line': b'\n'}
+[1.727261] (ackermann_msgs) StderrLine: {'line': b'  Could not find a package configuration file provided by "ament_cmake" with\n'}
+[1.727432] (ackermann_msgs) StderrLine: {'line': b'  any of the following names:\n'}
+[1.727621] (ackermann_msgs) StderrLine: {'line': b'\n'}
+[1.727779] (ackermann_msgs) StderrLine: {'line': b'    ament_cmakeConfig.cmake\n'}
+[1.727935] (ackermann_msgs) StderrLine: {'line': b'    ament_cmake-config.cmake\n'}
+[1.728086] (ackermann_msgs) StderrLine: {'line': b'\n'}
+[1.728242] (ackermann_msgs) StderrLine: {'line': b'  Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set\n'}
+[1.728382] (ackermann_msgs) StderrLine: {'line': b'  "ament_cmake_DIR" to a directory containing one of the above files.  If\n'}
+[1.728526] (ackermann_msgs) StderrLine: {'line': b'  "ament_cmake" provides a separate development package or SDK, be sure it\n'}
+[1.728673] (ackermann_msgs) StderrLine: {'line': b'  has been installed.\n'}
+[1.728808] (ackermann_msgs) StderrLine: {'line': b'\n'}
+[1.728957] (ackermann_msgs) StderrLine: {'line': b'\x1b[0m\n'}
+[1.729092] (ackermann_msgs) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.729238] (ackermann_msgs) StdoutLine: {'line': b'See also "/home/marwan/fs-system-25/build/ackermann_msgs/CMakeFiles/CMakeOutput.log".\n'}
+[1.734730] (ackermann_msgs) CommandEnded: {'returncode': 1}
+[1.812678] (common_params) JobEnded: {'identifier': 'common_params', 'rc': 1}
+[1.815645] (-) TimerEvent: {}
+[1.815921] (eufs_msgs) JobEnded: {'identifier': 'eufs_msgs', 'rc': 'SIGINT'}
+[1.816677] (asurt_msgs) JobEnded: {'identifier': 'asurt_msgs', 'rc': 'SIGINT'}
+[1.817325] (ackermann_msgs) JobEnded: {'identifier': 'ackermann_msgs', 'rc': 'SIGINT'}
+[1.827954] (zed_opencv) JobSkipped: {'identifier': 'zed_opencv'}
+[1.828176] (tf_helper) JobSkipped: {'identifier': 'tf_helper'}
+[1.828331] (planning_centerline_calc) JobSkipped: {'identifier': 'planning_centerline_calc'}
+[1.828471] (-) EventReactorShutdown: {}
